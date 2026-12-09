@@ -44,7 +44,7 @@ def get_available_groq_model(api_key: str) -> str:
 
 
 def call_groq(api_key: str, model_id: str, prompt: str) -> dict:
-    """呼叫 Groq Chat Completions API 並要求回傳結構化 JSON"""
+    """呼叫 Groq API（遇到每分鐘速率限制時自動等待重試）"""
     url = "https://api.groq.com/openai/v1/chat/completions"
 
     payload = {
@@ -52,7 +52,7 @@ def call_groq(api_key: str, model_id: str, prompt: str) -> dict:
         "messages": [
             {
                 "role": "system",
-                "content": "你是一位專業的台股供應鏈研究員，請嚴格遵守規則並只輸出合法的 JSON 格式資料。",
+                "content": "你是專業台股供應鏈研究員，請只輸出合法的 JSON 格式資料。",
             },
             {
                 "role": "user",
@@ -63,23 +63,32 @@ def call_groq(api_key: str, model_id: str, prompt: str) -> dict:
         "response_format": {"type": "json_object"},
     }
 
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
-        },
-        method="POST",
-    )
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(
+                url,
+                data=json.dumps(payload).encode("utf-8"),
+                headers={
+                    "Authorization": f"Bearer {api_key}",
+                    "Content-Type": "application/json",
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+                },
+                method="POST",
+            )
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                result = json.loads(resp.read().decode("utf-8"))
 
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        result = json.loads(resp.read().decode("utf-8"))
+            raw_text = result["choices"][0]["message"]["content"].strip()
+            raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text)
+            return json.loads(raw_text)
 
-    raw_text = result["choices"][0]["message"]["content"].strip()
-    raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text)
-    return json.loads(raw_text)
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            if e.code == 429 and attempt < 2:
+                print(f"  -> 觸發 Groq 速率限制，等待 30 秒後自動重試（第 {attempt + 1} 次）...")
+                time.sleep(30)
+                continue
+            raise RuntimeError(f"HTTP {e.code}: {err_body}")
 
 
 def sanitize_filename(name: str) -> str:
@@ -116,18 +125,13 @@ def build_manifest(wiki_root: str, now_tw: datetime):
 def run_builder():
     api_key = os.environ.get("GROQ_API_KEY", "").strip()
     if not api_key:
-        raise ValueError("找不到 GROQ_API_KEY 環境變數！請確認已在 GitHub Secrets 設定金鑰。")
+        raise ValueError("找不到 GROQ_API_KEY 環境變數！")
 
     model_id = get_available_groq_model(api_key)
     print(f"自動選用 Groq 可用模型：{model_id}")
 
     now_tw = datetime.now(TW_TZ)
     today_str = now_tw.strftime("%Y-%m-%d")
-
-    if not os.path.exists("AGENTS.md"):
-        raise FileNotFoundError("找不到 AGENTS.md 規則檔！")
-    with open("AGENTS.md", "r", encoding="utf-8") as f:
-        agents_rules = f.read()
 
     news_path = os.path.join("raw_news", f"{today_str}.json")
     if not os.path.exists(news_path):
@@ -150,38 +154,44 @@ def run_builder():
             print(f"[{sector}] 今日無新聞，跳過。")
             continue
 
-        # 精選前 10 則新聞，避免單次輸入過長超過免費版 Token 上限
-        selected_articles = articles[:10]
+        # 只保留標題與媒體來源，大幅減少 Token 消耗
+        slim_articles = [
+            {
+                "title": a.get("title", ""),
+                "source": a.get("source", ""),
+            }
+            for a in articles[:8]
+            if a.get("title")
+        ]
 
         existing_notes = {}
         for fname in os.listdir(sector_dir):
             if fname.endswith(".md"):
                 with open(os.path.join(sector_dir, fname), "r", encoding="utf-8") as f:
-                    existing_notes[fname] = f.read()
+                    # 僅取前 1500 字作為上下文參考，避免舊筆記過長導致超出上限
+                    existing_notes[fname] = f.read()[:1500]
+
+        empty_hint = (
+            "【重要】目前此資料夾為空，請務必從今日新聞中挑選 1～2 則最具代表性的公司或產業趨勢，建立 1～2 篇基礎供應鏈筆記，不可回傳空陣列！"
+            if not existing_notes
+            else "請將今日有價值的供應鏈新事件累加進現有筆記（或新增相關個股筆記），保留原有舊內容。"
+        )
 
         prompt = f"""
-你是一位專業的台股供應鏈研究員，負責維護 LLM Wiki 知識庫。
-請嚴格遵守以下《AGENTS.md 專案規則》來處理今日新聞：
+請擔任台股供應鏈研究員，將「{sector}」類股的今日新聞整理為 LLM Wiki 筆記（日期：{today_str}）。
 
-=== AGENTS.md 規則開始 ===
-{agents_rules}
-=== AGENTS.md 規則結束 ===
+【現有筆記內容】：
+{json.dumps(existing_notes, ensure_ascii=False) if existing_notes else "（目前尚無筆記）"}
 
-目前處理的類股資料夾為：「{sector}」
-今日日期為：「{today_str}」
+【今日新聞標題清單】：
+{json.dumps(slim_articles, ensure_ascii=False)}
 
-【該資料夾目前已存在的筆記檔案內容】：
-{json.dumps(existing_notes, ensure_ascii=False, indent=2) if existing_notes else "（目前尚無任何筆記，請依主題或代表個股建立新檔案，例如 `2382_廣達.md` 或 `AI伺服器散熱動態.md`）"}
-
-【今日抓到的原始新聞清單】：
-{json.dumps(selected_articles, ensure_ascii=False, indent=2)}
-
-【任務要求】：
-1. 依據 AGENTS.md 的規則，過濾掉純盤中漲跌雜訊，從今日新聞中萃取出具備「技術突破、產能擴充、訂單動向、法說展望或供應鏈趨勢」的實質事件（每個類股請盡量整理出 1～2 篇最具代表性的供應鏈或個股筆記）。
-2. 若今日完全沒有任何與該產業相關的新聞，才回傳 `{{"updates": []}}`。
-3. 請將事件整理為「四段式解讀模板」，並由新到舊累加進對應的 `.md` 檔案中（保留原有舊日期內容）。
-4. 務必在文中標註 `[[實體或技術名稱]]` 雙向連結。
-5. 請嚴格以以下 JSON 格式回傳結果：
+【撰寫規範】：
+1. {empty_hint}
+2. 檔名請以代表個股或主題命名，例如 `2382_廣達.md`、`AI伺服器散熱動態.md`、`1519_華城.md`。
+3. 筆記內文請使用繁體中文 Markdown，包含標題（`# 標題`）、日期（`## {today_str}`）、事件小節（`### 事件名稱`），並包含「事件概述」、「產業解讀（1. 2. 3.）」、「關鍵實體（條列）」與「參考來源」。
+4. 文中提到的關鍵公司、技術與產品名稱，請務必加上雙向連結括號，例如 `[[台積電]]`、`[[水冷散熱]]`、`[[重電設備]]`。
+5. 請嚴格回傳以下 JSON 格式：
 {{
   "updates": [
     {{
@@ -198,7 +208,7 @@ def run_builder():
             updates = response_json.get("updates", [])
 
             if not updates:
-                print(f"  -> AI 判斷無實質產業事件，維持原狀。")
+                print(f"  -> AI 判斷無需更新。")
             for item in updates:
                 safe_name = sanitize_filename(item.get("filename", "產業動態.md"))
                 content = item.get("markdown_content", "").strip()
@@ -208,14 +218,11 @@ def run_builder():
                         f.write(content + "\n")
                     print(f"  -> 已更新筆記：{target_file}")
 
-        except urllib.error.HTTPError as e:
-            print(f"[API 錯誤] {sector} HTTP {e.code}: {e.read().decode('utf-8', errors='ignore')}")
         except Exception as e:
             print(f"[警告] {sector} 編譯失敗: {e}")
 
-        # 最後一個類股跑完不用再等；其餘間隔 20 秒避開 Groq 免費版每分鐘上限
         if idx < len(sectors_items) - 1:
-            time.sleep(20)
+            time.sleep(15)
 
     build_manifest(wiki_root, now_tw)
     print("\nLLM Wiki 編譯完成！")
