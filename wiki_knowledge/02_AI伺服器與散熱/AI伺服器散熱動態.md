@@ -1,31 +1,5 @@
 # AI 伺服器散熱產業動態
 
-## 2026-12-13
-
-### 事件名稱：AI 數據中心散熱成為最大瓶頸、Baidu 曝光 NVIDIA B300 集群與 Neocloud 業務重塑
-
-#### 事件概述
-今日新聞焦點集中在 AI 基礎設施建設的「非晶片」限制因素與大型集群的實際部署情況。首先，[[JetCool]] 的 David Tearse 指出，目前限制 [[AI數據中心]] 擴張速度與規模的關鍵因素已從晶片供應轉向基礎建設人力，特別是水電工程人員（Plumbers and Electricians）的短缺，這直接影響了 [[液冷散熱]] 系統的安裝與維護能力，使得散熱成為 AI 發展的最大瓶頸。其次，中國科技巨頭 [[百度]] 的 GitHub 錯誤報告意外曝光了一個包含超過 6,000 顆 [[Nvidia]] B300 GPU 的龐大集群，顯示 [[Nvidia]] 最新一代高功耗 GPU 已在生產環境中規模化部署，這對散熱系統的負載能力提出了極高要求。最後，[[Nvidia]] 正在重塑其 Neocloud（新雲）業務模式，透過更緊密的供應鏈整合與基礎設施服務，進一步鞏固其在 AI 算力基礎設施中的主導地位。
-
-#### 產業解讀
-1. **散熱安裝人力短缺成為新瓶頸**：[[JetCool]] 的觀點凸顯了 [[AI伺服器]] 供應鏈的痛點正從「硬體製造」轉向「現場部署」。隨著 [[液冷散熱]] 成為高功耗 GPU（如 [[Nvidia]] B300）的標準配置，數據中心對水電工程專業人員的需求激增。這意味著散熱模組的出貨量增長可能受到安裝速度的制約，而非單純的生產線產能。對於台系散熱大廠（如 [[雙鴻]]、[[台達電]]、[[奇鋐]]）而言，除了提供硬體，提供「安裝支援」或「預組裝模組」以減少現場施工複雜度，將成為提升競爭力的關鍵。同時，這也利好具備自動化安裝技術或標準化快速連接技術的供應商。
-2. **Nvidia B300 集群規模化驗證高功耗散熱需求**：[[百度]] 曝光的 6,000+ GPU 集群，證實了 [[Nvidia]] B300 系列已進入大規模商用階段。B300 的功耗遠高於前代，對 [[液冷散熱]] 的流量、壓力與散熱效率要求極高。這進一步確認了市場對高規格散熱模組（如冷板、CDU、快接頭）的需求持續強勁。台系供應鏈需確保其產品能滿足此等級集群的長期穩定運行，任何散熱失效都可能導致數千顆 GPU 停機，因此「可靠性」與「冗餘設計」將成為客戶選廠的核心指標。
-3. **Neocloud 模式重塑供應鏈關係**：[[Nvidia]] 重塑 Neocloud 業務，暗示其可能更深入地參與數據中心的規劃、建設與運營，甚至直接整合散熱與電力解決方案。這種垂直整合趨勢可能壓縮傳統系統代工商（如 [[廣達]]、[[鴻海]]）在散熱模組上的利潤空間，但也為台系散熱廠商提供了進入 [[Nvidia]] 生態系核心供應鏈的機會。若 [[Nvidia]] 主導基礎設施標準，台系廠商需積極對接其技術規範，以確保在 Neocloud 模式下的訂單能見度。此外，[[Nvidia]] 的動作也顯示 AI 基礎設施正從「賣硬體」轉向「賣服務與算力」，散熱作為保障算力穩定性的關鍵環節，其戰略價值進一步提升。
-
-#### 關鍵實體
-- [[JetCool]]：指出水電工程人力短缺是 AI 數據中心擴張的主要瓶頸。
-- [[百度]]：意外曝光大型 [[Nvidia]] B300 GPU 集群，驗證高功耗 GPU 的規模化部署。
-- [[Nvidia]]：其 B300 GPU 定義了散熱技術的基準，並透過重塑 Neocloud 業務深化基礎設施整合。
-- [[雙鴻]]、[[台達電]]、[[奇鋐]]：台系散熱大廠，需應對安裝人力短缺與高功耗集群的可靠性挑戰。
-
-#### 參考來源
-- BigGo Finance: JetCool's David Tearse Says Plumbers and Electricians, Not Chips, Now Cap the AI Data Center Boom
-- finance.biggo.com: Data Center Cooling Is Now AI’s Biggest Bottleneck | David Tearse｜MTS
-- TweakTown: Chinese tech giant Baidu's GitHub bug report reportedly exposes a massive NVIDIA B300 cluster with over 6,000 GPUs
-- varindia: NVIDIA Reshapes the Neocloud Business
-
----
-
 ## 2026-12-11
 
 ### 事件名稱：三星併購美冷卻系統廠、日立標準化 6MW 模組化數據中心與華為中東 AI 基礎設施佈局
@@ -42,4 +16,38 @@
 - [[三星電子]]：併購美國冷卻系統廠，強化 AI 散熱垂直整合能力。
 - [[日立]]：推出 6MW 標準化 AI 數據中心模組，解決電力與部署瓶頸。
 - [[華為]]：在 GITEX 2026 發布新 AI 基礎設施，加速企業 AI 代理採用。
-- [[Nvidia]]：其高功耗 GPU 定義了散熱技術的基準，是散熱需求的核心驅動力
+- [[Nvidia]]：其高功耗 GPU 定義了散熱技術的基準，是散熱需求的核心驅動力。
+- [[雙鴻]]、[[台達電]]、[[奇鋐]]：台系散熱大廠，需應對頭部客戶垂直整合與模組化趨勢帶來的機遇與挑戰。
+
+#### 參考來源
+- MoneyDJ: "《DJ在線》三星併美冷卻系統廠，凸顯AI散熱地位"
+- BigGo Finance: "Japan's Hitachi Standardizes AI Data Centers in 6MW Modules, Design Allows Operation Without Waiting for Grid Connection"
+- International Business Times: "Hitachi develops AI data center design around 6 MW modules"
+- Gulf Business: "GITEX Global 2026: Huawei unveils new AI infrastructure to accelerate enterprise adoption of AI agents"
+
+---
+
+## 2026-12-10
+
+### 事件名稱：中東數據中心散熱需求爆發與無水散熱技術爭議
+
+#### 事件概述
+今日新聞顯示，[[AI伺服器]] 的部署重心正加速向中東地區轉移，同時散熱技術路線出現新的變數。首先，[[Neutrino AI]] 宣布在杜拜設立區域總部，並擁有 30 億美元的訂單管線，其位於加州的 3,072 顆 [[Nvidia]] B300 GPU 部署正在推進，顯示中東成為新的算力熱點。其次，[[Aleria]] 與 [[Cooler Master]]（酷冷至尊）簽署協議，為中東 AI 數據中心提供 2.5 MW 的 [[液冷散熱]] 解決方案，凸顯高功率密度機房對高效散熱的剛性需求。另一方面，[[Nortek]] 在 Data Centre Magazine 發表文章，質疑「無水散熱」（No Water）的可行性，認為在極端氣候與高負載下，傳統水冷或混合散熱仍是更穩健的選擇，引發市場對散熱技術路線的重新評估。
+
+#### 產業解讀
+1. **中東市場成為散熱模組新戰場**：[[Neutrino AI]] 與 [[Aleria]] 的動作顯示，中東地區因能源成本低廉且政府大力支持 AI 基礎建設，正成為 [[AI伺服器]] 部署的新熱點。這將帶動當地數據中心對高階 [[液冷散熱]] 模組的需求，利好具備國際認證與大型專案經驗的散熱供應商（如 [[雙鴻]]、[[台達電]] 等）。
+2. **無水散熱技術面臨現實挑戰**：[[Nortek]] 的觀點指出，在沙漠氣候與高功率密度下，完全去除水循環可能導致散熱效率下降或系統不穩定。這意味著短期內，[[液冷散熱]] 仍是主流，但廠商需優化水循環效率與冷卻液管理，以回應「無水」或「低水耗」的環保與法規壓力。
+3. **B300 平台驅動散熱規格升級**：[[Neutrino AI]] 部署的 [[Nvidia]] B300 GPU 屬於高功耗晶片，其熱密度遠超前代。這要求散熱模組具備更高的熱傳導效率與更緊密的冷板設計，進一步推高散熱模組的單價與技術門檻，有利於技術領先的供應商。
+
+#### 關鍵實體
+- [[Neutrino AI]]：中東 AI 基礎建設主要玩家，訂單管線達 30 億美元。
+- [[Aleria]]：中東數據中心運營商，與 [[Cooler Master]] 合作。
+- [[Cooler Master]]：散熱解決方案供應商，切入中東 AI 市場。
+- [[Nortek]]：散熱技術專家，對無水散熱提出質疑。
+- [[Nvidia]]：B300 GPU 供應商，定義高功耗散熱需求。
+
+#### 參考來源
+- Data Centre Magazine: "Nortek Data Center Cooling: A Better Question Than No Water"
+- Gulf Business: "Neutrino AI sets its sights on the Gulf with regional headquarters in Dubai and $3bn pipeline"
+- Khaleej Times: "Neutrino AI expands across the GCC as 3,072-GPU NVIDIA B300 deployment advances in California"
+- PCMag Middle East: "Aleria Taps Cooler Master for 2.5 MW L

@@ -1,30 +1,21 @@
-# AGENTS.md - 台股五大前景供應鏈 LLM Wiki 自動化知識庫
+# AGENTS.md — 《基於 LangGraph 與 LLM Wiki 知識庫之跨市場供應鏈事件推理與多維度股價預測系統》
 
-## 1. 專案目標與設計規範
-本專案旨在建立一個「自動化累積的台股供應鏈 LLM Wiki 知識庫」，並透過純靜態網頁提供線上瀏覽成果。
-- **核心運作流程**：每日透過爬蟲收集五大類股新聞（`raw_news/`）→ 交由 Gemini 依據本文件規則編譯為結構化 Markdown 筆記（`wiki_knowledge/`）→ 透過 GitHub Pages 網頁即時展示。
-- **網頁視覺風格（乾淨淺色筆記風 / Notion Style）**：
-  - 頁面背景使用柔和淺灰白（`bg-slate-50`），內容卡片使用純白底色搭配細邊框（`bg-white border border-slate-200`）。
-  - 知識圖譜雙向連結 `[[實體名稱]]` 統一渲染為淺藍色膠囊標籤（`bg-blue-50 text-blue-700 border-blue-200`）。
+## 1. 系統定位與架構規範
+本專案結合 **Plan-and-Execute LangGraph 工作流**、**跨市場 2-Hop LLM Wiki 知識圖譜** 與 **XGBoost / LightGBM + SHAP 混合多維度股價預測模型**，聚焦台股五大前景供應鏈共 **10 檔核心標的**（`2330, 3711, 2317, 3017, 3450, 3163, 2395, 2359, 1519, 1513`）與對應美股龍頭動態，並維持 **GitHub Pages 純靜態零建置部署**。
 
 ---
 
-## 2. 專案目錄結構規範
-```text
-tw-stock-llm-wiki/
-├── AGENTS.md                        # 【核心規則】專案結構、類股定義與 Wiki 撰寫規範
-├── crawler.py                       # 【資料收集】自動抓取五大類股最新新聞存成 raw_news/
-├── wiki_builder.py                  # 【知識編譯】讀取 AGENTS.md 與原始新聞，更新 wiki_knowledge/
-├── requirements.txt                 # Python 套件清單
-├── .github/
-│   └── workflows/
-│       └── daily_wiki.yml           # GitHub Actions 每日雲端自動排程
-├── raw_news/                        # 每日原始新聞存檔（格式：YYYY-MM-DD.json）
-├── wiki_knowledge/                  # 【核心知識庫】按類股分類的 .md 筆記資料夾
-│   ├── manifest.json                # 自動生成的目錄索引（供前端網頁讀取資料夾結構）
-│   ├── 01_先進製程與CoWoS/
-│   ├── 02_AI伺服器與散熱/
-│   ├── 03_矽光子與CPO/
-│   ├── 04_邊緣AI與機器人/
-│   └── 05_重電與綠能儲能/
-└── index.html                       # 【網頁成果】淺色筆記風 Wiki 資料夾線上閱讀器
+## 2. 專案目錄架構
+- `prompts/`: 靜態 AI 指令說明書（`planner_sop.md`、`wiki_compiler_sop.md`、`quantifier_rule.md`）
+- `wiki_knowledge/`: 雙層 / 三類 Markdown 圖譜（`entities/`、`chains/`、`events/`，透過 `[[實體名稱]]` 建立 1-hop / 2-hop 連結）
+- `src/`: 核心量化與 AI 推理管線模組
+  - `config.py`: 10 檔台股標的 ↔ 美股龍頭對照表與 19 維特徵定義
+  - `crawler_aligner.py`: 跨市場新聞爬蟲與嚴格 `<= T 08:30:00 CST` 防未來函數截斷過濾器
+  - `wiki_graph.py`: 雙層 Markdown 編譯器與 Regex `retrieve_2hop_context(ticker)` 檢索器
+  - `causal_quantifier.py`: 4 維事件量化特徵輸出（含時間衰減 $w(t)=e^{-\Delta t/\tau}$ 與 Groq 429 重試）
+  - `feature_extractor.py`: FinMind + yfinance 三維度 15 維金融特徵萃取（含優雅降級備援）
+  - `hybrid_predictor.py`: XGBoost/LightGBM 混合預測模型 + `shap.TreeExplainer` 可解釋性報告
+  - `graph_pipeline.py`: LangGraph `StateGraph` 主工作流（平行分支扇出／扇入）
+  - `backtest_ablation.py`: 過去 6 個月 (120 交易日) Walk-Forward 回測與三組消融實驗
+- `outputs/`: 每日輸出 `latest_predictions.json`、`latest_report.md`、`ablation_metrics.json` 供前端讀取
+- `index.html` / `slides.html`: Notion 風格戰情室（AI 預測儀表板 + 知識圖譜瀏覽器 + RAG 問答）

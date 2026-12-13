@@ -1,0 +1,1635 @@
+{
+  "updated_at": "2026-12-13 20:11:57 CST",
+  "base_date": "2026-12-13",
+  "tickers": {
+    "2330": {
+      "root": "2330_台積電",
+      "hop1_nodes": [
+        "先進製程與CoWoS封裝",
+        "NVIDIA",
+        "TSMC",
+        "Broadcom",
+        "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+        "Marvell"
+      ],
+      "hop2_nodes": [
+        "3711_日月光投控",
+        "AI伺服器與散熱",
+        "邊緣AI與機器人",
+        "2317_鴻海",
+        "3017_奇鋐",
+        "2395_研華"
+      ],
+      "edges": [
+        {
+          "source": "2330_台積電",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 1,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "2330_台積電",
+          "target": "NVIDIA",
+          "hop": 1,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "2330_台積電",
+          "target": "TSMC",
+          "hop": 1,
+          "label": "TSMC"
+        },
+        {
+          "source": "2330_台積電",
+          "target": "Broadcom",
+          "hop": 1,
+          "label": "Broadcom"
+        },
+        {
+          "source": "2330_台積電",
+          "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "hop": 1,
+          "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        },
+        {
+          "source": "2330_台積電",
+          "target": "Marvell",
+          "hop": 1,
+          "label": "Marvell"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "2330_台積電",
+          "hop": 2,
+          "label": "2330_台積電"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "3711_日月光投控",
+          "hop": 2,
+          "label": "3711_日月光投控"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "TSMC",
+          "hop": 2,
+          "label": "TSMC"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "Broadcom",
+          "hop": 2,
+          "label": "Broadcom"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 2,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 2,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "AI伺服器與散熱",
+          "hop": 2,
+          "label": "AI伺服器與散熱"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "邊緣AI與機器人",
+          "hop": 2,
+          "label": "邊緣AI與機器人"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2330_台積電",
+          "hop": 2,
+          "label": "2330_台積電"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3711_日月光投控",
+          "hop": 2,
+          "label": "3711_日月光投控"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2317_鴻海",
+          "hop": 2,
+          "label": "2317_鴻海"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3017_奇鋐",
+          "hop": 2,
+          "label": "3017_奇鋐"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2395_研華",
+          "hop": 2,
+          "label": "2395_研華"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2359_所羅門",
+          "hop": 2,
+          "label": "2359_所羅門"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "hop": 2,
+          "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+          "hop": 2,
+          "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+          "hop": 2,
+          "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        }
+      ]
+    },
+    "3711": {
+      "root": "3711_日月光投控",
+      "hop1_nodes": [
+        "先進製程與CoWoS封裝",
+        "NVIDIA",
+        "TSMC",
+        "Broadcom",
+        "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+      ],
+      "hop2_nodes": [
+        "2330_台積電",
+        "AI伺服器與散熱",
+        "邊緣AI與機器人",
+        "2317_鴻海",
+        "3017_奇鋐",
+        "2395_研華"
+      ],
+      "edges": [
+        {
+          "source": "3711_日月光投控",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 1,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "3711_日月光投控",
+          "target": "NVIDIA",
+          "hop": 1,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "3711_日月光投控",
+          "target": "TSMC",
+          "hop": 1,
+          "label": "TSMC"
+        },
+        {
+          "source": "3711_日月光投控",
+          "target": "Broadcom",
+          "hop": 1,
+          "label": "Broadcom"
+        },
+        {
+          "source": "3711_日月光投控",
+          "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "hop": 1,
+          "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "2330_台積電",
+          "hop": 2,
+          "label": "2330_台積電"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "3711_日月光投控",
+          "hop": 2,
+          "label": "3711_日月光投控"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "TSMC",
+          "hop": 2,
+          "label": "TSMC"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "Broadcom",
+          "hop": 2,
+          "label": "Broadcom"
+        },
+        {
+          "source": "先進製程與CoWoS封裝",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 2,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 2,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "AI伺服器與散熱",
+          "hop": 2,
+          "label": "AI伺服器與散熱"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "邊緣AI與機器人",
+          "hop": 2,
+          "label": "邊緣AI與機器人"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2330_台積電",
+          "hop": 2,
+          "label": "2330_台積電"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3711_日月光投控",
+          "hop": 2,
+          "label": "3711_日月光投控"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2317_鴻海",
+          "hop": 2,
+          "label": "2317_鴻海"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3017_奇鋐",
+          "hop": 2,
+          "label": "3017_奇鋐"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2395_研華",
+          "hop": 2,
+          "label": "2395_研華"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2359_所羅門",
+          "hop": 2,
+          "label": "2359_所羅門"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "hop": 2,
+          "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+          "hop": 2,
+          "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+          "hop": 2,
+          "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        }
+      ]
+    },
+    "2317": {
+      "root": "2317_鴻海",
+      "hop1_nodes": [
+        "AI伺服器與散熱",
+        "NVIDIA",
+        "Supermicro",
+        "Dell",
+        "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+      ],
+      "hop2_nodes": [
+        "3017_奇鋐",
+        "先進製程與CoWoS封裝",
+        "邊緣AI與機器人",
+        "2330_台積電",
+        "3711_日月光投控",
+        "2395_研華"
+      ],
+      "edges": [
+        {
+          "source": "2317_鴻海",
+          "target": "AI伺服器與散熱",
+          "hop": 1,
+          "label": "AI伺服器與散熱"
+        },
+        {
+          "source": "2317_鴻海",
+          "target": "NVIDIA",
+          "hop": 1,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "2317_鴻海",
+          "target": "Supermicro",
+          "hop": 1,
+          "label": "Supermicro"
+        },
+        {
+          "source": "2317_鴻海",
+          "target": "Dell",
+          "hop": 1,
+          "label": "Dell"
+        },
+        {
+          "source": "2317_鴻海",
+          "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+          "hop": 1,
+          "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "2317_鴻海",
+          "hop": 2,
+          "label": "2317_鴻海"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "3017_奇鋐",
+          "hop": 2,
+          "label": "3017_奇鋐"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "Supermicro",
+          "hop": 2,
+          "label": "Supermicro"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "Dell",
+          "hop": 2,
+          "label": "Dell"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "AI伺服器與散熱",
+          "hop": 2,
+          "label": "AI伺服器與散熱"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 2,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "AI伺服器與散熱",
+          "hop": 2,
+          "label": "AI伺服器與散熱"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "邊緣AI與機器人",
+          "hop": 2,
+          "label": "邊緣AI與機器人"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2330_台積電",
+          "hop": 2,
+          "label": "2330_台積電"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3711_日月光投控",
+          "hop": 2,
+          "label": "3711_日月光投控"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2317_鴻海",
+          "hop": 2,
+          "label": "2317_鴻海"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3017_奇鋐",
+          "hop": 2,
+          "label": "3017_奇鋐"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2395_研華",
+          "hop": 2,
+          "label": "2395_研華"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2359_所羅門",
+          "hop": 2,
+          "label": "2359_所羅門"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "hop": 2,
+          "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+          "hop": 2,
+          "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+          "hop": 2,
+          "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        }
+      ]
+    },
+    "3017": {
+      "root": "3017_奇鋐",
+      "hop1_nodes": [
+        "AI伺服器與散熱",
+        "NVIDIA",
+        "Supermicro",
+        "Dell",
+        "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+      ],
+      "hop2_nodes": [
+        "2317_鴻海",
+        "先進製程與CoWoS封裝",
+        "邊緣AI與機器人",
+        "2330_台積電",
+        "3711_日月光投控",
+        "2395_研華"
+      ],
+      "edges": [
+        {
+          "source": "3017_奇鋐",
+          "target": "AI伺服器與散熱",
+          "hop": 1,
+          "label": "AI伺服器與散熱"
+        },
+        {
+          "source": "3017_奇鋐",
+          "target": "NVIDIA",
+          "hop": 1,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "3017_奇鋐",
+          "target": "Supermicro",
+          "hop": 1,
+          "label": "Supermicro"
+        },
+        {
+          "source": "3017_奇鋐",
+          "target": "Dell",
+          "hop": 1,
+          "label": "Dell"
+        },
+        {
+          "source": "3017_奇鋐",
+          "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+          "hop": 1,
+          "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "2317_鴻海",
+          "hop": 2,
+          "label": "2317_鴻海"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "3017_奇鋐",
+          "hop": 2,
+          "label": "3017_奇鋐"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "Supermicro",
+          "hop": 2,
+          "label": "Supermicro"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "Dell",
+          "hop": 2,
+          "label": "Dell"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "AI伺服器與散熱",
+          "hop": 2,
+          "label": "AI伺服器與散熱"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 2,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "AI伺服器與散熱",
+          "hop": 2,
+          "label": "AI伺服器與散熱"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "邊緣AI與機器人",
+          "hop": 2,
+          "label": "邊緣AI與機器人"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2330_台積電",
+          "hop": 2,
+          "label": "2330_台積電"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3711_日月光投控",
+          "hop": 2,
+          "label": "3711_日月光投控"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2317_鴻海",
+          "hop": 2,
+          "label": "2317_鴻海"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3017_奇鋐",
+          "hop": 2,
+          "label": "3017_奇鋐"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2395_研華",
+          "hop": 2,
+          "label": "2395_研華"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2359_所羅門",
+          "hop": 2,
+          "label": "2359_所羅門"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "hop": 2,
+          "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+          "hop": 2,
+          "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+          "hop": 2,
+          "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        }
+      ]
+    },
+    "3450": {
+      "root": "3450_聯鈞",
+      "hop1_nodes": [
+        "矽光子與CPO",
+        "Broadcom",
+        "Marvell",
+        "Coherent",
+        "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+      ],
+      "hop2_nodes": [
+        "3163_波若威",
+        "NVIDIA",
+        "先進製程與CoWoS封裝",
+        "2330_台積電",
+        "3711_日月光投控",
+        "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+      ],
+      "edges": [
+        {
+          "source": "3450_聯鈞",
+          "target": "矽光子與CPO",
+          "hop": 1,
+          "label": "矽光子與CPO"
+        },
+        {
+          "source": "3450_聯鈞",
+          "target": "Broadcom",
+          "hop": 1,
+          "label": "Broadcom"
+        },
+        {
+          "source": "3450_聯鈞",
+          "target": "Marvell",
+          "hop": 1,
+          "label": "Marvell"
+        },
+        {
+          "source": "3450_聯鈞",
+          "target": "Coherent",
+          "hop": 1,
+          "label": "Coherent"
+        },
+        {
+          "source": "3450_聯鈞",
+          "target": "2026-12-12_CPO矽光子6.4T擴產與多空分歧",
+          "hop": 1,
+          "label": "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "3450_聯鈞",
+          "hop": 2,
+          "label": "3450_聯鈞"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "3163_波若威",
+          "hop": 2,
+          "label": "3163_波若威"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "Broadcom",
+          "hop": 2,
+          "label": "Broadcom"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "Marvell",
+          "hop": 2,
+          "label": "Marvell"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "Coherent",
+          "hop": 2,
+          "label": "Coherent"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "矽光子與CPO",
+          "hop": 2,
+          "label": "矽光子與CPO"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "Broadcom",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 2,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "Broadcom",
+          "target": "矽光子與CPO",
+          "hop": 2,
+          "label": "矽光子與CPO"
+        },
+        {
+          "source": "Broadcom",
+          "target": "2330_台積電",
+          "hop": 2,
+          "label": "2330_台積電"
+        },
+        {
+          "source": "Broadcom",
+          "target": "3711_日月光投控",
+          "hop": 2,
+          "label": "3711_日月光投控"
+        },
+        {
+          "source": "Broadcom",
+          "target": "3450_聯鈞",
+          "hop": 2,
+          "label": "3450_聯鈞"
+        },
+        {
+          "source": "Broadcom",
+          "target": "3163_波若威",
+          "hop": 2,
+          "label": "3163_波若威"
+        },
+        {
+          "source": "Broadcom",
+          "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "hop": 2,
+          "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        },
+        {
+          "source": "Broadcom",
+          "target": "2026-12-12_CPO矽光子6.4T擴產與多空分歧",
+          "hop": 2,
+          "label": "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+        },
+        {
+          "source": "Broadcom",
+          "target": "Broadcom",
+          "hop": 2,
+          "label": "Broadcom"
+        },
+        {
+          "source": "Marvell",
+          "target": "矽光子與CPO",
+          "hop": 2,
+          "label": "矽光子與CPO"
+        },
+        {
+          "source": "Marvell",
+          "target": "3450_聯鈞",
+          "hop": 2,
+          "label": "3450_聯鈞"
+        },
+        {
+          "source": "Marvell",
+          "target": "3163_波若威",
+          "hop": 2,
+          "label": "3163_波若威"
+        }
+      ]
+    },
+    "3163": {
+      "root": "3163_波若威",
+      "hop1_nodes": [
+        "矽光子與CPO",
+        "Broadcom",
+        "Marvell",
+        "Coherent",
+        "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+      ],
+      "hop2_nodes": [
+        "3450_聯鈞",
+        "NVIDIA",
+        "先進製程與CoWoS封裝",
+        "2330_台積電",
+        "3711_日月光投控",
+        "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+      ],
+      "edges": [
+        {
+          "source": "3163_波若威",
+          "target": "矽光子與CPO",
+          "hop": 1,
+          "label": "矽光子與CPO"
+        },
+        {
+          "source": "3163_波若威",
+          "target": "Broadcom",
+          "hop": 1,
+          "label": "Broadcom"
+        },
+        {
+          "source": "3163_波若威",
+          "target": "Marvell",
+          "hop": 1,
+          "label": "Marvell"
+        },
+        {
+          "source": "3163_波若威",
+          "target": "Coherent",
+          "hop": 1,
+          "label": "Coherent"
+        },
+        {
+          "source": "3163_波若威",
+          "target": "2026-12-12_CPO矽光子6.4T擴產與多空分歧",
+          "hop": 1,
+          "label": "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "3450_聯鈞",
+          "hop": 2,
+          "label": "3450_聯鈞"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "3163_波若威",
+          "hop": 2,
+          "label": "3163_波若威"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "Broadcom",
+          "hop": 2,
+          "label": "Broadcom"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "Marvell",
+          "hop": 2,
+          "label": "Marvell"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "Coherent",
+          "hop": 2,
+          "label": "Coherent"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "矽光子與CPO",
+          "hop": 2,
+          "label": "矽光子與CPO"
+        },
+        {
+          "source": "矽光子與CPO",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "Broadcom",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 2,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "Broadcom",
+          "target": "矽光子與CPO",
+          "hop": 2,
+          "label": "矽光子與CPO"
+        },
+        {
+          "source": "Broadcom",
+          "target": "2330_台積電",
+          "hop": 2,
+          "label": "2330_台積電"
+        },
+        {
+          "source": "Broadcom",
+          "target": "3711_日月光投控",
+          "hop": 2,
+          "label": "3711_日月光投控"
+        },
+        {
+          "source": "Broadcom",
+          "target": "3450_聯鈞",
+          "hop": 2,
+          "label": "3450_聯鈞"
+        },
+        {
+          "source": "Broadcom",
+          "target": "3163_波若威",
+          "hop": 2,
+          "label": "3163_波若威"
+        },
+        {
+          "source": "Broadcom",
+          "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "hop": 2,
+          "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        },
+        {
+          "source": "Broadcom",
+          "target": "2026-12-12_CPO矽光子6.4T擴產與多空分歧",
+          "hop": 2,
+          "label": "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+        },
+        {
+          "source": "Broadcom",
+          "target": "Broadcom",
+          "hop": 2,
+          "label": "Broadcom"
+        },
+        {
+          "source": "Marvell",
+          "target": "矽光子與CPO",
+          "hop": 2,
+          "label": "矽光子與CPO"
+        },
+        {
+          "source": "Marvell",
+          "target": "3450_聯鈞",
+          "hop": 2,
+          "label": "3450_聯鈞"
+        },
+        {
+          "source": "Marvell",
+          "target": "3163_波若威",
+          "hop": 2,
+          "label": "3163_波若威"
+        }
+      ]
+    },
+    "2395": {
+      "root": "2395_研華",
+      "hop1_nodes": [
+        "邊緣AI與機器人",
+        "NVIDIA",
+        "Jetson",
+        "Tesla",
+        "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+      ],
+      "hop2_nodes": [
+        "2359_所羅門",
+        "先進製程與CoWoS封裝",
+        "AI伺服器與散熱",
+        "2330_台積電",
+        "3711_日月光投控",
+        "2317_鴻海"
+      ],
+      "edges": [
+        {
+          "source": "2395_研華",
+          "target": "邊緣AI與機器人",
+          "hop": 1,
+          "label": "邊緣AI與機器人"
+        },
+        {
+          "source": "2395_研華",
+          "target": "NVIDIA",
+          "hop": 1,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "2395_研華",
+          "target": "Jetson",
+          "hop": 1,
+          "label": "Jetson"
+        },
+        {
+          "source": "2395_研華",
+          "target": "Tesla",
+          "hop": 1,
+          "label": "Tesla"
+        },
+        {
+          "source": "2395_研華",
+          "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+          "hop": 1,
+          "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "2395_研華",
+          "hop": 2,
+          "label": "2395_研華"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "2359_所羅門",
+          "hop": 2,
+          "label": "2359_所羅門"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "Jetson",
+          "hop": 2,
+          "label": "Jetson"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "Tesla",
+          "hop": 2,
+          "label": "Tesla"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "邊緣AI與機器人",
+          "hop": 2,
+          "label": "邊緣AI與機器人"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 2,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "AI伺服器與散熱",
+          "hop": 2,
+          "label": "AI伺服器與散熱"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "邊緣AI與機器人",
+          "hop": 2,
+          "label": "邊緣AI與機器人"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2330_台積電",
+          "hop": 2,
+          "label": "2330_台積電"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3711_日月光投控",
+          "hop": 2,
+          "label": "3711_日月光投控"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2317_鴻海",
+          "hop": 2,
+          "label": "2317_鴻海"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3017_奇鋐",
+          "hop": 2,
+          "label": "3017_奇鋐"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2395_研華",
+          "hop": 2,
+          "label": "2395_研華"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2359_所羅門",
+          "hop": 2,
+          "label": "2359_所羅門"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "hop": 2,
+          "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+          "hop": 2,
+          "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+          "hop": 2,
+          "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        }
+      ]
+    },
+    "2359": {
+      "root": "2359_所羅門",
+      "hop1_nodes": [
+        "邊緣AI與機器人",
+        "NVIDIA",
+        "Jetson",
+        "Tesla",
+        "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+      ],
+      "hop2_nodes": [
+        "2395_研華",
+        "先進製程與CoWoS封裝",
+        "AI伺服器與散熱",
+        "2330_台積電",
+        "3711_日月光投控",
+        "2317_鴻海"
+      ],
+      "edges": [
+        {
+          "source": "2359_所羅門",
+          "target": "邊緣AI與機器人",
+          "hop": 1,
+          "label": "邊緣AI與機器人"
+        },
+        {
+          "source": "2359_所羅門",
+          "target": "NVIDIA",
+          "hop": 1,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "2359_所羅門",
+          "target": "Jetson",
+          "hop": 1,
+          "label": "Jetson"
+        },
+        {
+          "source": "2359_所羅門",
+          "target": "Tesla",
+          "hop": 1,
+          "label": "Tesla"
+        },
+        {
+          "source": "2359_所羅門",
+          "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+          "hop": 1,
+          "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "2395_研華",
+          "hop": 2,
+          "label": "2395_研華"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "2359_所羅門",
+          "hop": 2,
+          "label": "2359_所羅門"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "Jetson",
+          "hop": 2,
+          "label": "Jetson"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "Tesla",
+          "hop": 2,
+          "label": "Tesla"
+        },
+        {
+          "source": "邊緣AI與機器人",
+          "target": "邊緣AI與機器人",
+          "hop": 2,
+          "label": "邊緣AI與機器人"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "先進製程與CoWoS封裝",
+          "hop": 2,
+          "label": "先進製程與CoWoS封裝"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "AI伺服器與散熱",
+          "hop": 2,
+          "label": "AI伺服器與散熱"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "邊緣AI與機器人",
+          "hop": 2,
+          "label": "邊緣AI與機器人"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2330_台積電",
+          "hop": 2,
+          "label": "2330_台積電"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3711_日月光投控",
+          "hop": 2,
+          "label": "3711_日月光投控"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2317_鴻海",
+          "hop": 2,
+          "label": "2317_鴻海"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "3017_奇鋐",
+          "hop": 2,
+          "label": "3017_奇鋐"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2395_研華",
+          "hop": 2,
+          "label": "2395_研華"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2359_所羅門",
+          "hop": 2,
+          "label": "2359_所羅門"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "hop": 2,
+          "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+          "hop": 2,
+          "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+          "hop": 2,
+          "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
+        }
+      ]
+    },
+    "1519": {
+      "root": "1519_華城",
+      "hop1_nodes": [
+        "重電與綠能儲能",
+        "GE_Vernova",
+        "Eaton",
+        "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+      ],
+      "hop2_nodes": [
+        "1513_中興電"
+      ],
+      "edges": [
+        {
+          "source": "1519_華城",
+          "target": "重電與綠能儲能",
+          "hop": 1,
+          "label": "重電與綠能儲能"
+        },
+        {
+          "source": "1519_華城",
+          "target": "GE_Vernova",
+          "hop": 1,
+          "label": "GE Vernova"
+        },
+        {
+          "source": "1519_華城",
+          "target": "Eaton",
+          "hop": 1,
+          "label": "Eaton"
+        },
+        {
+          "source": "1519_華城",
+          "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "hop": 1,
+          "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+        },
+        {
+          "source": "重電與綠能儲能",
+          "target": "1519_華城",
+          "hop": 2,
+          "label": "1519_華城"
+        },
+        {
+          "source": "重電與綠能儲能",
+          "target": "1513_中興電",
+          "hop": 2,
+          "label": "1513_中興電"
+        },
+        {
+          "source": "重電與綠能儲能",
+          "target": "GE_Vernova",
+          "hop": 2,
+          "label": "GE Vernova"
+        },
+        {
+          "source": "重電與綠能儲能",
+          "target": "Eaton",
+          "hop": 2,
+          "label": "Eaton"
+        },
+        {
+          "source": "重電與綠能儲能",
+          "target": "重電與綠能儲能",
+          "hop": 2,
+          "label": "重電與綠能儲能"
+        },
+        {
+          "source": "GE_Vernova",
+          "target": "重電與綠能儲能",
+          "hop": 2,
+          "label": "重電與綠能儲能"
+        },
+        {
+          "source": "GE_Vernova",
+          "target": "1519_華城",
+          "hop": 2,
+          "label": "1519_華城"
+        },
+        {
+          "source": "GE_Vernova",
+          "target": "1513_中興電",
+          "hop": 2,
+          "label": "1513_中興電"
+        },
+        {
+          "source": "GE_Vernova",
+          "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "hop": 2,
+          "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+        },
+        {
+          "source": "GE_Vernova",
+          "target": "GE_Vernova",
+          "hop": 2,
+          "label": "GE Vernova"
+        },
+        {
+          "source": "Eaton",
+          "target": "重電與綠能儲能",
+          "hop": 2,
+          "label": "重電與綠能儲能"
+        },
+        {
+          "source": "Eaton",
+          "target": "1519_華城",
+          "hop": 2,
+          "label": "1519_華城"
+        },
+        {
+          "source": "Eaton",
+          "target": "1513_中興電",
+          "hop": 2,
+          "label": "1513_中興電"
+        },
+        {
+          "source": "Eaton",
+          "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "hop": 2,
+          "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+        },
+        {
+          "source": "Eaton",
+          "target": "Eaton",
+          "hop": 2,
+          "label": "Eaton"
+        },
+        {
+          "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "target": "GE_Vernova",
+          "hop": 2,
+          "label": "GE Vernova"
+        },
+        {
+          "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "target": "Eaton",
+          "hop": 2,
+          "label": "Eaton"
+        },
+        {
+          "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "target": "重電與綠能儲能",
+          "hop": 2,
+          "label": "重電與綠能儲能"
+        },
+        {
+          "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "target": "1519_華城",
+          "hop": 2,
+          "label": "1519_華城"
+        },
+        {
+          "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "target": "1513_中興電",
+          "hop": 2,
+          "label": "1513_中興電"
+        }
+      ]
+    },
+    "1513": {
+      "root": "1513_中興電",
+      "hop1_nodes": [
+        "重電與綠能儲能",
+        "GE_Vernova",
+        "Eaton",
+        "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+      ],
+      "hop2_nodes": [
+        "1519_華城"
+      ],
+      "edges": [
+        {
+          "source": "1513_中興電",
+          "target": "重電與綠能儲能",
+          "hop": 1,
+          "label": "重電與綠能儲能"
+        },
+        {
+          "source": "1513_中興電",
+          "target": "GE_Vernova",
+          "hop": 1,
+          "label": "GE Vernova"
+        },
+        {
+          "source": "1513_中興電",
+          "target": "Eaton",
+          "hop": 1,
+          "label": "Eaton"
+        },
+        {
+          "source": "1513_中興電",
+          "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "hop": 1,
+          "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+        },
+        {
+          "source": "重電與綠能儲能",
+          "target": "1519_華城",
+          "hop": 2,
+          "label": "1519_華城"
+        },
+        {
+          "source": "重電與綠能儲能",
+          "target": "1513_中興電",
+          "hop": 2,
+          "label": "1513_中興電"
+        },
+        {
+          "source": "重電與綠能儲能",
+          "target": "GE_Vernova",
+          "hop": 2,
+          "label": "GE Vernova"
+        },
+        {
+          "source": "重電與綠能儲能",
+          "target": "Eaton",
+          "hop": 2,
+          "label": "Eaton"
+        },
+        {
+          "source": "重電與綠能儲能",
+          "target": "重電與綠能儲能",
+          "hop": 2,
+          "label": "重電與綠能儲能"
+        },
+        {
+          "source": "GE_Vernova",
+          "target": "重電與綠能儲能",
+          "hop": 2,
+          "label": "重電與綠能儲能"
+        },
+        {
+          "source": "GE_Vernova",
+          "target": "1519_華城",
+          "hop": 2,
+          "label": "1519_華城"
+        },
+        {
+          "source": "GE_Vernova",
+          "target": "1513_中興電",
+          "hop": 2,
+          "label": "1513_中興電"
+        },
+        {
+          "source": "GE_Vernova",
+          "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "hop": 2,
+          "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+        },
+        {
+          "source": "GE_Vernova",
+          "target": "GE_Vernova",
+          "hop": 2,
+          "label": "GE Vernova"
+        },
+        {
+          "source": "Eaton",
+          "target": "重電與綠能儲能",
+          "hop": 2,
+          "label": "重電與綠能儲能"
+        },
+        {
+          "source": "Eaton",
+          "target": "1519_華城",
+          "hop": 2,
+          "label": "1519_華城"
+        },
+        {
+          "source": "Eaton",
+          "target": "1513_中興電",
+          "hop": 2,
+          "label": "1513_中興電"
+        },
+        {
+          "source": "Eaton",
+          "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "hop": 2,
+          "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+        },
+        {
+          "source": "Eaton",
+          "target": "Eaton",
+          "hop": 2,
+          "label": "Eaton"
+        },
+        {
+          "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "target": "GE_Vernova",
+          "hop": 2,
+          "label": "GE Vernova"
+        },
+        {
+          "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "target": "Eaton",
+          "hop": 2,
+          "label": "Eaton"
+        },
+        {
+          "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "target": "重電與綠能儲能",
+          "hop": 2,
+          "label": "重電與綠能儲能"
+        },
+        {
+          "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "target": "1519_華城",
+          "hop": 2,
+          "label": "1519_華城"
+        },
+        {
+          "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+          "target": "1513_中興電",
+          "hop": 2,
+          "label": "1513_中興電"
+        }
+      ]
+    }
+  }
+}

@@ -3,25 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>台股五大供應鏈 LLM Wiki 知識庫</title>
+  <title>跨市場供應鏈事件推理與多維度股價預測戰情室 — LLM Wiki + LangGraph</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <style>
-    /* 自訂捲軸樣式 */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: transparent; }
     ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
     ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 
-    /* Markdown 內容排版微調 */
-    .wiki-prose h1 { font-size: 1.75rem; font-weight: 800; color: #0f172a; margin-bottom: 0.75rem; padding-bottom: 0.5rem; border-bottom: 1px solid #e2e8f0; }
-    .wiki-prose h2 { font-size: 1.25rem; font-weight: 700; color: #1e293b; margin-top: 1.5rem; margin-bottom: 0.5rem; }
-    .wiki-prose h3 { font-size: 1.05rem; font-weight: 700; color: #1d4ed8; background: #eff6ff; padding: 0.4rem 0.75rem; border-left: 4px solid #2563eb; border-radius: 0 0.5rem 0.5rem 0; margin-top: 1.25rem; margin-bottom: 0.75rem; }
-    .wiki-prose p { color: #334155; line-height: 1.75; margin-bottom: 0.85rem; font-size: 0.95rem; }
-    .wiki-prose ul, .wiki-prose ol { padding-left: 1.35rem; margin-bottom: 1rem; color: #334155; font-size: 0.95rem; line-height: 1.75; }
+    .wiki-prose h1 { font-size: 1.55rem; font-weight: 800; color: #0f172a; margin-bottom: 0.75rem; padding-bottom: 0.5rem; border-bottom: 1px solid #e2e8f0; }
+    .wiki-prose h2 { font-size: 1.2rem; font-weight: 700; color: #1e293b; margin-top: 1.4rem; margin-bottom: 0.5rem; }
+    .wiki-prose h3 { font-size: 1.0rem; font-weight: 700; color: #1d4ed8; background: #eff6ff; padding: 0.4rem 0.75rem; border-left: 4px solid #2563eb; border-radius: 0 0.5rem 0.5rem 0; margin-top: 1.2rem; margin-bottom: 0.65rem; }
+    .wiki-prose p { color: #334155; line-height: 1.75; margin-bottom: 0.75rem; font-size: 0.92rem; }
+    .wiki-prose ul, .wiki-prose ol { padding-left: 1.3rem; margin-bottom: 0.9rem; color: #334155; font-size: 0.92rem; line-height: 1.75; }
     .wiki-prose ul { list-style-type: disc; }
     .wiki-prose ol { list-style-type: decimal; }
-    .wiki-prose li { margin-bottom: 0.35rem; }
+    .wiki-prose li { margin-bottom: 0.3rem; }
     .wiki-prose strong { color: #0f172a; font-weight: 700; }
     .wiki-prose code { background: #f1f5f9; color: #0f172a; padding: 0.15rem 0.4rem; border-radius: 0.35rem; font-size: 0.85em; border: 1px solid #e2e8f0; }
     .wiki-prose pre { background: #0f172a; color: #f8fafc; padding: 1rem; border-radius: 0.75rem; overflow-x: auto; margin: 1rem 0; font-size: 0.85rem; }
@@ -31,154 +29,229 @@
 <body class="bg-slate-50 text-slate-800 h-screen flex flex-col overflow-hidden font-sans antialiased">
 
   <!-- 頂部導覽列 -->
-  <header class="bg-white border-b border-slate-200 px-4 sm:px-6 h-14 flex items-center justify-between shrink-0 z-10">
-    <div class="flex items-center gap-2.5">
-      <span class="w-2.5 h-2.5 rounded-full bg-blue-600 animate-pulse"></span>
-      <h1 class="font-bold text-slate-900 text-base sm:text-lg tracking-tight">台股五大供應鏈 LLM Wiki 知識庫</h1>
+  <header class="bg-white border-b border-slate-200 px-4 sm:px-6 h-14 flex items-center justify-between shrink-0 z-20 gap-3">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <span class="w-2.5 h-2.5 rounded-full bg-blue-600 animate-pulse shrink-0"></span>
+      <h1 class="font-bold text-slate-900 text-sm sm:text-base tracking-tight truncate">
+        台股跨市場供應鏈 AI 預測戰情室 <span class="hidden lg:inline text-slate-400 font-normal">| LangGraph × 2-Hop Wiki × XGBoost/SHAP</span>
+      </h1>
     </div>
 
-    <div class="flex items-center gap-2 sm:gap-3">
+    <div class="flex items-center gap-2 shrink-0">
+      <!-- 視圖切換按鈕 -->
+      <div class="inline-flex bg-slate-100 p-0.5 rounded-lg border border-slate-200">
+        <button id="tab-btn-warroom" onclick="switchView('warroom')"
+                class="px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-blue-700 shadow-sm transition">
+          📊 AI 預測戰情室
+        </button>
+        <button id="tab-btn-wiki" onclick="switchView('wiki')"
+                class="px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900 transition">
+          📚 Wiki 知識圖譜
+        </button>
+      </div>
+
       <a href="./slides.html"
-         class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition flex items-center gap-1.5">
+         class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200 transition flex items-center gap-1">
         <span>🎓</span>
-        <span class="hidden sm:inline">新手教學簡報</span>
-        <span class="sm:hidden">簡報</span>
+        <span class="hidden sm:inline">教學簡報</span>
       </a>
 
       <button onclick="toggleChatDrawer()"
-              class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 hover:bg-blue-500 text-white shadow-sm transition flex items-center gap-1.5">
+              class="px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 hover:bg-blue-500 text-white shadow-sm transition flex items-center gap-1">
         <span>🤖</span>
-        <span>問問呆萌研究員</span>
+        <span class="hidden sm:inline">RAG 問答</span>
       </button>
 
-      <span id="last-updated" class="hidden md:inline-block text-xs font-mono bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md border border-slate-200">
+      <span id="last-updated" class="hidden xl:inline-block text-xs font-mono bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md border border-slate-200">
         載入中...
       </span>
     </div>
   </header>
 
-  <!-- 主工作區：左側目錄 + 右側閱讀區 -->
-  <div class="flex-1 flex overflow-hidden relative">
-
-    <!-- 左側導覽側邊欄 -->
+  <!-- ==================== 視圖一：AI 預測戰情室 ==================== -->
+  <div id="view-warroom" class="flex-1 flex overflow-hidden">
+    <!-- 左側 10 檔核心標的清單 -->
     <aside class="w-72 sm:w-80 bg-white border-r border-slate-200 flex flex-col shrink-0 overflow-hidden">
-      <!-- 搜尋與篩選區 -->
+      <div class="p-3 border-b border-slate-100 bg-slate-50/70">
+        <div class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">五大前景供應鏈 × 10 檔核心標的</div>
+        <div class="text-[11px] text-slate-400 mt-0.5" id="wr-meta-subtitle">基準日 N=5 交易日累積報酬預測</div>
+      </div>
+      <div id="wr-stock-list" class="flex-1 overflow-y-auto p-3 space-y-4">
+        <div class="text-xs text-slate-400 text-center py-8">載入預測模型結果中...</div>
+      </div>
+    </aside>
+
+    <!-- 右側預測與可解釋性儀表板 -->
+    <main class="flex-1 overflow-y-auto p-4 sm:p-7">
+      <div id="wr-detail-root" class="max-w-5xl mx-auto space-y-5">
+        <div class="bg-white border border-slate-200 rounded-2xl p-8 text-center text-slate-400 text-sm">
+          正在讀取 outputs/latest_predictions.json ...
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- ==================== 視圖二：Wiki 知識圖譜瀏覽器 ==================== -->
+  <div id="view-wiki" class="hidden flex-1 flex overflow-hidden">
+    <aside class="w-72 sm:w-80 bg-white border-r border-slate-200 flex flex-col shrink-0 overflow-hidden">
       <div class="p-3 border-b border-slate-100 space-y-2">
         <div class="relative">
           <input type="text" id="search-input" oninput="handleSearch(this.value)"
-                 placeholder="搜尋公司、技術或關鍵字..."
+                 placeholder="搜尋公司、美股龍頭或事件關鍵字..."
                  class="w-full pl-8 pr-7 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:border-blue-500 focus:bg-white transition" />
           <span class="absolute left-2.5 top-1.5 text-slate-400 text-xs">🔍</span>
           <button id="clear-search-btn" onclick="clearFilter()"
                   class="hidden absolute right-2 top-1.5 text-slate-400 hover:text-slate-600 text-xs font-bold">✕</button>
         </div>
 
-        <!-- 雙向連結篩選提示條 -->
         <div id="entity-filter-banner" class="hidden bg-blue-50 border border-blue-200 rounded-lg px-2.5 py-1.5 flex items-center justify-between text-xs">
-          <span class="text-blue-800 truncate">標籤篩選：<strong id="entity-filter-name"></strong></span>
+          <span class="text-blue-800 truncate">雙向連結篩選：<strong id="entity-filter-name"></strong></span>
           <button onclick="clearFilter()" class="text-blue-600 hover:text-blue-800 font-semibold ml-2 shrink-0">清除</button>
         </div>
       </div>
 
-      <!-- 目錄清單 -->
       <div id="sidebar-tree" class="flex-1 overflow-y-auto p-3 space-y-4">
-        <div class="text-xs text-slate-400 text-center py-8">正在讀取知識庫目錄...</div>
+        <div class="text-xs text-slate-400 text-center py-8">正在讀取雙層知識圖譜...</div>
       </div>
     </aside>
 
-    <!-- 右側主閱讀卡片 -->
     <main class="flex-1 overflow-y-auto p-4 sm:p-8">
       <div class="max-w-3xl mx-auto">
-        <!-- 麵包屑路徑 -->
-        <div id="breadcrumb" class="text-xs font-mono text-slate-400 mb-3 flex items-center justify-between">
+        <div id="breadcrumb" class="text-xs font-mono text-slate-400 mb-3 flex items-center justify-between flex-wrap gap-2">
           <span>/AGENTS.md</span>
-          <span class="text-slate-400">提示：點擊文內藍色標籤可篩選跨類股關聯筆記</span>
+          <span class="text-slate-400">點擊文內藍色 [[雙向連結]] 膠囊可跳轉節點或篩選跨市場關聯</span>
         </div>
 
-        <!-- 筆記白底卡片 -->
         <article id="content-card" class="bg-white border border-slate-200 rounded-2xl shadow-sm p-6 sm:p-10 min-h-[500px] wiki-prose">
           <div class="text-slate-400 text-sm">正在載入文件內容...</div>
         </article>
       </div>
     </main>
+  </div>
 
-    <!-- 右側滑出式「呆萌研究員 AI 問答」抽屜 -->
-    <div id="chat-drawer" class="hidden fixed inset-y-0 right-0 w-full sm:w-96 bg-white border-l border-slate-200 shadow-2xl z-30 flex flex-col">
-      <!-- 抽屜標題列 -->
-      <div class="px-4 py-3.5 bg-slate-900 text-white flex items-center justify-between shrink-0">
-        <div>
-          <div class="font-bold text-sm flex items-center gap-1.5">
-            <span>🤖</span>
-            <span>呆萌型供應鏈研究員</span>
-          </div>
-          <div class="text-[11px] text-slate-400">僅根據本 Wiki 累積筆記回答，不胡亂編造</div>
+  <!-- ==================== 右側滑出式 RAG 問答抽屜 ==================== -->
+  <div id="chat-drawer" class="hidden fixed inset-y-0 right-0 w-full sm:w-96 bg-white border-l border-slate-200 shadow-2xl z-30 flex flex-col">
+    <div class="px-4 py-3.5 bg-slate-900 text-white flex items-center justify-between shrink-0">
+      <div>
+        <div class="font-bold text-sm flex items-center gap-1.5">
+          <span>🤖</span>
+          <span>供應鏈因果研究員 (RAG)</span>
         </div>
-        <button onclick="toggleChatDrawer()" class="text-slate-400 hover:text-white text-lg px-2">✕</button>
+        <div class="text-[11px] text-slate-400">結合 2-Hop Wiki 圖譜與 XGBoost/SHAP 最新預測</div>
       </div>
-
-      <!-- API Key 設定列 -->
-      <div class="p-3 bg-slate-50 border-b border-slate-200 text-xs shrink-0">
-        <div class="flex items-center justify-between mb-1">
-          <span class="font-semibold text-slate-700">Groq API Key（僅存於本機瀏覽器）</span>
-          <span id="key-status" class="text-[11px] text-slate-400">未設定</span>
-        </div>
-        <div class="flex gap-1.5">
-          <input type="password" id="groq-key-input" placeholder="貼上 gsk_ 開頭的金鑰..."
-                 class="flex-1 px-2.5 py-1.5 bg-white border border-slate-200 rounded-lg focus:outline-none focus:border-blue-500 font-mono text-xs" />
-          <button onclick="saveApiKey()" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg font-medium">
-            儲存
-          </button>
-        </div>
-      </div>
-
-      <!-- 對話訊息區 -->
-      <div id="chat-messages" class="flex-1 overflow-y-auto p-4 space-y-3 text-xs leading-relaxed">
-        <div class="bg-blue-50 border border-blue-100 text-slate-700 p-3 rounded-2xl rounded-tl-none">
-          你好！我是你的呆萌型台股研究員 🤓<br/>
-          我已經把目前知識庫裡的 <strong>五大供應鏈筆記</strong> 全部讀進腦袋了。你可以直接點下方問題，或輸入任何想查詢的產業動態！
-        </div>
-
-        <!-- 快捷提問按鈕 -->
-        <div class="space-y-1.5 pt-1">
-          <div class="text-[11px] text-slate-400 font-medium">💡 現場 Demo 快捷提問：</div>
-          <button onclick="askPreset('請幫我總結目前知識庫中，五大供應鏈各自有哪些最新重點事件？')"
-                  class="w-full text-left px-3 py-2 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-200 text-slate-700 transition">
-            1. 總結目前五大供應鏈各自有哪些最新重點？
-          </button>
-          <button onclick="askPreset('目前知識庫裡有提到哪些關於台積電或 CoWoS 的動態？')"
-                  class="w-full text-left px-3 py-2 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-200 text-slate-700 transition">
-            2. 知識庫裡提到哪些台積電或 CoWoS 的動態？
-          </button>
-          <button onclick="askPreset('用完全不懂科技股的新手也聽得懂的白話，解釋水冷散熱跟矽光子在解決什麼問題？')"
-                  class="w-full text-left px-3 py-2 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-200 text-slate-700 transition">
-            3. 用白話解釋水冷散熱跟矽光子在解決什麼問題？
-          </button>
-        </div>
-      </div>
-
-      <!-- 輸入框 -->
-      <form onsubmit="handleChatSubmit(event)" class="p-3 border-t border-slate-200 bg-white flex gap-2 shrink-0">
-        <input type="text" id="chat-input" placeholder="輸入問題（例如：重電最近有什麼消息？）"
-               class="flex-1 px-3 py-2 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-blue-500 focus:bg-white" />
-        <button type="submit" id="chat-send-btn"
-                class="px-3.5 py-2 bg-blue-600 hover:bg-blue-500 disabled:opacity-40 text-white rounded-xl text-xs font-semibold transition">
-          送出
-        </button>
-      </form>
+      <button onclick="toggleChatDrawer()" class="text-slate-400 hover:text-white text-lg px-2">✕</button>
     </div>
 
+    <div class="p-3 bg-slate-50 border-b border-slate-200 text-xs shrink-0">
+      <div class="flex items-center justify-between mb-1">
+        <span class="font-semibold text-slate-700">Groq API Key（僅存於本機瀏覽器）</span>
+        <span id="key-status" class="text-[11px] text-slate-400">未設定</span>
+      </div>
+      <div class="flex gap-1.5">
+        <input type="password" id="groq-key-input" placeholder="貼上 gsk_ 開頭的金鑰..."
+               class="flex-1 px-2.5 py-1.5 bg-white border border-slate-200 rounded-lg focus:outline-none focus:border-blue-500 font-mono text-xs" />
+        <button onclick="saveApiKey()" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg font-medium">
+          儲存
+        </button>
+      </div>
+    </div>
+
+    <div id="chat-messages" class="flex-1 overflow-y-auto p-4 space-y-3 text-xs leading-relaxed">
+      <div class="bg-blue-50 border border-blue-100 text-slate-700 p-3 rounded-2xl rounded-tl-none">
+        你好！我已同步讀取 <strong>2-Hop 供應鏈 Wiki 節點</strong> 與 <strong>10 檔個股最新 SHAP 量化預測</strong>。請點選下方快捷問題或自由發問！
+      </div>
+
+      <div class="space-y-1.5 pt-1">
+        <div class="text-[11px] text-slate-400 font-medium">💡 快捷提問：</div>
+        <button onclick="askPreset('請比較目前 10 檔核心標的中，未來 5 日預測報酬最高與風險矛盾度最高的標的分別是誰？SHAP 關鍵因子為何？')"
+                class="w-full text-left px-3 py-2 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-200 text-slate-700 transition">
+          1. 比較 10 檔標的之 5 日預測排名與 SHAP 歸因？
+        </button>
+        <button onclick="askPreset('NVIDIA 與 Broadcom 最新動態是如何透過 2-Hop 供應鏈圖譜傳導至 2330 台積電與 3017 奇鋐的？')"
+                class="w-full text-left px-3 py-2 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-200 text-slate-700 transition">
+          2. NVIDIA / Broadcom 如何傳導至台積電與奇鋐？
+        </button>
+        <button onclick="askPreset('這次消融實驗中，加入 2-Hop Wiki 因果量化特徵比起純金融數值或單篇新聞情緒帶來什麼改善？')"
+                class="w-full text-left px-3 py-2 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-200 text-slate-700 transition">
+          3. 消融實驗中 Proposed Model 比 Baseline 改善了什麼？
+        </button>
+      </div>
+    </div>
+
+    <form onsubmit="handleChatSubmit(event)" class="p-3 border-t border-slate-200 bg-white flex gap-2 shrink-0">
+      <input type="text" id="chat-input" placeholder="輸入問題（例如：奇鋐目前的事件衝擊分數與風險？）"
+             class="flex-1 px-3 py-2 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-blue-500 focus:bg-white" />
+      <button type="submit" id="chat-send-btn"
+              class="px-3.5 py-2 bg-blue-600 hover:bg-blue-500 disabled:opacity-40 text-white rounded-xl text-xs font-semibold transition">
+        送出
+      </button>
+    </form>
   </div>
 
   <script>
-    let manifestData = { updated_at: "", sectors: {} };
-    // 快取所有筆記內容供全文檢索、雙向連結過濾與 AI RAG 問答使用
+    let manifestData = { updated_at: "", entities: [], chains: [], events: [], sectors: {} };
+    let predictionsBundle = { base_date: "", generated_at: "", predictions: [] };
+    let ablationData = null;
     const notesCache = {};
+    let activeView = "warroom";
+    let selectedTicker = "2330";
     let activePath = "AGENTS.md";
     let currentFilter = "";
+    let activeEquityWindow = "full_cycle";
 
-    // 初始化：載入 AGENTS.md 與 manifest.json
-    async function initWiki() {
-      // 檢查本機是否有存過 API Key
+    function switchEquityWindow(win) {
+      activeEquityWindow = win;
+      renderWarRoomDetail();
+    }
+
+    function getTickerAccuracy(p) {
+      if (p && p.historical_accuracy) return p.historical_accuracy;
+      if (ablationData && ablationData.ticker_accuracy && p && ablationData.ticker_accuracy[p.ticker]) {
+        return ablationData.ticker_accuracy[p.ticker];
+      }
+      return null;
+    }
+
+    function escapeHtml(s) {
+      return String(s || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function switchView(viewName) {
+      activeView = viewName;
+      const wrEl = document.getElementById("view-warroom");
+      const wkEl = document.getElementById("view-wiki");
+      const btnWr = document.getElementById("tab-btn-warroom");
+      const btnWk = document.getElementById("tab-btn-wiki");
+
+      if (viewName === "warroom") {
+        wrEl.classList.remove("hidden");
+        wkEl.classList.add("hidden");
+        btnWr.className = "px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-blue-700 shadow-sm transition";
+        btnWk.className = "px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900 transition";
+      } else {
+        wrEl.classList.add("hidden");
+        wkEl.classList.remove("hidden");
+        btnWk.className = "px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-blue-700 shadow-sm transition";
+        btnWr.className = "px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900 transition";
+      }
+    }
+
+    function renderWikiPills(htmlStr) {
+      return htmlStr.replace(/\[\[([^\]]+)\]\]/g, (_, entity) => {
+        const clean = entity.trim();
+        const safe = clean.replace(/'/g, "\\'");
+        return `<button onclick="jumpOrFilterEntity('${safe}')" title="點擊跳轉「${escapeHtml(clean)}」節點或篩選相關筆記"
+                  class="inline-flex items-center px-2 py-0.5 mx-0.5 rounded-md text-xs font-medium bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-600 hover:text-white transition cursor-pointer">
+                  ${escapeHtml(clean)}
+                </button>`;
+      });
+    }
+
+    async function initApp() {
       const savedKey = localStorage.getItem("tw_wiki_groq_key");
       if (savedKey) {
         document.getElementById("groq-key-input").value = savedKey;
@@ -186,31 +259,47 @@
         document.getElementById("key-status").className = "text-[11px] text-emerald-600 font-semibold";
       }
 
-      try {
-        const res = await fetch(`wiki_knowledge/manifest.json?t=${Date.now()}`);
-        if (res.ok) {
-          manifestData = await res.json();
-          document.getElementById("last-updated").innerText = `最後更新：${manifestData.updated_at || "尚無紀錄"}`;
-        }
-      } catch (e) {
-        console.warn("讀取 manifest.json 失敗", e);
+      const t = Date.now();
+      const [manifestRes, predRes, ablRes] = await Promise.allSettled([
+        fetch(`wiki_knowledge/manifest.json?t=${t}`),
+        fetch(`outputs/latest_predictions.json?t=${t}`),
+        fetch(`outputs/ablation_metrics.json?t=${t}`),
+      ]);
+
+      if (manifestRes.status === "fulfilled" && manifestRes.value.ok) {
+        manifestData = await manifestRes.value.json();
+        document.getElementById("last-updated").innerText = `更新：${manifestData.updated_at || "尚無紀錄"}`;
       }
-
-      // 預載 AGENTS.md
-      await fetchNoteContent("AGENTS.md", "AGENTS.md");
-
-      // 背景預載所有分類筆記，支援即時搜尋與 AI 問答
-      const preloadPromises = [];
-      for (const [sector, files] of Object.entries(manifestData.sectors || {})) {
-        for (const file of files) {
-          const path = `wiki_knowledge/${sector}/${file}`;
-          preloadPromises.push(fetchNoteContent(path, path));
+      if (predRes.status === "fulfilled" && predRes.value.ok) {
+        predictionsBundle = await predRes.value.json();
+        if (predictionsBundle.predictions && predictionsBundle.predictions.length > 0) {
+          selectedTicker = predictionsBundle.predictions[0].ticker;
         }
       }
-      await Promise.all(preloadPromises);
+      if (ablRes.status === "fulfilled" && ablRes.value.ok) {
+        ablationData = await ablRes.value.json();
+      }
 
+      // 預載 AGENTS.md、prompts SOP 與新三層 wiki_knowledge
+      const toFetch = [["AGENTS.md", "AGENTS.md"]];
+      for (const sop of ["planner_sop.md", "wiki_compiler_sop.md", "quantifier_rule.md"]) {
+        toFetch.push([`prompts/${sop}`, `prompts/${sop}`]);
+      }
+      for (const folder of ["entities", "chains", "events"]) {
+        for (const f of manifestData[folder] || []) {
+          const p = `wiki_knowledge/${folder}/${f}`;
+          toFetch.push([p, p]);
+        }
+      }
+      await Promise.all(toFetch.map(([k, u]) => fetchNoteContent(k, u)));
+
+      renderWarRoomList();
+      renderWarRoomDetail();
       renderSidebar();
-      openDocument("AGENTS.md", "AGENTS.md");
+      const defaultWiki = (manifestData.entities && manifestData.entities.includes("2330_台積電.md"))
+        ? "wiki_knowledge/entities/2330_台積電.md"
+        : "AGENTS.md";
+      openDocument(defaultWiki, defaultWiki);
     }
 
     async function fetchNoteContent(cacheKey, fetchUrl) {
@@ -222,110 +311,502 @@
           notesCache[cacheKey] = text;
           return text;
         }
-      } catch (e) {
-        console.warn("讀取失敗:", fetchUrl);
-      }
+      } catch (e) {}
       return "";
     }
 
-    // 渲染左側樹狀目錄（支援搜尋與雙向連結過濾）
+    function renderWarRoomList() {
+      const listEl = document.getElementById("wr-stock-list");
+      const preds = predictionsBundle.predictions || [];
+      if (preds.length === 0) {
+        listEl.innerHTML = `<div class="text-xs text-slate-400 text-center py-8">尚無 outputs/latest_predictions.json</div>`;
+        return;
+      }
+      document.getElementById("wr-meta-subtitle").innerText = `基準日 ${predictionsBundle.base_date || ""} · N=${predictionsBundle.horizon_days || 5} 交易日`;
+
+      const groups = {};
+      for (const p of preds) {
+        const ch = p.chain_name || "其他供應鏈";
+        if (!groups[ch]) groups[ch] = [];
+        groups[ch].push(p);
+      }
+
+      let html = "";
+      for (const [chainName, items] of Object.entries(groups)) {
+        html += `<div>
+          <div class="text-[11px] font-bold text-slate-500 px-1.5 mb-1.5 flex items-center justify-between">
+            <span class="truncate">⛓️ ${escapeHtml(chainName)}</span>
+          </div>
+          <div class="space-y-1.5">`;
+        for (const p of items) {
+          const isSel = p.ticker === selectedTicker;
+          const ret = Number(p.predicted_return_pct || 0);
+          const badgeClass = p.predicted_direction === "BULLISH"
+            ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+            : p.predicted_direction === "BEARISH"
+              ? "bg-rose-50 text-rose-700 border-rose-200"
+              : "bg-slate-100 text-slate-600 border-slate-200";
+          const retColor = ret > 0 ? "text-emerald-600" : ret < 0 ? "text-rose-600" : "text-slate-600";
+          const acc = getTickerAccuracy(p);
+          const accBadge = acc
+            ? `<span class="inline-block ml-1 px-1.5 py-0.2 rounded text-[9px] font-mono font-semibold ${acc.dir_acc_pct >= 52 ? 'bg-emerald-50 text-emerald-700 border border-emerald-200' : 'bg-slate-100 text-slate-600 border border-slate-200'}">準確率 ${Number(acc.dir_acc_pct).toFixed(1)}%</span>`
+            : "";
+          html += `
+            <button onclick="selectTicker('${p.ticker}')"
+                    class="w-full text-left p-2.5 rounded-xl border transition flex items-center justify-between gap-2 ${isSel ? 'bg-blue-50/80 border-blue-400 shadow-sm' : 'bg-white border-slate-200 hover:border-blue-300 hover:bg-slate-50'}">
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-slate-900 truncate flex items-center">${escapeHtml(p.ticker)} ${escapeHtml(p.company_name)}${accBadge}</div>
+                <div class="text-[10px] text-slate-400 mt-0.5">收盤 ${p.latest_close} · 信心 ${(Number(p.confidence_score || 0) * 100).toFixed(0)}%</div>
+              </div>
+              <div class="text-right shrink-0">
+                <div class="text-xs font-extrabold font-mono ${retColor}">${ret >= 0 ? "+" : ""}${ret.toFixed(2)}%</div>
+                <span class="inline-block mt-0.5 px-1.5 py-0.2 rounded text-[9px] font-bold border ${badgeClass}">${p.predicted_direction}</span>
+              </div>
+            </button>`;
+        }
+        html += `</div></div>`;
+      }
+      listEl.innerHTML = html;
+    }
+
+    function selectTicker(tk) {
+      selectedTicker = tk;
+      renderWarRoomList();
+      renderWarRoomDetail();
+    }
+
+    function renderWarRoomDetail() {
+      const root = document.getElementById("wr-detail-root");
+      const p = (predictionsBundle.predictions || []).find(x => x.ticker === selectedTicker);
+      if (!p) {
+        root.innerHTML = `<div class="bg-white border border-slate-200 rounded-2xl p-8 text-center text-slate-400">找不到標的 ${escapeHtml(selectedTicker)} 預測資料。</div>`;
+        return;
+      }
+
+      const q = p.llm_quantized_features || {};
+      const fin = p.financial_snapshot || {};
+      const ret = Number(p.predicted_return_pct || 0);
+      const retColor = ret > 0 ? "text-emerald-600" : ret < 0 ? "text-rose-600" : "text-slate-700";
+      const dirBadge = p.predicted_direction === "BULLISH"
+        ? "bg-emerald-100 text-emerald-800 border-emerald-200"
+        : p.predicted_direction === "BEARISH"
+          ? "bg-rose-100 text-rose-800 border-rose-200"
+          : "bg-slate-100 text-slate-700 border-slate-200";
+
+      // 4D 事件量化進度條換算
+      const imp = Number(q.event_impact_score || 0);
+      const impPct = Math.min(100, Math.max(0, ((imp + 5) / 10) * 100));
+      const wt = Number(q.supply_chain_weight || 0);
+      const contra = Number(q.contradiction_index || 0);
+      const tau = Number(q.decay_horizon_days || 7);
+
+      // SHAP 貢獻條圖
+      const shaps = p.shap_top_features || [];
+      const maxShap = Math.max(0.01, ...shaps.map(s => Math.abs(s.shap_value || 0)));
+      const shapBarsHtml = shaps.map(s => {
+        const sv = Number(s.shap_value || 0);
+        const wPct = Math.min(100, (Math.abs(sv) / maxShap) * 100);
+        const isPos = sv >= 0;
+        return `
+          <div class="space-y-1">
+            <div class="flex items-center justify-between text-xs">
+              <span class="font-medium text-slate-700">${escapeHtml(s.label)} <span class="text-[10px] text-slate-400 font-mono">(${escapeHtml(s.value)})</span></span>
+              <span class="font-mono font-bold ${isPos ? 'text-emerald-600' : 'text-rose-600'}">${sv >= 0 ? "+" : ""}${sv.toFixed(4)}</span>
+            </div>
+            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+              <div class="h-full rounded-full ${isPos ? 'bg-emerald-500' : 'bg-rose-500'}" style="width:${wPct.toFixed(1)}%"></div>
+            </div>
+          </div>`;
+      }).join("");
+
+      // 2-Hop Wiki 圖譜節點pills
+      const hop = p.wiki_hop_summary || {};
+      const hop1Pills = (hop.hop1_nodes || []).map(n => `[[${n}]]`).join(" ");
+      const hop2Pills = (hop.hop2_nodes || []).map(n => `[[${n}]]`).join(" ");
+
+      // 消融實驗與 100 萬實盤資金曲線 & 跨景氣表
+      let ablationHtml = "";
+      let equityAndRegimeHtml = "";
+      if (ablationData && ablationData.experiments) {
+        const rows = ablationData.experiments.map((e, idx) => {
+          const isProp = idx === ablationData.experiments.length - 1;
+          return `
+            <tr class="${isProp ? 'bg-blue-50/70 font-semibold text-slate-900' : 'text-slate-600'} border-t border-slate-100">
+              <td class="py-2.5 px-3 text-xs">${escapeHtml(e.name)}</td>
+              <td class="py-2.5 px-2 text-xs font-mono text-right">${Number(e.rmse).toFixed(3)}</td>
+              <td class="py-2.5 px-2 text-xs font-mono text-right">${Number(e.mae).toFixed(3)}</td>
+              <td class="py-2.5 px-2 text-xs font-mono text-right">${Number(e.directional_accuracy_pct).toFixed(1)}%</td>
+              <td class="py-2.5 px-2 text-xs font-mono text-right">${Number(e.macro_f1).toFixed(3)}</td>
+              <td class="py-2.5 px-2 text-xs font-mono text-right ${e.cumulative_return_pct >= 0 ? 'text-emerald-600' : 'text-rose-600'}">${e.cumulative_return_pct >= 0 ? "+" : ""}${Number(e.cumulative_return_pct).toFixed(2)}%</td>
+              <td class="py-2.5 px-2 text-xs font-mono text-right">${Number(e.sharpe_ratio).toFixed(2)}</td>
+              <td class="py-2.5 px-2 text-xs font-mono text-right text-rose-600">${Number(e.max_drawdown_pct).toFixed(2)}%</td>
+            </tr>`;
+        }).join("");
+        ablationHtml = `
+          <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+            <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
+              <div>
+                <h3 class="font-bold text-slate-900 text-sm">🧪 過去 6 個月 (${ablationData.window_trading_days} 交易日) Walk-Forward 消融實驗對照表</h3>
+                <p class="text-[11px] text-slate-400">區間：${ablationData.period_start} ~ ${ablationData.period_end}（嚴格防未來函數 Purge Gap，含 0.25% 交易成本）</p>
+              </div>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="text-[11px] text-slate-400 uppercase bg-slate-50">
+                    <th class="py-2 px-3">實驗模型組別</th>
+                    <th class="py-2 px-2 text-right">RMSE</th>
+                    <th class="py-2 px-2 text-right">MAE</th>
+                    <th class="py-2 px-2 text-right">方向準確率</th>
+                    <th class="py-2 px-2 text-right">Macro F1</th>
+                    <th class="py-2 px-2 text-right">累積報酬</th>
+                    <th class="py-2 px-2 text-right">Sharpe</th>
+                    <th class="py-2 px-2 text-right">MaxDD</th>
+                  </tr>
+                </thead>
+                <tbody>${rows}</tbody>
+              </table>
+            </div>
+          </section>`;
+      }
+
+      if (ablationData && ablationData.equity_curve_1m_ntd) {
+        const eqBundle = ablationData.equity_curve_1m_ntd;
+        const winKey = (activeEquityWindow === "120d" || !eqBundle.window_full_cycle) ? "window_120d" : "window_full_cycle";
+        const eqData = eqBundle[winKey];
+        if (eqData && Array.isArray(eqData.dates) && eqData.dates.length > 1) {
+          const seriesCfg = [
+            { key: "proposed_long_only_opt", label: "純做多優化引擎 (動態降倉+逆波動+省稅)", color: "#059669", dash: "", width: 2.8 },
+            { key: "proposed_long_short", label: "多空雙向對沖 (Long-Short)", color: "#4f46e5", dash: "5 3", width: 2.0 },
+            { key: "buy_and_hold", label: "10檔等權重買進持有 (Buy & Hold)", color: "#64748b", dash: "3 3", width: 1.8 },
+            { key: "baseline_1", label: "Baseline 1 (純金融特徵)", color: "#e11d48", dash: "", width: 1.5 },
+          ].filter(s => Array.isArray(eqData[s.key]) && eqData[s.key].length === eqData.dates.length);
+
+          const allVals = seriesCfg.flatMap(s => eqData[s.key]);
+          const minV = Math.min(900000, ...allVals) * 0.96;
+          const maxV = Math.max(1100000, ...allVals) * 1.03;
+          const W = 760, H = 220, padL = 56, padR = 16, padT = 16, padB = 28;
+          const plotW = W - padL - padR, plotH = H - padT - padB;
+          const nPts = eqData.dates.length;
+          const xAt = (i) => padL + (i / Math.max(1, nPts - 1)) * plotW;
+          const yAt = (v) => padT + ((maxV - v) / Math.max(1, maxV - minV)) * plotH;
+
+          const gridVals = [minV, 1000000, (1000000 + maxV) / 2, maxV].filter((v, i, a) => a.indexOf(v) === i);
+          const gridSvg = gridVals.map(v => {
+            const yy = yAt(v);
+            const isBase = Math.abs(v - 1000000) < 1;
+            return `<line x1="${padL}" y1="${yy.toFixed(1)}" x2="${W - padR}" y2="${yy.toFixed(1)}" stroke="${isBase ? '#94a3b8' : '#e2e8f0'}" stroke-dasharray="${isBase ? '4 2' : ''}" stroke-width="1"/>
+                    <text x="${padL - 6}" y="${(yy + 3).toFixed(1)}" text-anchor="end" font-size="10" fill="#64748b" font-family="monospace">${(v / 10000).toFixed(0)}萬</text>`;
+          }).join("");
+
+          const stepX = Math.max(1, Math.floor((nPts - 1) / 6));
+          const xLabelsSvg = eqData.dates.map((d, i) => {
+            if (i !== 0 && i !== nPts - 1 && i % stepX !== 0) return "";
+            return `<text x="${xAt(i).toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="10" fill="#64748b" font-family="monospace">${escapeHtml(d)}</text>`;
+          }).join("");
+
+          const pathsSvg = seriesCfg.map(s => {
+            const pts = eqData[s.key].map((v, i) => `${xAt(i).toFixed(1)},${yAt(v).toFixed(1)}`).join(" ");
+            return `<polyline fill="none" stroke="${s.color}" stroke-width="${s.width}" stroke-dasharray="${s.dash}" stroke-linejoin="round" points="${pts}" />`;
+          }).join("");
+
+          const legendHtml = seriesCfg.map(s => {
+            const arr = eqData[s.key];
+            const endV = Number(arr[arr.length - 1] || 1000000);
+            const pct = ((endV / 1000000) - 1) * 100;
+            return `<div class="flex items-center gap-1.5 text-[11px] bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1">
+                      <span class="w-3 h-1 rounded-full inline-block" style="background:${s.color}"></span>
+                      <span class="text-slate-700 font-medium">${escapeHtml(s.label)}：</span>
+                      <span class="font-mono font-bold ${pct >= 0 ? 'text-emerald-700' : 'text-rose-600'}">NT$${endV.toLocaleString()} (${pct >= 0 ? '+' : ''}${pct.toFixed(2)}%)</span>
+                    </div>`;
+          }).join("");
+
+          let regimeRowsHtml = "";
+          if (ablationData.regime_breakdown) {
+            const rb = ablationData.regime_breakdown;
+            const list = [rb.bull_regime, rb.bear_regime, rb.full_cycle].filter(x => x && x.label);
+            regimeRowsHtml = `
+              <div class="overflow-x-auto mt-4 pt-3 border-t border-slate-100">
+                <div class="text-xs font-bold text-slate-700 mb-2">🌡️ 市場景氣度分層驗證：多頭擴張期 vs. 空頭修正期實測對比（初始本金 NT$1,000,000）</div>
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="text-[11px] text-slate-400 uppercase bg-slate-50">
+                      <th class="py-2 px-3">市場景氣區間</th>
+                      <th class="py-2 px-2 text-right">方向準確率</th>
+                      <th class="py-2 px-2 text-right">看多命中率</th>
+                      <th class="py-2 px-2 text-right">買進持有</th>
+                      <th class="py-2 px-2 text-right">純做多優化報酬</th>
+                      <th class="py-2 px-2 text-right">期末資產</th>
+                      <th class="py-2 px-2 text-right">最大回撤</th>
+                      <th class="py-2 px-2 text-right">多空對沖</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    ${list.map((r, i) => `
+                      <tr class="${i === 2 ? 'bg-emerald-50/50 font-semibold' : ''} border-t border-slate-100 text-xs">
+                        <td class="py-2 px-3 text-slate-800">${escapeHtml(r.label)} <span class="text-[10px] text-slate-400 font-mono">(${escapeHtml(r.period_start)}~${escapeHtml(r.period_end)}, ${r.trading_days}d)</span></td>
+                        <td class="py-2 px-2 text-right font-mono">${Number(r.dir_acc_pct).toFixed(2)}%</td>
+                        <td class="py-2 px-2 text-right font-mono">${Number(r.bull_signal_win_rate_pct).toFixed(1)}%</td>
+                        <td class="py-2 px-2 text-right font-mono ${r.buy_and_hold_return_pct >= 0 ? 'text-slate-700' : 'text-rose-600'}">${r.buy_and_hold_return_pct >= 0 ? '+' : ''}${Number(r.buy_and_hold_return_pct).toFixed(2)}%</td>
+                        <td class="py-2 px-2 text-right font-mono font-bold ${r.long_only_opt_return_pct >= 0 ? 'text-emerald-600' : 'text-rose-600'}">${r.long_only_opt_return_pct >= 0 ? '+' : ''}${Number(r.long_only_opt_return_pct).toFixed(2)}%</td>
+                        <td class="py-2 px-2 text-right font-mono font-bold text-slate-800">NT$${Number(r.long_only_opt_end_capital_ntd).toLocaleString()}</td>
+                        <td class="py-2 px-2 text-right font-mono text-rose-600">${Number(r.long_only_opt_max_dd_pct).toFixed(2)}%</td>
+                        <td class="py-2 px-2 text-right font-mono text-indigo-600">${r.long_short_return_pct >= 0 ? '+' : ''}${Number(r.long_short_return_pct).toFixed(2)}%</td>
+                      </tr>`).join("")}
+                  </tbody>
+                </table>
+              </div>`;
+          }
+
+          equityAndRegimeHtml = `
+            <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+              <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
+                <div>
+                  <h3 class="font-bold text-slate-900 text-sm">💰 100 萬台幣實盤模擬資金曲線 & 跨景氣週期驗證</h3>
+                  <p class="text-[11px] text-slate-400">純做多三重優化（市場廣度現金降倉 ＋ 換倉緩衝省稅 ＋ 14日 ATR 逆波動加權）vs. 買進持有與多空對沖</p>
+                </div>
+                <div class="inline-flex bg-slate-100 p-0.5 rounded-lg border border-slate-200 text-xs">
+                  <button onclick="switchEquityWindow('full_cycle')" class="px-2.5 py-1 rounded-md font-semibold transition ${winKey === 'window_full_cycle' ? 'bg-white text-blue-700 shadow-sm' : 'text-slate-600'}">全週期 (多頭+空頭)</button>
+                  <button onclick="switchEquityWindow('120d')" class="px-2.5 py-1 rounded-md font-semibold transition ${winKey === 'window_120d' ? 'bg-white text-blue-700 shadow-sm' : 'text-slate-600'}">近6個月空頭 (120日)</button>
+                </div>
+              </div>
+              <div class="w-full overflow-x-auto">
+                <svg viewBox="0 0 ${W} ${H}" class="w-full h-auto max-h-64 bg-slate-50/40 rounded-xl border border-slate-100">
+                  ${gridSvg}
+                  ${xLabelsSvg}
+                  ${pathsSvg}
+                </svg>
+              </div>
+              <div class="flex flex-wrap gap-2 mt-3">${legendHtml}</div>
+              ${regimeRowsHtml}
+            </section>`;
+        }
+      }
+
+      const accInfo = getTickerAccuracy(p);
+      const accDetailHtml = accInfo
+        ? `<div class="text-[11px] font-mono text-slate-500 flex items-center flex-wrap gap-1.5">
+             <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold">樣本外實測方向準確率 ${Number(accInfo.dir_acc_pct).toFixed(1)}%</span>
+             <span>(多頭景氣 ${Number(accInfo.bull_dir_acc_pct).toFixed(1)}% / 空頭修正 ${Number(accInfo.bear_dir_acc_pct).toFixed(1)}% · MAE ${Number(accInfo.mae).toFixed(2)}%)</span>
+           </div>`
+        : "";
+
+      const usPillsHtml = renderWikiPills((p.us_leaders || []).map(u => `[[${u}]]`).join(" "));
+      const chainPillHtml = renderWikiPills(`[[${p.chain_name}]]`);
+      const hop1Rendered = renderWikiPills(hop1Pills || `[[${p.chain_name}]]`);
+      const hop2Rendered = renderWikiPills(hop2Pills || `[[${(p.us_leaders || ["NVIDIA"])[0]}]]`);
+      const reasoningHtml = renderWikiPills(marked.parse(p.reasoning_report_md || ""));
+
+      root.innerHTML = `
+        <!-- 頂部標的預測摘要卡 -->
+        <section class="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1.5">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-slate-900 text-white">${escapeHtml(p.ticker)}</span>
+              <h2 class="text-xl font-extrabold text-slate-900">${escapeHtml(p.company_name)}</h2>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${dirBadge}">${p.predicted_direction}</span>
+            </div>
+            <div class="text-xs text-slate-500 flex items-center flex-wrap gap-1.5">
+              <span>供應鏈：</span>${chainPillHtml}
+              <span class="mx-1 text-slate-300">|</span>
+              <span>關聯美股：</span>${usPillsHtml}
+            </div>
+            <div class="text-[11px] font-mono text-slate-400">
+              基準日：${escapeHtml(p.base_date)} ｜ 最新收盤日：${escapeHtml(p.latest_trade_date || "")} (收盤價 ${p.latest_close})
+            </div>
+            ${accDetailHtml}
+          </div>
+
+          <div class="flex items-center gap-5 bg-slate-50 border border-slate-200 rounded-xl px-5 py-3 shrink-0">
+            <div>
+              <div class="text-[11px] text-slate-500 font-medium">未來 ${p.horizon_days} 日預測報酬</div>
+              <div class="text-2xl font-black font-mono ${retColor}">${ret >= 0 ? "+" : ""}${ret.toFixed(2)}%</div>
+            </div>
+            <div class="h-9 w-px bg-slate-200"></div>
+            <div>
+              <div class="text-[11px] text-slate-500 font-medium">模型信心分數</div>
+              <div class="text-xl font-extrabold font-mono text-slate-800">${(Number(p.confidence_score || 0) * 100).toFixed(0)}%</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 中間雙欄：4 維事件量化指標 + SHAP 特徵貢獻 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <!-- 4 維事件量化特徵 + 2-Hop 節點 -->
+          <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-4">
+            <h3 class="font-bold text-slate-900 text-sm">⚡ 4 維跨市場事件量化特徵（2-Hop Wiki 推理）</h3>
+            <div class="space-y-3">
+              <div>
+                <div class="flex justify-between text-xs mb-1">
+                  <span class="text-slate-600 font-medium">事件衝擊強度 (event_impact_score: -5 ~ +5)</span>
+                  <span class="font-mono font-bold ${imp >= 0 ? 'text-emerald-600' : 'text-rose-600'}">${imp >= 0 ? "+" : ""}${imp.toFixed(2)}</span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full ${imp >= 0 ? 'bg-blue-600' : 'bg-rose-500'}" style="width:${impPct.toFixed(1)}%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1">
+                  <span class="text-slate-600 font-medium">供應鏈傳導權重 (supply_chain_weight)</span>
+                  <span class="font-mono font-bold text-blue-700">${wt.toFixed(2)}</span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-indigo-500" style="width:${(wt * 100).toFixed(1)}%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between text-xs mb-1">
+                  <span class="text-slate-600 font-medium">多空矛盾指數 (contradiction_index)</span>
+                  <span class="font-mono font-bold ${contra >= 0.5 ? 'text-amber-600' : 'text-slate-700'}">${contra.toFixed(2)}</span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                  <div class="h-full bg-amber-500" style="width:${(contra * 100).toFixed(1)}%"></div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs">
+                <span class="text-slate-600 font-medium">影響半衰期常數 τ (decay_horizon_days)</span>
+                <span class="font-mono font-bold text-slate-900">${tau} 天（w(t) = e<sup>-Δt/${tau}</sup>）</span>
+              </div>
+            </div>
+
+            <div class="pt-2 border-t border-slate-100 space-y-2">
+              <div class="text-[11px] font-bold text-slate-500">🔗 2-Hop Wiki 圖譜傳導路徑（點擊跳轉節點）</div>
+              <div class="text-xs leading-relaxed"><span class="text-slate-400 mr-1">1-Hop：</span>${hop1Rendered}</div>
+              <div class="text-xs leading-relaxed"><span class="text-slate-400 mr-1">2-Hop：</span>${hop2Rendered}</div>
+            </div>
+          </section>
+
+          <!-- SHAP 特徵貢獻度排行 -->
+          <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-3.5">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-slate-900 text-sm">🧠 SHAP 19 維特徵貢獻度排行 (TreeExplainer)</h3>
+              <span class="text-[10px] font-mono text-slate-400">XGBoost + LightGBM</span>
+            </div>
+            <div class="space-y-2.5">${shapBarsHtml}</div>
+            <div class="pt-2 border-t border-slate-100 grid grid-cols-3 gap-2 text-[11px] text-center">
+              <div class="bg-slate-50 rounded-lg p-2">
+                <div class="text-slate-400">月營收 YoY</div>
+                <div class="font-mono font-bold text-slate-800">${Number(fin.fund_rev_yoy_pct || 0).toFixed(1)}%</div>
+              </div>
+              <div class="bg-slate-50 rounded-lg p-2">
+                <div class="text-slate-400">14日 RSI</div>
+                <div class="font-mono font-bold text-slate-800">${Number(fin.tech_rsi_14 || 50).toFixed(1)}</div>
+              </div>
+              <div class="bg-slate-50 rounded-lg p-2">
+                <div class="text-slate-400">20MA 乖離</div>
+                <div class="font-mono font-bold text-slate-800">${Number(fin.tech_bias_20ma_pct || 0).toFixed(2)}%</div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Walk-Forward 消融實驗對照表與 100 萬實盤資金曲線 -->
+        ${ablationHtml}
+        ${equityAndRegimeHtml}
+
+        <!-- Markdown 深度因果推理報告 -->
+        <section class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm wiki-prose">
+          ${reasoningHtml}
+        </section>
+      `;
+    }
+
+    // === Wiki 知識圖譜側邊欄與雙向連結跳轉 ===
     function renderSidebar() {
       const treeEl = document.getElementById("sidebar-tree");
       const keyword = currentFilter.trim().toLowerCase();
 
+      const folderMeta = [
+        { key: "entities", label: "entities / 個股與美股龍頭", icon: "🏢" },
+        { key: "chains", label: "chains / 五大供應鏈總覽", icon: "⛓️" },
+        { key: "events", label: "events / 跨公司重大事件", icon: "⚡" },
+      ];
+
       let html = `
         <div>
-          <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider px-2 mb-1.5">專案規範文件</div>
-          <button onclick="openDocument('AGENTS.md', 'AGENTS.md')"
-                  class="w-full text-left px-2.5 py-2 rounded-lg text-xs font-medium flex items-center gap-2 transition ${activePath === 'AGENTS.md' ? 'bg-blue-50 text-blue-700 font-semibold' : 'text-slate-700 hover:bg-slate-100'}">
-            <span>📋</span>
-            <span class="truncate">AGENTS.md（專案規則）</span>
-          </button>
+          <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider px-2 mb-1.5">SOP 指令與系統規範</div>
+          <div class="space-y-0.5">
+            ${["AGENTS.md", "prompts/planner_sop.md", "prompts/wiki_compiler_sop.md", "prompts/quantifier_rule.md"].map(p => `
+              <button onclick="openDocument('${p}', '${p}')"
+                      class="w-full text-left px-2.5 py-1.5 rounded-lg text-xs flex items-center gap-2 transition ${activePath === p ? 'bg-blue-50 text-blue-700 font-semibold' : 'text-slate-600 hover:bg-slate-100'}">
+                <span>📋</span><span class="truncate">${escapeHtml(p)}</span>
+              </button>`).join("")}
+          </div>
         </div>
-        <div>
-          <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider px-2 mb-2">WIKI_KNOWLEDGE / 類股知識庫</div>
-          <div class="space-y-3">
-      `;
+        <div class="space-y-3">
+          <div class="text-[11px] font-bold text-slate-400 uppercase tracking-wider px-2">WIKI_KNOWLEDGE / 雙層圖譜節點</div>`;
 
       let totalMatched = 0;
-
-      for (const [sector, files] of Object.entries(manifestData.sectors || {})) {
-        // 根據關鍵字篩選該資料夾底下的筆記
-        const filteredFiles = files.filter(file => {
+      for (const fm of folderMeta) {
+        const files = manifestData[fm.key] || [];
+        const filtered = files.filter(file => {
           if (!keyword) return true;
-          const path = `wiki_knowledge/${sector}/${file}`;
+          const path = `wiki_knowledge/${fm.key}/${file}`;
           const content = (notesCache[path] || "").toLowerCase();
-          return file.toLowerCase().includes(keyword) || sector.toLowerCase().includes(keyword) || content.includes(keyword);
+          return file.toLowerCase().includes(keyword) || content.includes(keyword);
         });
-
-        if (keyword && filteredFiles.length === 0) continue;
-        totalMatched += filteredFiles.length;
+        if (keyword && filtered.length === 0) continue;
+        totalMatched += filtered.length;
 
         html += `
           <div>
             <div class="px-2 py-1 text-xs font-bold text-slate-800 flex items-center justify-between">
-              <span class="flex items-center gap-1.5 truncate"><span>📁</span><span>${sector}</span></span>
-              <span class="text-[10px] font-normal text-slate-400">${filteredFiles.length}</span>
+              <span class="flex items-center gap-1.5 truncate"><span>${fm.icon}</span><span>${fm.label}</span></span>
+              <span class="text-[10px] font-normal text-slate-400">${filtered.length}</span>
             </div>
             <div class="mt-1 pl-3 space-y-0.5 border-l border-slate-200 ml-3">
-        `;
-
-        if (filteredFiles.length === 0) {
-          html += `<div class="px-2.5 py-1 text-xs text-slate-400 italic">（尚無筆記）</div>`;
-        } else {
-          for (const file of filteredFiles) {
-            const path = `wiki_knowledge/${sector}/${file}`;
-            const displayName = file.replace(/\.md$/, "");
-            const isActive = activePath === path;
-            html += `
-              <button onclick="openDocument('${path}', '${path}')"
-                      class="w-full text-left px-2.5 py-1.5 rounded-lg text-xs flex items-center gap-2 transition ${isActive ? 'bg-blue-50 text-blue-700 font-semibold' : 'text-slate-600 hover:bg-slate-100'}">
-                <span class="text-slate-400">📄</span>
-                <span class="truncate">${displayName}</span>
-              </button>
-            `;
-          }
-        }
-
-        html += `</div></div>`;
+              ${filtered.map(file => {
+                const path = `wiki_knowledge/${fm.key}/${file}`;
+                const isActive = activePath === path;
+                return `<button onclick="openDocument('${path}', '${path}')"
+                                class="w-full text-left px-2.5 py-1.5 rounded-lg text-xs flex items-center gap-2 transition ${isActive ? 'bg-blue-50 text-blue-700 font-semibold' : 'text-slate-600 hover:bg-slate-100'}">
+                          <span class="text-slate-400">📄</span>
+                          <span class="truncate">${escapeHtml(file.replace(/\.md$/, ""))}</span>
+                        </button>`;
+              }).join("")}
+            </div>
+          </div>`;
       }
 
       if (keyword && totalMatched === 0) {
-        html += `<div class="text-xs text-slate-400 text-center py-6">找不到包含「${currentFilter}」的筆記</div>`;
+        html += `<div class="text-xs text-slate-400 text-center py-6">找不到包含「${escapeHtml(currentFilter)}」的節點</div>`;
       }
-
-      html += `</div></div>`;
+      html += `</div>`;
       treeEl.innerHTML = html;
     }
 
-    // 開啟並渲染 Markdown 文件（將 [[實體名稱]] 轉為可點擊的藍色膠囊按鈕）
     async function openDocument(cacheKey, fetchUrl) {
       activePath = cacheKey;
       renderSidebar();
-
-      document.getElementById("breadcrumb").firstElementChild.innerText =
-        cacheKey === "AGENTS.md" ? "/AGENTS.md" : cacheKey.replace(/\//g, " / ");
-
+      document.getElementById("breadcrumb").firstElementChild.innerText = "/" + cacheKey;
       const rawMd = await fetchNoteContent(cacheKey, fetchUrl);
       if (!rawMd) {
         document.getElementById("content-card").innerHTML = `<div class="text-slate-400 text-sm">無法讀取此檔案內容。</div>`;
         return;
       }
-
-      // 先用 marked 解析 Markdown，再把 [[實體名稱]] 替換為可點擊的雙向連結膠囊
-      let html = marked.parse(rawMd);
-      html = html.replace(/\[\[([^\]]+)\]\]/g, (_, entity) => {
-        const safeEntity = entity.replace(/'/g, "\\'");
-        return `<button onclick="filterByEntity('${safeEntity}')" title="點擊篩選所有提到「${entity}」的筆記"
-                  class="inline-flex items-center px-2 py-0.5 mx-0.5 rounded-md text-xs font-medium bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-600 hover:text-white transition cursor-pointer">
-                  ${entity}
-                </button>`;
-      });
-
+      const html = renderWikiPills(marked.parse(rawMd));
       document.getElementById("content-card").innerHTML = html;
     }
 
-    // 點擊 [[雙向連結]] 標籤時觸發跨筆記篩選
+    function jumpOrFilterEntity(entityName) {
+      switchView("wiki");
+      const norm = entityName.replace(/\s+/g, "_").toLowerCase();
+      for (const folder of ["entities", "chains", "events"]) {
+        for (const f of manifestData[folder] || []) {
+          const stem = f.replace(/\.md$/, "").toLowerCase();
+          if (stem === norm || stem.endsWith("_" + norm) || stem === entityName.toLowerCase()) {
+            const p = `wiki_knowledge/${folder}/${f}`;
+            openDocument(p, p);
+            return;
+          }
+        }
+      }
+      filterByEntity(entityName);
+    }
+
     function filterByEntity(entityName) {
       currentFilter = entityName;
       document.getElementById("search-input").value = entityName;
@@ -354,7 +835,7 @@
       renderSidebar();
     }
 
-    // === 呆萌研究員 AI 問答功能（RAG 檢索知識庫） ===
+    // === RAG 問答抽屜 ===
     function toggleChatDrawer() {
       document.getElementById("chat-drawer").classList.toggle("hidden");
     }
@@ -376,7 +857,7 @@
         div.innerText = text;
       } else {
         div.className = "bg-slate-100 border border-slate-200 text-slate-800 p-3 rounded-2xl rounded-tl-none mr-4 wiki-prose";
-        div.innerHTML = marked.parse(text);
+        div.innerHTML = renderWikiPills(marked.parse(text));
       }
       box.appendChild(div);
       box.scrollTop = box.scrollHeight;
@@ -395,26 +876,36 @@
 
       const apiKey = document.getElementById("groq-key-input").value.trim() || localStorage.getItem("tw_wiki_groq_key");
       if (!apiKey) {
-        appendChatBubble("ai", "⚠️ 請先在上方欄位貼上你的 **Groq API Key**（`gsk_` 開頭）並按儲存，我才能幫你翻閱知識庫回答問題喔！");
+        appendChatBubble("ai", "⚠️ 請先貼上 **Groq API Key**（`gsk_` 開頭）並按儲存，才能啟動即時對話！");
         return;
       }
 
       inputEl.value = "";
       appendChatBubble("user", question);
-
       const sendBtn = document.getElementById("chat-send-btn");
       sendBtn.disabled = true;
       sendBtn.innerText = "思考中...";
 
-      // 彙整目前所有已載入的 Wiki 筆記作為 RAG 知識上下文
-      let wikiContext = "";
+      const predSummary = (predictionsBundle.predictions || []).map(p => ({
+        ticker: p.ticker,
+        name: p.company_name,
+        pred_5d_pct: p.predicted_return_pct,
+        dir: p.predicted_direction,
+        quant: p.llm_quantized_features,
+        top_shap: (p.shap_top_features || []).slice(0, 3),
+      }));
+
+      let wikiContext = `=== 最新 10 檔預測與 SHAP 摘要 (${predictionsBundle.base_date}) ===\n${JSON.stringify(predSummary)}\n`;
+      if (ablationData) {
+        wikiContext += `\n=== 消融實驗對照結果 ===\n${JSON.stringify(ablationData.experiments)}\n`;
+      }
       for (const [path, content] of Object.entries(notesCache)) {
-        if (path === "AGENTS.md") continue;
-        wikiContext += `\n=== 檔案：${path} ===\n${content.slice(0, 1200)}\n`;
+        if (path.startsWith("wiki_knowledge/chains/") || path.startsWith("wiki_knowledge/entities/2330") || path.startsWith("wiki_knowledge/entities/3017")) {
+          wikiContext += `\n=== ${path} ===\n${content.slice(0, 900)}\n`;
+        }
       }
 
       try {
-        // 先自動取得可用模型
         const modelsRes = await fetch("https://api.groq.com/openai/v1/models", {
           headers: { "Authorization": `Bearer ${apiKey}` }
         });
@@ -426,42 +917,31 @@
 
         const resp = await fetch("https://api.groq.com/openai/v1/chat/completions", {
           method: "POST",
-          headers: {
-            "Authorization": `Bearer ${apiKey}`,
-            "Content-Type": "application/json"
-          },
+          headers: { "Authorization": `Bearer ${apiKey}`, "Content-Type": "application/json" },
           body: JSON.stringify({
             model: modelId,
-            temperature: 0.3,
+            temperature: 0.25,
             messages: [
               {
                 role: "system",
-                content: `你是「台股五大前景供應鏈」的呆萌型 AI 研究員。請嚴格根據以下《LLM Wiki 知識庫筆記》的內容來回答使用者的問題，語氣親切、條理分明（善用條列重點）。如果知識庫裡沒有提到該資訊，請誠實說目前筆記尚未收錄，切勿自行編造。\n\n${wikiContext}`
+                content: `你是台股跨市場供應鏈 AI 量化研究員。請嚴格根據以下最新預測數據、SHAP 歸因、消融實驗與 2-Hop Wiki 知識庫回答，使用繁體中文與 [[實體名稱]] 雙向連結。\n\n${wikiContext.slice(0, 14000)}`
               },
-              {
-                role: "user",
-                content: question
-              }
+              { role: "user", content: question }
             ]
           })
         });
-
         const data = await resp.json();
-        if (!resp.ok) {
-          throw new Error(data.error?.message || `HTTP ${resp.status}`);
-        }
-
-        const answer = data.choices[0].message.content;
-        appendChatBubble("ai", answer);
+        if (!resp.ok) throw new Error(data.error?.message || `HTTP ${resp.status}`);
+        appendChatBubble("ai", data.choices[0].message.content);
       } catch (err) {
-        appendChatBubble("ai", `❌ 查詢時發生錯誤：${err.message}`);
+        appendChatBubble("ai", `❌ 查詢失敗：${err.message}`);
       } finally {
         sendBtn.disabled = false;
         sendBtn.innerText = "送出";
       }
     }
 
-    initWiki();
+    initApp();
   </script>
 </body>
 </html>

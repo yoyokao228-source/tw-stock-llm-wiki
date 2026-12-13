@@ -1,39 +1,46 @@
-name: Daily Stock LLM Wiki Builder
+name: Daily Cross-Market LangGraph & Stock Prediction Pipeline
 
 on:
   schedule:
-    # 每天台灣時間早上 08:00 自動執行（對應 UTC 時間 00:00）
-    - cron: '0 0 * * *'
-  # 允許在 GitHub 網頁上手動點擊按鈕立即執行測試
+    # 每天台灣時間早上 08:05 自動執行 (對應 UTC 時間 00:05)，對齊 08:30 CST 台股開盤前截點
+    - cron: '5 0 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  build-wiki:
+  run-langgraph-pipeline:
     runs-on: ubuntu-latest
 
     steps:
       - name: 1. 取得儲存庫最新檔案
         uses: actions/checkout@v4
 
-      - name: 2. 設定雲端 Python 環境
+      - name: 2. 設定雲端 Python 3.12 環境
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
+          cache: 'pip'
 
-      - name: 3. 執行爬蟲抓取五大類股最新新聞
-        run: python crawler.py
+      - name: 3. 安裝量化模型與 LangGraph 依賴套件
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
 
-      - name: 4. 呼叫 Groq 編譯 LLM Wiki 知識庫
+      - name: 4. 執行 LangGraph 跨市場事件推理與 XGBoost/SHAP 預測管線
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python wiki_builder.py
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+        run: python -m src.graph_pipeline
 
-      - name: 5. 自動存檔並推送更新至 GitHub
+      - name: 5. 更新 120 交易日 Walk-Forward 回測與消融實驗報表
+        env:
+          FINMIND_TOKEN: ${{ secrets.FINMIND_TOKEN }}
+        run: python -m src.backtest_ablation
+
+      - name: 6. 自動提交更新至 GitHub Pages (main branch)
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add raw_news/ wiki_knowledge/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: 自動更新每日供應鏈新聞與 LLM Wiki 筆記" && git push)
+          git add raw_news/ wiki_knowledge/ outputs/latest_predictions.json outputs/*_predictions.json outputs/latest_report.md outputs/wiki_graph_index.json outputs/ablation_metrics.json outputs/ablation_report.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: 自動執行 LangGraph 跨市場預測與雙層 Wiki 知識圖譜更新" && git push)
