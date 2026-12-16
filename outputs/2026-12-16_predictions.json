@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 03:33:53 CST",
+  "generated_at": "2026-12-16 19:48:31 CST",
   "base_date": "2026-12-16",
   "horizon_days": 5,
   "model": "Hybrid XGBoost (0.65) + LightGBM (0.35) + LangGraph 2-Hop Wiki Causal Features",
@@ -15,12 +15,12 @@
         "Broadcom"
       ],
       "base_date": "2026-12-16",
-      "latest_trade_date": "2026-12-14",
-      "latest_close": 2050.0,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 2020.0,
       "horizon_days": 5,
-      "predicted_return_pct": -1.43,
+      "predicted_return_pct": -2.13,
       "predicted_direction": "BEARISH",
-      "confidence_score": 0.7,
+      "confidence_score": 0.73,
       "llm_quantized_features": {
         "event_impact_score": 2.8,
         "supply_chain_weight": 0.95,
@@ -32,73 +32,73 @@
         "fund_rev_mom_pct": -4.257,
         "fund_rev_growth_streak": 14.0,
         "fund_valuation_percentile": 0.0167,
-        "chip_foreign_net_vol_ratio": 0.0817,
-        "chip_trust_net_vol_ratio": -0.0087,
-        "chip_dealer_net_vol_ratio": 0.0499,
-        "chip_foreign_streak_days": 1.0,
+        "chip_foreign_net_vol_ratio": -0.0819,
+        "chip_trust_net_vol_ratio": 0.0124,
+        "chip_dealer_net_vol_ratio": 0.0665,
+        "chip_foreign_streak_days": -2.0,
         "chip_institutional_alignment": 0.3333,
-        "tech_bias_5ma_pct": -1.4988,
-        "tech_bias_20ma_pct": -4.7902,
-        "tech_bias_60ma_pct": -11.6818,
-        "tech_rsi_14": 38.7176,
-        "tech_macd_hist_slope": -0.0765,
-        "tech_vol_ratio_and_atr_pct": 2.537
+        "tech_bias_5ma_pct": -0.8832,
+        "tech_bias_20ma_pct": -5.5018,
+        "tech_bias_60ma_pct": -12.4909,
+        "tech_rsi_14": 37.8378,
+        "tech_macd_hist_slope": 0.0228,
+        "tech_vol_ratio_and_atr_pct": 2.8207
       },
       "shap_top_features": [
         {
           "feature": "fund_rev_mom_pct",
           "label": "月營收月增率 MoM (%)",
           "value": -4.257,
-          "shap_value": -2.3038,
+          "shap_value": -1.7873,
           "direction": "negative"
         },
         {
           "feature": "fund_rev_yoy_pct",
           "label": "月營收年增率 YoY (%)",
           "value": 63.5285,
-          "shap_value": -0.6345,
-          "direction": "negative"
-        },
-        {
-          "feature": "fund_rev_growth_streak",
-          "label": "營收連增月數",
-          "value": 14.0,
-          "shap_value": -0.5323,
+          "shap_value": -0.7646,
           "direction": "negative"
         },
         {
           "feature": "supply_chain_weight",
           "label": "供應鏈傳導權重",
           "value": 0.95,
-          "shap_value": 0.4875,
+          "shap_value": 0.7637,
           "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_growth_streak",
+          "label": "營收連增月數",
+          "value": 14.0,
+          "shap_value": -0.6137,
+          "direction": "negative"
         },
         {
           "feature": "decay_horizon_days",
           "label": "事件影響衰減週期",
           "value": 20.0,
-          "shap_value": 0.4304,
+          "shap_value": 0.3674,
           "direction": "positive"
+        },
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.0167,
+          "shap_value": -0.3662,
+          "direction": "negative"
         },
         {
           "feature": "chip_trust_net_vol_ratio",
           "label": "投信買賣超佔量比",
-          "value": -0.0087,
-          "shap_value": 0.4214,
+          "value": 0.0124,
+          "shap_value": 0.3032,
           "direction": "positive"
         },
         {
           "feature": "event_impact_score",
           "label": "跨市場事件衝擊強度",
           "value": 2.8,
-          "shap_value": -0.3083,
-          "direction": "negative"
-        },
-        {
-          "feature": "chip_dealer_net_vol_ratio",
-          "label": "自營商買賣超佔量比",
-          "value": 0.0499,
-          "shap_value": -0.2343,
+          "shap_value": -0.2953,
           "direction": "negative"
         }
       ],
@@ -267,7 +267,7 @@
           }
         ]
       },
-      "reasoning_report_md": "# 2330 台積電 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-14` 股價 `2050.00`)\n- **所屬供應鏈**：[[先進製程與CoWoS封裝]] ｜ **核心預測**：`BEARISH` (`-1.43%` / 信心度 `70%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[Broadcom]] 上修財測確認 ASIC 需求強勁 ──► [[先進製程與CoWoS封裝]] N2/CoWoS 產能持續滿載且外溢至日月光 ──► [[2330_台積電]] 基本面長線利多，但短期股價震盪反映籌碼分歧\n- **1-Hop 關聯節點**：[[先進製程與CoWoS封裝]], [[NVIDIA]], [[TSMC]], [[Broadcom]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **2-Hop 擴散節點**：[[3711_日月光投控]], [[AI伺服器與散熱]], [[邊緣AI與機器人]], [[2317_鴻海]], [[3017_奇鋐]], [[2395_研華]]\n- **量化特徵**：事件衝擊 `+2.80` ｜ 傳導權重 `0.95` ｜ 矛盾度 `0.35` ｜ 衰減常數 `20 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+63.53%`、MoM `-4.26%`、連增月數 `14`、估值分位 `0.02`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0817`、投信佔量比 `-0.0087`、自營商 `+0.0499`、外資連買賣 `1` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `-1.50%`、20MA 乖離 `-4.79%`、60MA 乖離 `-11.68%`、14日 RSI `38.7`、MACD 斜率 `-0.0765`、量比 `0.92` / 14日 ATR `3.87%`\n\n**SHAP 核心貢獻排行**：\n- **月營收月增率 MoM (%)** (`-4.257`): SHAP 貢獻 `-2.3038`\n- **月營收年增率 YoY (%)** (`63.5285`): SHAP 貢獻 `-0.6345`\n- **營收連增月數** (`14.0`): SHAP 貢獻 `-0.5323`\n- **供應鏈傳導權重** (`0.95`): SHAP 貢獻 `+0.4875`\n- **事件影響衰減週期** (`20.0`): SHAP 貢獻 `+0.4304`\n\n### 3. 多空風險提示\n需留意台積電股價短期乖離過大引發的獲利了結賣壓，以及 NVIDIA 轉向租賃模式可能對晶片出貨節奏造成的短期波動。\n",
+      "reasoning_report_md": "# 2330 台積電 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-16` 股價 `2020.00`)\n- **所屬供應鏈**：[[先進製程與CoWoS封裝]] ｜ **核心預測**：`BEARISH` (`-2.13%` / 信心度 `73%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[Broadcom]] 上修財測確認 ASIC 需求強勁 ──► [[先進製程與CoWoS封裝]] N2/CoWoS 產能持續滿載 ──► [[2330_台積電]] 基本面長線利多，但短期股價震盪反映籌碼分歧\n- **1-Hop 關聯節點**：[[先進製程與CoWoS封裝]], [[NVIDIA]], [[TSMC]], [[Broadcom]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **2-Hop 擴散節點**：[[3711_日月光投控]], [[AI伺服器與散熱]], [[邊緣AI與機器人]], [[2317_鴻海]], [[3017_奇鋐]], [[2395_研華]]\n- **量化特徵**：事件衝擊 `+2.80` ｜ 傳導權重 `0.95` ｜ 矛盾度 `0.35` ｜ 衰減常數 `20 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+63.53%`、MoM `-4.26%`、連增月數 `14`、估值分位 `0.02`\n- **法人籌碼 (5維)**：外資佔量比 `-0.0819`、投信佔量比 `+0.0124`、自營商 `+0.0665`、外資連買賣 `-2` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `-0.88%`、20MA 乖離 `-5.50%`、60MA 乖離 `-12.49%`、14日 RSI `37.8`、MACD 斜率 `+0.0228`、量比 `1.27` / 14日 ATR `3.44%`\n\n**SHAP 核心貢獻排行**：\n- **月營收月增率 MoM (%)** (`-4.257`): SHAP 貢獻 `-1.7873`\n- **月營收年增率 YoY (%)** (`63.5285`): SHAP 貢獻 `-0.7646`\n- **供應鏈傳導權重** (`0.95`): SHAP 貢獻 `+0.7637`\n- **營收連增月數** (`14.0`): SHAP 貢獻 `-0.6137`\n- **事件影響衰減週期** (`20.0`): SHAP 貢獻 `+0.3674`\n\n### 3. 多空風險提示\n需留意台積電股價短期乖離過大引發的獲利了結賣壓，以及 NVIDIA 租賃模式對晶片出貨節奏的潛在影響。\n",
       "historical_accuracy": {
         "samples": 207,
         "dir_acc_pct": 49.8,
@@ -288,12 +288,12 @@
         "Broadcom"
       ],
       "base_date": "2026-12-16",
-      "latest_trade_date": "2026-12-14",
-      "latest_close": 504.0,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 492.0,
       "horizon_days": 5,
-      "predicted_return_pct": 0.02,
+      "predicted_return_pct": -0.15,
       "predicted_direction": "NEUTRAL",
-      "confidence_score": 0.6,
+      "confidence_score": 0.57,
       "llm_quantized_features": {
         "event_impact_score": 1.8,
         "supply_chain_weight": 0.65,
@@ -304,74 +304,74 @@
         "fund_rev_yoy_pct": 61.5614,
         "fund_rev_mom_pct": 7.2387,
         "fund_rev_growth_streak": 18.0,
-        "fund_valuation_percentile": 0.0437,
-        "chip_foreign_net_vol_ratio": 0.1274,
-        "chip_trust_net_vol_ratio": -0.0933,
-        "chip_dealer_net_vol_ratio": 0.0482,
-        "chip_foreign_streak_days": 2.0,
+        "fund_valuation_percentile": 0.0292,
+        "chip_foreign_net_vol_ratio": 0.0505,
+        "chip_trust_net_vol_ratio": -0.0794,
+        "chip_dealer_net_vol_ratio": 0.0338,
+        "chip_foreign_streak_days": 1.0,
         "chip_institutional_alignment": 0.3333,
-        "tech_bias_5ma_pct": -2.8902,
-        "tech_bias_20ma_pct": -4.5093,
-        "tech_bias_60ma_pct": -18.4488,
-        "tech_rsi_14": 42.0164,
-        "tech_macd_hist_slope": -0.2443,
-        "tech_vol_ratio_and_atr_pct": 5.3261
+        "tech_bias_5ma_pct": -1.7768,
+        "tech_bias_20ma_pct": -5.9498,
+        "tech_bias_60ma_pct": -19.8621,
+        "tech_rsi_14": 41.0926,
+        "tech_macd_hist_slope": -0.0703,
+        "tech_vol_ratio_and_atr_pct": 6.623
       },
       "shap_top_features": [
         {
           "feature": "event_impact_score",
           "label": "跨市場事件衝擊強度",
           "value": 1.8,
-          "shap_value": -0.9653,
+          "shap_value": -1.3244,
           "direction": "negative"
-        },
-        {
-          "feature": "chip_trust_net_vol_ratio",
-          "label": "投信買賣超佔量比",
-          "value": -0.0933,
-          "shap_value": 0.7385,
-          "direction": "positive"
-        },
-        {
-          "feature": "fund_valuation_percentile",
-          "label": "估值歷史分位數",
-          "value": 0.0437,
-          "shap_value": 0.6498,
-          "direction": "positive"
         },
         {
           "feature": "supply_chain_weight",
           "label": "供應鏈傳導權重",
           "value": 0.65,
-          "shap_value": 0.6288,
+          "shap_value": 0.9295,
           "direction": "positive"
+        },
+        {
+          "feature": "chip_trust_net_vol_ratio",
+          "label": "投信買賣超佔量比",
+          "value": -0.0794,
+          "shap_value": 0.7663,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 61.5614,
+          "shap_value": -0.5382,
+          "direction": "negative"
         },
         {
           "feature": "fund_rev_growth_streak",
           "label": "營收連增月數",
           "value": 18.0,
-          "shap_value": -0.5733,
+          "shap_value": -0.51,
           "direction": "negative"
         },
         {
-          "feature": "decay_horizon_days",
-          "label": "事件影響衰減週期",
-          "value": 12.0,
-          "shap_value": -0.3356,
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.0292,
+          "shap_value": 0.4678,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_mom_pct",
+          "label": "月營收月增率 MoM (%)",
+          "value": 7.2387,
+          "shap_value": -0.3807,
           "direction": "negative"
         },
         {
           "feature": "chip_institutional_alignment",
           "label": "三大法人同向指標",
           "value": 0.3333,
-          "shap_value": -0.2685,
-          "direction": "negative"
-        },
-        {
-          "feature": "fund_rev_yoy_pct",
-          "label": "月營收年增率 YoY (%)",
-          "value": 61.5614,
-          "shap_value": -0.2431,
+          "shap_value": -0.3522,
           "direction": "negative"
         }
       ],
@@ -539,7 +539,7 @@
           }
         ]
       },
-      "reasoning_report_md": "# 3711 日月光投控 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-14` 股價 `504.00`)\n- **所屬供應鏈**：[[先進製程與CoWoS封裝]] ｜ **核心預測**：`NEUTRAL` (`+0.02%` / 信心度 `60%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[Broadcom]] 上修財測確認 ASIC 需求強勁 ──► [[先進製程與CoWoS封裝]] 產能利用率維持高位且結構多元化 ──► [[3711_日月光投控]] 受惠於 CoWoS 外溢訂單與封裝測試需求，但短期股價量縮顯示籌碼觀望\n- **1-Hop 關聯節點**：[[先進製程與CoWoS封裝]], [[NVIDIA]], [[TSMC]], [[Broadcom]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **2-Hop 擴散節點**：[[2330_台積電]], [[AI伺服器與散熱]], [[邊緣AI與機器人]], [[2317_鴻海]], [[3017_奇鋐]], [[2395_研華]]\n- **量化特徵**：事件衝擊 `+1.80` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.35` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+61.56%`、MoM `+7.24%`、連增月數 `18`、估值分位 `0.04`\n- **法人籌碼 (5維)**：外資佔量比 `+0.1274`、投信佔量比 `-0.0933`、自營商 `+0.0482`、外資連買賣 `2` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `-2.89%`、20MA 乖離 `-4.51%`、60MA 乖離 `-18.45%`、14日 RSI `42.0`、MACD 斜率 `-0.2443`、量比 `1.13` / 14日 ATR `7.03%`\n\n**SHAP 核心貢獻排行**：\n- **跨市場事件衝擊強度** (`1.8`): SHAP 貢獻 `-0.9653`\n- **投信買賣超佔量比** (`-0.0933`): SHAP 貢獻 `+0.7385`\n- **估值歷史分位數** (`0.0437`): SHAP 貢獻 `+0.6498`\n- **供應鏈傳導權重** (`0.65`): SHAP 貢獻 `+0.6288`\n- **營收連增月數** (`18.0`): SHAP 貢獻 `-0.5733`\n\n### 3. 多空風險提示\nBroadcom 主張 ASIC 取代 GPU 可能長期削弱 NVIDIA 壟斷地位，間接影響封裝訂單結構；台積電股價震盪反映地緣政治與獲利了結壓力，日月光短期量縮顯示市場對估值與籌碼面存在分歧。\n",
+      "reasoning_report_md": "# 3711 日月光投控 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-16` 股價 `492.00`)\n- **所屬供應鏈**：[[先進製程與CoWoS封裝]] ｜ **核心預測**：`NEUTRAL` (`-0.15%` / 信心度 `57%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[Broadcom]] 上修財測確認 ASIC 需求強勁 ──► [[先進製程與CoWoS封裝]] 產能利用率提升與訂單結構多元化 ──► [[3711_日月光投控]] 受惠於 CoWoS 外溢效應與先進封裝產能擴充\n- **1-Hop 關聯節點**：[[先進製程與CoWoS封裝]], [[NVIDIA]], [[TSMC]], [[Broadcom]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **2-Hop 擴散節點**：[[2330_台積電]], [[AI伺服器與散熱]], [[邊緣AI與機器人]], [[2317_鴻海]], [[3017_奇鋐]], [[2395_研華]]\n- **量化特徵**：事件衝擊 `+1.80` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.35` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+61.56%`、MoM `+7.24%`、連增月數 `18`、估值分位 `0.03`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0505`、投信佔量比 `-0.0794`、自營商 `+0.0338`、外資連買賣 `1` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `-1.78%`、20MA 乖離 `-5.95%`、60MA 乖離 `-19.86%`、14日 RSI `41.1`、MACD 斜率 `-0.0703`、量比 `1.52` / 14日 ATR `7.17%`\n\n**SHAP 核心貢獻排行**：\n- **跨市場事件衝擊強度** (`1.8`): SHAP 貢獻 `-1.3244`\n- **供應鏈傳導權重** (`0.65`): SHAP 貢獻 `+0.9295`\n- **投信買賣超佔量比** (`-0.0794`): SHAP 貢獻 `+0.7663`\n- **月營收年增率 YoY (%)** (`61.5614`): SHAP 貢獻 `-0.5382`\n- **營收連增月數** (`18.0`): SHAP 貢獻 `-0.5100`\n\n### 3. 多空風險提示\n需留意 [[NVIDIA]] 轉向租賃模式可能影響短期出貨節奏，以及台積電股價震盪反映的地緣政治風險溢價與籌碼面獲利了結賣壓。\n",
       "historical_accuracy": {
         "samples": 207,
         "dir_acc_pct": 53.6,
@@ -560,90 +560,90 @@
         "Dell"
       ],
       "base_date": "2026-12-16",
-      "latest_trade_date": "2026-12-14",
-      "latest_close": 209.0,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 212.0,
       "horizon_days": 5,
-      "predicted_return_pct": 0.9,
-      "predicted_direction": "BULLISH",
-      "confidence_score": 0.68,
+      "predicted_return_pct": -1.08,
+      "predicted_direction": "BEARISH",
+      "confidence_score": 0.65,
       "llm_quantized_features": {
         "event_impact_score": 3.2,
         "supply_chain_weight": 0.85,
         "contradiction_index": 0.25,
-        "decay_horizon_days": 12
+        "decay_horizon_days": 15
       },
       "financial_snapshot": {
         "fund_rev_yoy_pct": 49.3347,
         "fund_rev_mom_pct": -3.4108,
         "fund_rev_growth_streak": 15.0,
-        "fund_valuation_percentile": 0.0167,
-        "chip_foreign_net_vol_ratio": 0.2716,
-        "chip_trust_net_vol_ratio": -0.0073,
-        "chip_dealer_net_vol_ratio": 0.0569,
-        "chip_foreign_streak_days": 2.0,
+        "fund_valuation_percentile": 0.0292,
+        "chip_foreign_net_vol_ratio": 0.2384,
+        "chip_trust_net_vol_ratio": 0.0051,
+        "chip_dealer_net_vol_ratio": -0.1096,
+        "chip_foreign_streak_days": 1.0,
         "chip_institutional_alignment": 0.3333,
-        "tech_bias_5ma_pct": -1.4616,
-        "tech_bias_20ma_pct": -3.8749,
-        "tech_bias_60ma_pct": -11.4876,
-        "tech_rsi_14": 40.5089,
-        "tech_macd_hist_slope": -0.0478,
-        "tech_vol_ratio_and_atr_pct": 2.564
+        "tech_bias_5ma_pct": 1.3384,
+        "tech_bias_20ma_pct": -1.9993,
+        "tech_bias_60ma_pct": -9.704,
+        "tech_rsi_14": 43.811,
+        "tech_macd_hist_slope": 0.1691,
+        "tech_vol_ratio_and_atr_pct": 3.2525
       },
       "shap_top_features": [
-        {
-          "feature": "supply_chain_weight",
-          "label": "供應鏈傳導權重",
-          "value": 0.85,
-          "shap_value": 1.3611,
-          "direction": "positive"
-        },
         {
           "feature": "fund_rev_growth_streak",
           "label": "營收連增月數",
           "value": 15.0,
-          "shap_value": -1.1451,
+          "shap_value": -1.1856,
           "direction": "negative"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.85,
+          "shap_value": 1.0077,
+          "direction": "positive"
         },
         {
           "feature": "event_impact_score",
           "label": "跨市場事件衝擊強度",
           "value": 3.2,
-          "shap_value": 0.8682,
+          "shap_value": 1.0069,
           "direction": "positive"
         },
         {
-          "feature": "tech_bias_60ma_pct",
-          "label": "60MA 乖離率 (%)",
-          "value": -11.4876,
-          "shap_value": 0.5719,
+          "feature": "chip_dealer_net_vol_ratio",
+          "label": "自營商買賣超佔量比",
+          "value": -0.1096,
+          "shap_value": 0.5612,
           "direction": "positive"
-        },
-        {
-          "feature": "tech_bias_5ma_pct",
-          "label": "5MA 乖離率 (%)",
-          "value": -1.4616,
-          "shap_value": -0.2915,
-          "direction": "negative"
         },
         {
           "feature": "tech_vol_ratio_and_atr_pct",
           "label": "量比×14日ATR複合動能",
-          "value": 2.564,
-          "shap_value": -0.2828,
+          "value": 3.2525,
+          "shap_value": -0.4396,
           "direction": "negative"
         },
         {
           "feature": "chip_trust_net_vol_ratio",
           "label": "投信買賣超佔量比",
-          "value": -0.0073,
-          "shap_value": 0.2524,
+          "value": 0.0051,
+          "shap_value": 0.3368,
           "direction": "positive"
         },
         {
-          "feature": "fund_rev_mom_pct",
-          "label": "月營收月增率 MoM (%)",
-          "value": -3.4108,
-          "shap_value": -0.2344,
+          "feature": "tech_macd_hist_slope",
+          "label": "MACD 柱狀體斜率",
+          "value": 0.1691,
+          "shap_value": -0.3358,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.0292,
+          "shap_value": -0.2696,
           "direction": "negative"
         }
       ],
@@ -811,14 +811,14 @@
           }
         ]
       },
-      "reasoning_report_md": "# 2317 鴻海 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-14` 股價 `209.00`)\n- **所屬供應鏈**：[[AI伺服器與散熱]] ｜ **核心預測**：`BULLISH` (`+0.90%` / 信心度 `68%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] GB200/GB300 液冷機櫃放量與資本支出激增 ──► [[AI伺服器與散熱]] 訂單能見度提升 ──► [[2317_鴻海]] 11月營收亮眼且大摩預估市占率上看43%\n- **1-Hop 關聯節點**：[[AI伺服器與散熱]], [[NVIDIA]], [[Supermicro]], [[Dell]], [[2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量]]\n- **2-Hop 擴散節點**：[[3017_奇鋐]], [[Broadcom]], [[先進製程與CoWoS封裝]], [[邊緣AI與機器人]], [[2330_台積電]], [[3711_日月光投控]]\n- **量化特徵**：事件衝擊 `+3.20` ｜ 傳導權重 `0.85` ｜ 矛盾度 `0.25` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+49.33%`、MoM `-3.41%`、連增月數 `15`、估值分位 `0.02`\n- **法人籌碼 (5維)**：外資佔量比 `+0.2716`、投信佔量比 `-0.0073`、自營商 `+0.0569`、外資連買賣 `2` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `-1.46%`、20MA 乖離 `-3.87%`、60MA 乖離 `-11.49%`、14日 RSI `40.5`、MACD 斜率 `-0.0478`、量比 `0.86` / 14日 ATR `4.12%`\n\n**SHAP 核心貢獻排行**：\n- **供應鏈傳導權重** (`0.85`): SHAP 貢獻 `+1.3611`\n- **營收連增月數** (`15.0`): SHAP 貢獻 `-1.1451`\n- **跨市場事件衝擊強度** (`3.2`): SHAP 貢獻 `+0.8682`\n- **60MA 乖離率 (%)** (`-11.4876`): SHAP 貢獻 `+0.5719`\n- **5MA 乖離率 (%)** (`-1.4616`): SHAP 貢獻 `-0.2915`\n\n### 3. 多空風險提示\nNVIDIA「只租不賣」模式可能改變硬體營收確認節奏，且 Supermicro 面臨晶片走私審查之合規雜訊，需留意短期估值過高後的獲利了結賣壓。\n",
+      "reasoning_report_md": "# 2317 鴻海 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-16` 股價 `212.00`)\n- **所屬供應鏈**：[[AI伺服器與散熱]] ｜ **核心預測**：`BEARISH` (`-1.08%` / 信心度 `65%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] GB200/GB300 液冷機櫃放量與資本支出激增 ──► [[AI伺服器與散熱]] 訂單能見度提升 ──► [[2317_鴻海]] 11月營收亮眼且大摩預估市占率上看43%\n- **1-Hop 關聯節點**：[[AI伺服器與散熱]], [[NVIDIA]], [[Supermicro]], [[Dell]], [[2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量]]\n- **2-Hop 擴散節點**：[[3017_奇鋐]], [[Broadcom]], [[先進製程與CoWoS封裝]], [[邊緣AI與機器人]], [[2330_台積電]], [[3711_日月光投控]]\n- **量化特徵**：事件衝擊 `+3.20` ｜ 傳導權重 `0.85` ｜ 矛盾度 `0.25` ｜ 衰減常數 `15 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+49.33%`、MoM `-3.41%`、連增月數 `15`、估值分位 `0.03`\n- **法人籌碼 (5維)**：外資佔量比 `+0.2384`、投信佔量比 `+0.0051`、自營商 `-0.1096`、外資連買賣 `1` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `+1.34%`、20MA 乖離 `-2.00%`、60MA 乖離 `-9.70%`、14日 RSI `43.8`、MACD 斜率 `+0.1691`、量比 `1.63` / 14日 ATR `3.37%`\n\n**SHAP 核心貢獻排行**：\n- **營收連增月數** (`15.0`): SHAP 貢獻 `-1.1856`\n- **供應鏈傳導權重** (`0.85`): SHAP 貢獻 `+1.0077`\n- **跨市場事件衝擊強度** (`3.2`): SHAP 貢獻 `+1.0069`\n- **自營商買賣超佔量比** (`-0.1096`): SHAP 貢獻 `+0.5612`\n- **量比×14日ATR複合動能** (`3.2525`): SHAP 貢獻 `-0.4396`\n\n### 3. 多空風險提示\nNVIDIA「只租不賣」模式可能改變硬體營收確認節奏，且 Supermicro 面臨晶片走私審查之合規風險，需留意對供應鏈整體情緒的間接影響。\n",
       "historical_accuracy": {
         "samples": 207,
-        "dir_acc_pct": 55.7,
+        "dir_acc_pct": 56.7,
         "bull_dir_acc_pct": 60.9,
-        "bear_dir_acc_pct": 51.7,
+        "bear_dir_acc_pct": 53.4,
         "rmse": 6.15,
-        "mae": 5.0
+        "mae": 4.98
       }
     },
     {
@@ -832,12 +832,12 @@
         "Dell"
       ],
       "base_date": "2026-12-16",
-      "latest_trade_date": "2026-12-14",
-      "latest_close": 2335.0,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 2360.0,
       "horizon_days": 5,
-      "predicted_return_pct": 4.68,
+      "predicted_return_pct": 4.03,
       "predicted_direction": "BULLISH",
-      "confidence_score": 0.88,
+      "confidence_score": 0.83,
       "llm_quantized_features": {
         "event_impact_score": 2.8,
         "supply_chain_weight": 0.85,
@@ -848,75 +848,75 @@
         "fund_rev_yoy_pct": 38.8246,
         "fund_rev_mom_pct": 9.1756,
         "fund_rev_growth_streak": 23.0,
-        "fund_valuation_percentile": 0.0125,
-        "chip_foreign_net_vol_ratio": 0.1498,
-        "chip_trust_net_vol_ratio": -0.0347,
-        "chip_dealer_net_vol_ratio": 0.0136,
-        "chip_foreign_streak_days": 2.0,
+        "fund_valuation_percentile": 0.0208,
+        "chip_foreign_net_vol_ratio": -0.0156,
+        "chip_trust_net_vol_ratio": 0.0608,
+        "chip_dealer_net_vol_ratio": 0.0362,
+        "chip_foreign_streak_days": -1.0,
         "chip_institutional_alignment": 0.3333,
-        "tech_bias_5ma_pct": -5.1969,
-        "tech_bias_20ma_pct": -11.0137,
-        "tech_bias_60ma_pct": -22.1018,
-        "tech_rsi_14": 40.5872,
-        "tech_macd_hist_slope": -0.3419,
-        "tech_vol_ratio_and_atr_pct": 7.0353
+        "tech_bias_5ma_pct": 0.6826,
+        "tech_bias_20ma_pct": -8.9857,
+        "tech_bias_60ma_pct": -20.474,
+        "tech_rsi_14": 42.6604,
+        "tech_macd_hist_slope": 0.2618,
+        "tech_vol_ratio_and_atr_pct": 8.3056
       },
       "shap_top_features": [
         {
           "feature": "fund_rev_mom_pct",
           "label": "月營收月增率 MoM (%)",
           "value": 9.1756,
-          "shap_value": 4.0421,
+          "shap_value": 4.3238,
           "direction": "positive"
         },
         {
           "feature": "tech_bias_60ma_pct",
           "label": "60MA 乖離率 (%)",
-          "value": -22.1018,
-          "shap_value": -0.9873,
+          "value": -20.474,
+          "shap_value": -1.2595,
           "direction": "negative"
         },
         {
           "feature": "tech_macd_hist_slope",
           "label": "MACD 柱狀體斜率",
-          "value": -0.3419,
-          "shap_value": 0.8168,
-          "direction": "positive"
-        },
-        {
-          "feature": "chip_trust_net_vol_ratio",
-          "label": "投信買賣超佔量比",
-          "value": -0.0347,
-          "shap_value": -0.7063,
+          "value": 0.2618,
+          "shap_value": -0.7765,
           "direction": "negative"
         },
         {
           "feature": "fund_rev_growth_streak",
           "label": "營收連增月數",
           "value": 23.0,
-          "shap_value": 0.6462,
+          "shap_value": 0.7508,
           "direction": "positive"
         },
         {
-          "feature": "chip_foreign_streak_days",
-          "label": "外資連買賣天數",
-          "value": 2.0,
-          "shap_value": -0.5825,
-          "direction": "negative"
-        },
-        {
-          "feature": "tech_bias_5ma_pct",
-          "label": "5MA 乖離率 (%)",
-          "value": -5.1969,
-          "shap_value": 0.5368,
+          "feature": "chip_dealer_net_vol_ratio",
+          "label": "自營商買賣超佔量比",
+          "value": 0.0362,
+          "shap_value": 0.6799,
           "direction": "positive"
         },
         {
-          "feature": "supply_chain_weight",
-          "label": "供應鏈傳導權重",
-          "value": 0.85,
-          "shap_value": -0.3183,
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 38.8246,
+          "shap_value": 0.6182,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_vol_ratio_and_atr_pct",
+          "label": "量比×14日ATR複合動能",
+          "value": 8.3056,
+          "shap_value": -0.3373,
           "direction": "negative"
+        },
+        {
+          "feature": "chip_trust_net_vol_ratio",
+          "label": "投信買賣超佔量比",
+          "value": 0.0608,
+          "shap_value": 0.2408,
+          "direction": "positive"
         }
       ],
       "wiki_hop_summary": {
@@ -1083,14 +1083,14 @@
           }
         ]
       },
-      "reasoning_report_md": "# 3017 奇鋐 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-14` 股價 `2335.00`)\n- **所屬供應鏈**：[[AI伺服器與散熱]] ｜ **核心預測**：`BULLISH` (`+4.68%` / 信心度 `88%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] GB200/GB300 液冷機櫃放量與 Q3 資料中心 Capex 激增 95% ──► [[AI伺服器與散熱]] 散熱模組需求結構性成長 ──► [[3017_奇鋐]] 營收連 5 月創新高，但遭遇投信首次大賣與 Supermicro 合規雜音\n- **1-Hop 關聯節點**：[[AI伺服器與散熱]], [[NVIDIA]], [[Supermicro]], [[Dell]], [[2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量]]\n- **2-Hop 擴散節點**：[[2317_鴻海]], [[Broadcom]], [[先進製程與CoWoS封裝]], [[邊緣AI與機器人]], [[2330_台積電]], [[3711_日月光投控]]\n- **量化特徵**：事件衝擊 `+2.80` ｜ 傳導權重 `0.85` ｜ 矛盾度 `0.55` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+38.82%`、MoM `+9.18%`、連增月數 `23`、估值分位 `0.01`\n- **法人籌碼 (5維)**：外資佔量比 `+0.1498`、投信佔量比 `-0.0347`、自營商 `+0.0136`、外資連買賣 `2` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `-5.20%`、20MA 乖離 `-11.01%`、60MA 乖離 `-22.10%`、14日 RSI `40.6`、MACD 斜率 `-0.3419`、量比 `1.12` / 14日 ATR `9.35%`\n\n**SHAP 核心貢獻排行**：\n- **月營收月增率 MoM (%)** (`9.1756`): SHAP 貢獻 `+4.0421`\n- **60MA 乖離率 (%)** (`-22.1018`): SHAP 貢獻 `-0.9873`\n- **MACD 柱狀體斜率** (`-0.3419`): SHAP 貢獻 `+0.8168`\n- **投信買賣超佔量比** (`-0.0347`): SHAP 貢獻 `-0.7063`\n- **營收連增月數** (`23.0`): SHAP 貢獻 `+0.6462`\n\n### 3. 多空風險提示\n需警惕短期籌碼面轉弱（投信首次大賣）與散熱族群重挫的獲利了結賣壓，以及 Supermicro 晶片走私審查可能引發的供應鏈合規成本上升風險。\n",
+      "reasoning_report_md": "# 3017 奇鋐 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-16` 股價 `2360.00`)\n- **所屬供應鏈**：[[AI伺服器與散熱]] ｜ **核心預測**：`BULLISH` (`+4.03%` / 信心度 `83%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] GB200/GB300 液冷機櫃放量與 Q3 資料中心 Capex 激增 95% ──► [[AI伺服器與散熱]] 散熱模組需求結構性成長 ──► [[3017_奇鋐]] 營收連5月創新高且獲花旗調升目標價，但短期面臨 Supermicro 合規審查雜音與投信獲利了結賣壓\n- **1-Hop 關聯節點**：[[AI伺服器與散熱]], [[NVIDIA]], [[Supermicro]], [[Dell]], [[2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量]]\n- **2-Hop 擴散節點**：[[2317_鴻海]], [[Broadcom]], [[先進製程與CoWoS封裝]], [[邊緣AI與機器人]], [[2330_台積電]], [[3711_日月光投控]]\n- **量化特徵**：事件衝擊 `+2.80` ｜ 傳導權重 `0.85` ｜ 矛盾度 `0.55` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+38.82%`、MoM `+9.18%`、連增月數 `23`、估值分位 `0.02`\n- **法人籌碼 (5維)**：外資佔量比 `-0.0156`、投信佔量比 `+0.0608`、自營商 `+0.0362`、外資連買賣 `-1` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `+0.68%`、20MA 乖離 `-8.99%`、60MA 乖離 `-20.47%`、14日 RSI `42.7`、MACD 斜率 `+0.2618`、量比 `1.52` / 14日 ATR `9.00%`\n\n**SHAP 核心貢獻排行**：\n- **月營收月增率 MoM (%)** (`9.1756`): SHAP 貢獻 `+4.3238`\n- **60MA 乖離率 (%)** (`-20.474`): SHAP 貢獻 `-1.2595`\n- **MACD 柱狀體斜率** (`0.2618`): SHAP 貢獻 `-0.7765`\n- **營收連增月數** (`23.0`): SHAP 貢獻 `+0.7508`\n- **自營商買賣超佔量比** (`0.0362`): SHAP 貢獻 `+0.6799`\n\n### 3. 多空風險提示\n需留意 Supermicro 晶片走私審查可能引發的供應鏈合規成本上升，以及散熱族群短期股價重挫後的外資/投信籌碼分歧，避免追高。\n",
       "historical_accuracy": {
         "samples": 207,
         "dir_acc_pct": 47.8,
         "bull_dir_acc_pct": 43.7,
         "bear_dir_acc_pct": 50.8,
-        "rmse": 11.42,
-        "mae": 9.09
+        "rmse": 11.41,
+        "mae": 9.08
       }
     },
     {
@@ -1104,15 +1104,15 @@
         "Coherent"
       ],
       "base_date": "2026-12-16",
-      "latest_trade_date": "2026-12-14",
-      "latest_close": 249.5,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 247.0,
       "horizon_days": 5,
-      "predicted_return_pct": -0.22,
-      "predicted_direction": "NEUTRAL",
-      "confidence_score": 0.59,
+      "predicted_return_pct": -1.23,
+      "predicted_direction": "BEARISH",
+      "confidence_score": 0.67,
       "llm_quantized_features": {
-        "event_impact_score": 2.2,
-        "supply_chain_weight": 0.65,
+        "event_impact_score": 2.8,
+        "supply_chain_weight": 0.75,
         "contradiction_index": 0.45,
         "decay_horizon_days": 12
       },
@@ -1120,75 +1120,75 @@
         "fund_rev_yoy_pct": 92.9506,
         "fund_rev_mom_pct": -0.1984,
         "fund_rev_growth_streak": 8.0,
-        "fund_valuation_percentile": 0.0042,
-        "chip_foreign_net_vol_ratio": 0.1323,
+        "fund_valuation_percentile": 0.0083,
+        "chip_foreign_net_vol_ratio": 0.1729,
         "chip_trust_net_vol_ratio": 0.0,
-        "chip_dealer_net_vol_ratio": 0.0087,
-        "chip_foreign_streak_days": 1.0,
+        "chip_dealer_net_vol_ratio": 0.0039,
+        "chip_foreign_streak_days": 3.0,
         "chip_institutional_alignment": 0.6667,
-        "tech_bias_5ma_pct": -9.6342,
-        "tech_bias_20ma_pct": -13.7797,
-        "tech_bias_60ma_pct": -37.5925,
-        "tech_rsi_14": 35.028,
-        "tech_macd_hist_slope": -0.7963,
-        "tech_vol_ratio_and_atr_pct": 7.082
+        "tech_bias_5ma_pct": -4.1893,
+        "tech_bias_20ma_pct": -12.5586,
+        "tech_bias_60ma_pct": -36.6883,
+        "tech_rsi_14": 35.7657,
+        "tech_macd_hist_slope": -0.1303,
+        "tech_vol_ratio_and_atr_pct": 9.5464
       },
       "shap_top_features": [
         {
-          "feature": "tech_vol_ratio_and_atr_pct",
-          "label": "量比×14日ATR複合動能",
-          "value": 7.082,
-          "shap_value": 0.5026,
-          "direction": "positive"
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.75,
+          "shap_value": -0.5593,
+          "direction": "negative"
         },
         {
           "feature": "fund_rev_mom_pct",
           "label": "月營收月增率 MoM (%)",
           "value": -0.1984,
-          "shap_value": -0.4884,
+          "shap_value": -0.482,
           "direction": "negative"
         },
         {
-          "feature": "tech_macd_hist_slope",
-          "label": "MACD 柱狀體斜率",
-          "value": -0.7963,
-          "shap_value": 0.464,
-          "direction": "positive"
-        },
-        {
-          "feature": "chip_dealer_net_vol_ratio",
-          "label": "自營商買賣超佔量比",
-          "value": 0.0087,
-          "shap_value": 0.416,
+          "feature": "tech_vol_ratio_and_atr_pct",
+          "label": "量比×14日ATR複合動能",
+          "value": 9.5464,
+          "shap_value": 0.4366,
           "direction": "positive"
         },
         {
           "feature": "tech_bias_60ma_pct",
           "label": "60MA 乖離率 (%)",
-          "value": -37.5925,
-          "shap_value": 0.3442,
+          "value": -36.6883,
+          "shap_value": 0.3551,
+          "direction": "positive"
+        },
+        {
+          "feature": "chip_dealer_net_vol_ratio",
+          "label": "自營商買賣超佔量比",
+          "value": 0.0039,
+          "shap_value": 0.3485,
           "direction": "positive"
         },
         {
           "feature": "tech_rsi_14",
           "label": "14日 RSI 強弱指標",
-          "value": 35.028,
-          "shap_value": 0.2905,
+          "value": 35.7657,
+          "shap_value": 0.3177,
           "direction": "positive"
         },
         {
-          "feature": "decay_horizon_days",
-          "label": "事件影響衰減週期",
-          "value": 12.0,
-          "shap_value": -0.2871,
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.0083,
+          "shap_value": -0.234,
           "direction": "negative"
         },
         {
-          "feature": "tech_bias_5ma_pct",
-          "label": "5MA 乖離率 (%)",
-          "value": -9.6342,
-          "shap_value": 0.2566,
-          "direction": "positive"
+          "feature": "event_impact_score",
+          "label": "跨市場事件衝擊強度",
+          "value": 2.8,
+          "shap_value": -0.208,
+          "direction": "negative"
         }
       ],
       "wiki_hop_summary": {
@@ -1355,7 +1355,7 @@
           }
         ]
       },
-      "reasoning_report_md": "# 3450 聯鈞 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-14` 股價 `249.50`)\n- **所屬供應鏈**：[[矽光子與CPO]] ｜ **核心預測**：`NEUTRAL` (`-0.22%` / 信心度 `59%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[Marvell]] 股價上漲與光通訊瓶頸敘事強化 ──► [[矽光子與CPO]] 產業需求驗證（6.4T擴產） ──► [[3450_聯鈞]] 受惠於上游龍頭動能，但面臨短期籌碼獲利了結壓力\n- **1-Hop 關聯節點**：[[矽光子與CPO]], [[Broadcom]], [[Marvell]], [[Coherent]], [[2026-12-12_CPO矽光子6.4T擴產與多空分歧]]\n- **2-Hop 擴散節點**：[[3163_波若威]], [[NVIDIA]], [[先進製程與CoWoS封裝]], [[2330_台積電]], [[3711_日月光投控]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **量化特徵**：事件衝擊 `+2.20` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.45` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+92.95%`、MoM `-0.20%`、連增月數 `8`、估值分位 `0.00`\n- **法人籌碼 (5維)**：外資佔量比 `+0.1323`、投信佔量比 `+0.0000`、自營商 `+0.0087`、外資連買賣 `1` 天、三法人同向度 `+0.67`\n- **技術面 (6維)**：5MA 乖離 `-9.63%`、20MA 乖離 `-13.78%`、60MA 乖離 `-37.59%`、14日 RSI `35.0`、MACD 斜率 `-0.7963`、量比 `0.94` / 14日 ATR `10.69%`\n\n**SHAP 核心貢獻排行**：\n- **量比×14日ATR複合動能** (`7.082`): SHAP 貢獻 `+0.5026`\n- **月營收月增率 MoM (%)** (`-0.1984`): SHAP 貢獻 `-0.4884`\n- **MACD 柱狀體斜率** (`-0.7963`): SHAP 貢獻 `+0.4640`\n- **自營商買賣超佔量比** (`0.0087`): SHAP 貢獻 `+0.4160`\n- **60MA 乖離率 (%)** (`-37.5925`): SHAP 貢獻 `+0.3442`\n\n### 3. 多空風險提示\n美股光通訊龍頭（Marvell/Coherent）雖有正面評價與漲勢，但台股光通訊族群近期出現明顯賣壓與股價斷線現象，顯示短期籌碼結構分歧，需警惕利多出盡後的回檔風險。\n",
+      "reasoning_report_md": "# 3450 聯鈞 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-16` 股價 `247.00`)\n- **所屬供應鏈**：[[矽光子與CPO]] ｜ **核心預測**：`BEARISH` (`-1.23%` / 信心度 `67%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[Marvell]] 與 [[Coherent]] 獲 BofA/Piper Sandler 上調評等且 Coherent 稱 2027 產能滿載 ──► [[矽光子與CPO]] 產業鏈需求確定性增強 ──► [[3450_聯鈞]] 作為核心供應商受惠，但台股光通訊族群出現短期獲利了結賣壓\n- **1-Hop 關聯節點**：[[矽光子與CPO]], [[Broadcom]], [[Marvell]], [[Coherent]], [[2026-12-12_CPO矽光子6.4T擴產與多空分歧]]\n- **2-Hop 擴散節點**：[[3163_波若威]], [[NVIDIA]], [[先進製程與CoWoS封裝]], [[2330_台積電]], [[3711_日月光投控]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **量化特徵**：事件衝擊 `+2.80` ｜ 傳導權重 `0.75` ｜ 矛盾度 `0.45` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+92.95%`、MoM `-0.20%`、連增月數 `8`、估值分位 `0.01`\n- **法人籌碼 (5維)**：外資佔量比 `+0.1729`、投信佔量比 `+0.0000`、自營商 `+0.0039`、外資連買賣 `3` 天、三法人同向度 `+0.67`\n- **技術面 (6維)**：5MA 乖離 `-4.19%`、20MA 乖離 `-12.56%`、60MA 乖離 `-36.69%`、14日 RSI `35.8`、MACD 斜率 `-0.1303`、量比 `1.42` / 14日 ATR `10.79%`\n\n**SHAP 核心貢獻排行**：\n- **供應鏈傳導權重** (`0.75`): SHAP 貢獻 `-0.5593`\n- **月營收月增率 MoM (%)** (`-0.1984`): SHAP 貢獻 `-0.4820`\n- **量比×14日ATR複合動能** (`9.5464`): SHAP 貢獻 `+0.4366`\n- **60MA 乖離率 (%)** (`-36.6883`): SHAP 貢獻 `+0.3551`\n- **自營商買賣超佔量比** (`0.0039`): SHAP 貢獻 `+0.3485`\n\n### 3. 多空風險提示\n美股光通訊龍頭雖獲機構上調評等，但台股端出現『AI傳輸商機還在，股價卻先斷線』的獲利了結現象，顯示短期籌碼面與基本面存在分歧，需留意高檔震盪風險。\n",
       "historical_accuracy": {
         "samples": 207,
         "dir_acc_pct": 53.2,
@@ -1376,12 +1376,12 @@
         "Coherent"
       ],
       "base_date": "2026-12-16",
-      "latest_trade_date": "2026-12-14",
-      "latest_close": 346.5,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 321.0,
       "horizon_days": 5,
-      "predicted_return_pct": -1.6,
+      "predicted_return_pct": -2.18,
       "predicted_direction": "BEARISH",
-      "confidence_score": 0.69,
+      "confidence_score": 0.7,
       "llm_quantized_features": {
         "event_impact_score": 2.2,
         "supply_chain_weight": 0.65,
@@ -1392,74 +1392,74 @@
         "fund_rev_yoy_pct": 45.8308,
         "fund_rev_mom_pct": 50.2027,
         "fund_rev_growth_streak": 5.0,
-        "fund_valuation_percentile": 0.0208,
-        "chip_foreign_net_vol_ratio": 0.1548,
+        "fund_valuation_percentile": 0.0083,
+        "chip_foreign_net_vol_ratio": 0.0771,
         "chip_trust_net_vol_ratio": 0.0,
-        "chip_dealer_net_vol_ratio": -0.0024,
-        "chip_foreign_streak_days": 1.0,
-        "chip_institutional_alignment": 0.0,
-        "tech_bias_5ma_pct": -11.7647,
-        "tech_bias_20ma_pct": -10.0117,
-        "tech_bias_60ma_pct": -32.9982,
-        "tech_rsi_14": 38.9473,
-        "tech_macd_hist_slope": -1.1377,
-        "tech_vol_ratio_and_atr_pct": 6.8134
+        "chip_dealer_net_vol_ratio": 0.0012,
+        "chip_foreign_streak_days": 3.0,
+        "chip_institutional_alignment": 0.6667,
+        "tech_bias_5ma_pct": -10.2851,
+        "tech_bias_20ma_pct": -14.4741,
+        "tech_bias_60ma_pct": -36.5519,
+        "tech_rsi_14": 36.2211,
+        "tech_macd_hist_slope": -0.7275,
+        "tech_vol_ratio_and_atr_pct": 8.8417
       },
       "shap_top_features": [
-        {
-          "feature": "tech_bias_5ma_pct",
-          "label": "5MA 乖離率 (%)",
-          "value": -11.7647,
-          "shap_value": 1.7808,
-          "direction": "positive"
-        },
         {
           "feature": "fund_rev_growth_streak",
           "label": "營收連增月數",
           "value": 5.0,
-          "shap_value": -1.523,
+          "shap_value": -1.3102,
           "direction": "negative"
         },
         {
           "feature": "fund_rev_mom_pct",
           "label": "月營收月增率 MoM (%)",
           "value": 50.2027,
-          "shap_value": -1.2326,
+          "shap_value": -1.0985,
           "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_60ma_pct",
+          "label": "60MA 乖離率 (%)",
+          "value": -36.5519,
+          "shap_value": -0.9293,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_5ma_pct",
+          "label": "5MA 乖離率 (%)",
+          "value": -10.2851,
+          "shap_value": 0.7764,
+          "direction": "positive"
         },
         {
           "feature": "tech_macd_hist_slope",
           "label": "MACD 柱狀體斜率",
-          "value": -1.1377,
-          "shap_value": 1.0905,
+          "value": -0.7275,
+          "shap_value": 0.6885,
           "direction": "positive"
         },
         {
           "feature": "chip_trust_net_vol_ratio",
           "label": "投信買賣超佔量比",
           "value": 0.0,
-          "shap_value": -0.7123,
-          "direction": "negative"
-        },
-        {
-          "feature": "tech_bias_60ma_pct",
-          "label": "60MA 乖離率 (%)",
-          "value": -32.9982,
-          "shap_value": -0.5793,
+          "shap_value": -0.642,
           "direction": "negative"
         },
         {
           "feature": "event_impact_score",
           "label": "跨市場事件衝擊強度",
           "value": 2.2,
-          "shap_value": -0.3364,
+          "shap_value": -0.3439,
           "direction": "negative"
         },
         {
-          "feature": "tech_bias_20ma_pct",
-          "label": "20MA 乖離率 (%)",
-          "value": -10.0117,
-          "shap_value": -0.2271,
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 45.8308,
+          "shap_value": -0.3017,
           "direction": "negative"
         }
       ],
@@ -1627,7 +1627,7 @@
           }
         ]
       },
-      "reasoning_report_md": "# 3163 波若威 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-14` 股價 `346.50`)\n- **所屬供應鏈**：[[矽光子與CPO]] ｜ **核心預測**：`BEARISH` (`-1.60%` / 信心度 `69%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[Marvell]] 股價上漲與 [[Coherent]] 獲 Piper Sandler/BofA 升評確認光通訊需求 ──► [[矽光子與CPO]] 產業鏈景氣延續 ──► [[3163_波若威]] 基本面受惠，但受 12/11 台股光通訊族群跌停餘波影響，短期籌碼面仍顯脆弱\n- **1-Hop 關聯節點**：[[矽光子與CPO]], [[Broadcom]], [[Marvell]], [[Coherent]], [[2026-12-12_CPO矽光子6.4T擴產與多空分歧]]\n- **2-Hop 擴散節點**：[[3450_聯鈞]], [[NVIDIA]], [[先進製程與CoWoS封裝]], [[2330_台積電]], [[3711_日月光投控]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **量化特徵**：事件衝擊 `+2.20` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.45` ｜ 衰減常數 `10 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+45.83%`、MoM `+50.20%`、連增月數 `5`、估值分位 `0.02`\n- **法人籌碼 (5維)**：外資佔量比 `+0.1548`、投信佔量比 `+0.0000`、自營商 `-0.0024`、外資連買賣 `1` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `-11.76%`、20MA 乖離 `-10.01%`、60MA 乖離 `-33.00%`、14日 RSI `38.9`、MACD 斜率 `-1.1377`、量比 `0.75` / 14日 ATR `12.16%`\n\n**SHAP 核心貢獻排行**：\n- **5MA 乖離率 (%)** (`-11.7647`): SHAP 貢獻 `+1.7808`\n- **營收連增月數** (`5.0`): SHAP 貢獻 `-1.5230`\n- **月營收月增率 MoM (%)** (`50.2027`): SHAP 貢獻 `-1.2326`\n- **MACD 柱狀體斜率** (`-1.1377`): SHAP 貢獻 `+1.0905`\n- **投信買賣超佔量比** (`0.0`): SHAP 貢獻 `-0.7123`\n\n### 3. 多空風險提示\n美股光通訊龍頭（MRVL, COHR）表現強勁，但台股端 12/11 剛經歷大幅殺跌，顯示本益比過高後的獲利了結賣壓尚未完全消化，且 Marvell 收購 Lumentum 可能改變競爭格局，需留意短期多空分歧加劇。\n",
+      "reasoning_report_md": "# 3163 波若威 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-16` 股價 `321.00`)\n- **所屬供應鏈**：[[矽光子與CPO]] ｜ **核心預測**：`BEARISH` (`-2.18%` / 信心度 `70%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[Broadcom]] / [[Marvell]] / [[Coherent]] 獲 BofA/Piper Sandler 調升評等與 AI 光通訊需求確認 ──► [[矽光子與CPO]] 產業鏈景氣度提升 ──► [[3163_波若威]] 基本面受惠，但受近期台股光通訊族群獲利了結賣壓影響\n- **1-Hop 關聯節點**：[[矽光子與CPO]], [[Broadcom]], [[Marvell]], [[Coherent]], [[2026-12-12_CPO矽光子6.4T擴產與多空分歧]]\n- **2-Hop 擴散節點**：[[3450_聯鈞]], [[NVIDIA]], [[先進製程與CoWoS封裝]], [[2330_台積電]], [[3711_日月光投控]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **量化特徵**：事件衝擊 `+2.20` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.45` ｜ 衰減常數 `10 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+45.83%`、MoM `+50.20%`、連增月數 `5`、估值分位 `0.01`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0771`、投信佔量比 `+0.0000`、自營商 `+0.0012`、外資連買賣 `3` 天、三法人同向度 `+0.67`\n- **技術面 (6維)**：5MA 乖離 `-10.29%`、20MA 乖離 `-14.47%`、60MA 乖離 `-36.55%`、14日 RSI `36.2`、MACD 斜率 `-0.7275`、量比 `0.96` / 14日 ATR `13.18%`\n\n**SHAP 核心貢獻排行**：\n- **營收連增月數** (`5.0`): SHAP 貢獻 `-1.3102`\n- **月營收月增率 MoM (%)** (`50.2027`): SHAP 貢獻 `-1.0985`\n- **60MA 乖離率 (%)** (`-36.5519`): SHAP 貢獻 `-0.9293`\n- **5MA 乖離率 (%)** (`-10.2851`): SHAP 貢獻 `+0.7764`\n- **MACD 柱狀體斜率** (`-0.7275`): SHAP 貢獻 `+0.6885`\n\n### 3. 多空風險提示\n美股龍頭（MRVL, COHR）雖獲法人調升，但台股光通訊/CPO 族群近期出現明顯獲利了結賣壓（12/11 曾出現跌停潮），且 Fed 升息預期可能壓制高估值成長股，需留意短線籌碼面與美股動能的傳導延遲。\n",
       "historical_accuracy": {
         "samples": 207,
         "dir_acc_pct": 43.7,
@@ -1648,10 +1648,10 @@
         "Tesla"
       ],
       "base_date": "2026-12-16",
-      "latest_trade_date": "2026-12-14",
-      "latest_close": 676.0,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 687.0,
       "horizon_days": 5,
-      "predicted_return_pct": 0.88,
+      "predicted_return_pct": 1.05,
       "predicted_direction": "BULLISH",
       "confidence_score": 0.7,
       "llm_quantized_features": {
@@ -1664,75 +1664,75 @@
         "fund_rev_yoy_pct": 97.5417,
         "fund_rev_mom_pct": 3.1643,
         "fund_rev_growth_streak": 15.0,
-        "fund_valuation_percentile": 0.5,
-        "chip_foreign_net_vol_ratio": -0.2591,
-        "chip_trust_net_vol_ratio": 0.3117,
-        "chip_dealer_net_vol_ratio": 0.0128,
-        "chip_foreign_streak_days": -1.0,
+        "fund_valuation_percentile": 0.5083,
+        "chip_foreign_net_vol_ratio": -0.0022,
+        "chip_trust_net_vol_ratio": 0.0939,
+        "chip_dealer_net_vol_ratio": 0.0188,
+        "chip_foreign_streak_days": -3.0,
         "chip_institutional_alignment": 0.3333,
-        "tech_bias_5ma_pct": 1.6236,
-        "tech_bias_20ma_pct": 11.4684,
-        "tech_bias_60ma_pct": 3.6095,
-        "tech_rsi_14": 59.1374,
-        "tech_macd_hist_slope": 0.0026,
-        "tech_vol_ratio_and_atr_pct": 4.9691
+        "tech_bias_5ma_pct": 2.6599,
+        "tech_bias_20ma_pct": 11.4988,
+        "tech_bias_60ma_pct": 5.387,
+        "tech_rsi_14": 59.9093,
+        "tech_macd_hist_slope": 0.0265,
+        "tech_vol_ratio_and_atr_pct": 4.7446
       },
       "shap_top_features": [
         {
           "feature": "fund_valuation_percentile",
           "label": "估值歷史分位數",
-          "value": 0.5,
-          "shap_value": 1.7628,
+          "value": 0.5083,
+          "shap_value": 2.0331,
           "direction": "positive"
         },
         {
           "feature": "fund_rev_mom_pct",
           "label": "月營收月增率 MoM (%)",
           "value": 3.1643,
-          "shap_value": -0.8785,
+          "shap_value": -1.1891,
           "direction": "negative"
         },
         {
-          "feature": "tech_bias_5ma_pct",
-          "label": "5MA 乖離率 (%)",
-          "value": 1.6236,
-          "shap_value": -0.5017,
-          "direction": "negative"
-        },
-        {
-          "feature": "tech_bias_20ma_pct",
-          "label": "20MA 乖離率 (%)",
-          "value": 11.4684,
-          "shap_value": -0.4675,
-          "direction": "negative"
+          "feature": "tech_bias_60ma_pct",
+          "label": "60MA 乖離率 (%)",
+          "value": 5.387,
+          "shap_value": 0.4451,
+          "direction": "positive"
         },
         {
           "feature": "fund_rev_yoy_pct",
           "label": "月營收年增率 YoY (%)",
           "value": 97.5417,
-          "shap_value": 0.4432,
+          "shap_value": 0.4134,
           "direction": "positive"
         },
         {
-          "feature": "tech_bias_60ma_pct",
-          "label": "60MA 乖離率 (%)",
-          "value": 3.6095,
-          "shap_value": 0.3938,
-          "direction": "positive"
+          "feature": "tech_bias_20ma_pct",
+          "label": "20MA 乖離率 (%)",
+          "value": 11.4988,
+          "shap_value": -0.3977,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_5ma_pct",
+          "label": "5MA 乖離率 (%)",
+          "value": 2.6599,
+          "shap_value": -0.3961,
+          "direction": "negative"
+        },
+        {
+          "feature": "chip_foreign_streak_days",
+          "label": "外資連買賣天數",
+          "value": -3.0,
+          "shap_value": -0.3599,
+          "direction": "negative"
         },
         {
           "feature": "supply_chain_weight",
           "label": "供應鏈傳導權重",
           "value": 0.65,
-          "shap_value": -0.2855,
+          "shap_value": -0.2523,
           "direction": "negative"
-        },
-        {
-          "feature": "tech_vol_ratio_and_atr_pct",
-          "label": "量比×14日ATR複合動能",
-          "value": 4.9691,
-          "shap_value": 0.2498,
-          "direction": "positive"
         }
       ],
       "wiki_hop_summary": {
@@ -1899,7 +1899,7 @@
           }
         ]
       },
-      "reasoning_report_md": "# 2395 研華 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-14` 股價 `676.00`)\n- **所屬供應鏈**：[[邊緣AI與機器人]] ｜ **核心預測**：`BULLISH` (`+0.88%` / 信心度 `70%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] Jetson 平台邊緣 AI 放量 ──► [[邊緣AI與機器人]] 硬體量產與券商目標價上修 ──► [[2395_研華]] 營收與 EPS 預期樂觀\n- **1-Hop 關聯節點**：[[邊緣AI與機器人]], [[NVIDIA]], [[Jetson]], [[Tesla]], [[2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地]]\n- **2-Hop 擴散節點**：[[2359_所羅門]], [[先進製程與CoWoS封裝]], [[AI伺服器與散熱]], [[2330_台積電]], [[3711_日月光投控]], [[2317_鴻海]]\n- **量化特徵**：事件衝擊 `+2.80` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.15` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+97.54%`、MoM `+3.16%`、連增月數 `15`、估值分位 `0.50`\n- **法人籌碼 (5維)**：外資佔量比 `-0.2591`、投信佔量比 `+0.3117`、自營商 `+0.0128`、外資連買賣 `-1` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `+1.62%`、20MA 乖離 `+11.47%`、60MA 乖離 `+3.61%`、14日 RSI `59.1`、MACD 斜率 `+0.0026`、量比 `1.42` / 14日 ATR `5.63%`\n\n**SHAP 核心貢獻排行**：\n- **估值歷史分位數** (`0.5`): SHAP 貢獻 `+1.7628`\n- **月營收月增率 MoM (%)** (`3.1643`): SHAP 貢獻 `-0.8785`\n- **5MA 乖離率 (%)** (`1.6236`): SHAP 貢獻 `-0.5017`\n- **20MA 乖離率 (%)** (`11.4684`): SHAP 貢獻 `-0.4675`\n- **月營收年增率 YoY (%)** (`97.5417`): SHAP 貢獻 `+0.4432`\n\n### 3. 多空風險提示\n需留意中國工業機器人（如 Estun）加速佈局帶來的長期競爭壓力，以及 Broadcom 對 GPU 銷售模式的潛在影響。\n",
+      "reasoning_report_md": "# 2395 研華 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-16` 股價 `687.00`)\n- **所屬供應鏈**：[[邊緣AI與機器人]] ｜ **核心預測**：`BULLISH` (`+1.05%` / 信心度 `70%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] Jetson 平台邊緣 AI 落地與 [[Tesla]] Optimus 機器人量產預期 ──► [[邊緣AI與機器人]] 產業進入商業化量產階段（Ezurio/Au-Zone SoM 驗證） ──► [[2395_研華]] 券商上修目標價至 678 元，預估明年 EPS 達 28 元，基本面確立成長動能\n- **1-Hop 關聯節點**：[[邊緣AI與機器人]], [[NVIDIA]], [[Jetson]], [[Tesla]], [[2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地]]\n- **2-Hop 擴散節點**：[[2359_所羅門]], [[先進製程與CoWoS封裝]], [[AI伺服器與散熱]], [[2330_台積電]], [[3711_日月光投控]], [[2317_鴻海]]\n- **量化特徵**：事件衝擊 `+2.80` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.15` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+97.54%`、MoM `+3.16%`、連增月數 `15`、估值分位 `0.51`\n- **法人籌碼 (5維)**：外資佔量比 `-0.0022`、投信佔量比 `+0.0939`、自營商 `+0.0188`、外資連買賣 `-3` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `+2.66%`、20MA 乖離 `+11.50%`、60MA 乖離 `+5.39%`、14日 RSI `59.9`、MACD 斜率 `+0.0265`、量比 `1.36` / 14日 ATR `5.53%`\n\n**SHAP 核心貢獻排行**：\n- **估值歷史分位數** (`0.5083`): SHAP 貢獻 `+2.0331`\n- **月營收月增率 MoM (%)** (`3.1643`): SHAP 貢獻 `-1.1891`\n- **60MA 乖離率 (%)** (`5.387`): SHAP 貢獻 `+0.4451`\n- **月營收年增率 YoY (%)** (`97.5417`): SHAP 貢獻 `+0.4134`\n- **20MA 乖離率 (%)** (`11.4988`): SHAP 貢獻 `-0.3977`\n\n### 3. 多空風險提示\n需留意中國工業機器人生態系（如 Estun）加速佈局可能帶來的長期競爭壓力，以及短期股價對目標價上修反應後的獲利了結賣壓。\n",
       "historical_accuracy": {
         "samples": 207,
         "dir_acc_pct": 51.7,
@@ -1920,90 +1920,90 @@
         "Tesla"
       ],
       "base_date": "2026-12-16",
-      "latest_trade_date": "2026-12-14",
-      "latest_close": 96.6,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 98.6,
       "horizon_days": 5,
-      "predicted_return_pct": 0.24,
+      "predicted_return_pct": 0.05,
       "predicted_direction": "NEUTRAL",
-      "confidence_score": 0.61,
+      "confidence_score": 0.63,
       "llm_quantized_features": {
-        "event_impact_score": 3.17,
-        "supply_chain_weight": 0.93,
-        "contradiction_index": 0.22,
-        "decay_horizon_days": 20
+        "event_impact_score": 1.8,
+        "supply_chain_weight": 0.65,
+        "contradiction_index": 0.2,
+        "decay_horizon_days": 10
       },
       "financial_snapshot": {
         "fund_rev_yoy_pct": 44.1202,
         "fund_rev_mom_pct": 39.5632,
         "fund_rev_growth_streak": 1.0,
-        "fund_valuation_percentile": 0.1083,
-        "chip_foreign_net_vol_ratio": -0.0608,
+        "fund_valuation_percentile": 0.1208,
+        "chip_foreign_net_vol_ratio": -0.0259,
         "chip_trust_net_vol_ratio": 0.0,
-        "chip_dealer_net_vol_ratio": -0.0043,
-        "chip_foreign_streak_days": -2.0,
-        "chip_institutional_alignment": -0.6667,
-        "tech_bias_5ma_pct": -0.4329,
-        "tech_bias_20ma_pct": 12.6662,
-        "tech_bias_60ma_pct": -9.853,
-        "tech_rsi_14": 52.3778,
-        "tech_macd_hist_slope": -0.3662,
-        "tech_vol_ratio_and_atr_pct": 5.4168
+        "chip_dealer_net_vol_ratio": 0.0024,
+        "chip_foreign_streak_days": -1.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": -0.5848,
+        "tech_bias_20ma_pct": 13.2032,
+        "tech_bias_60ma_pct": -7.0732,
+        "tech_rsi_14": 53.9485,
+        "tech_macd_hist_slope": -0.2702,
+        "tech_vol_ratio_and_atr_pct": 4.8393
       },
       "shap_top_features": [
         {
-          "feature": "supply_chain_weight",
-          "label": "供應鏈傳導權重",
-          "value": 0.93,
-          "shap_value": -1.7679,
-          "direction": "negative"
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 44.1202,
+          "shap_value": 1.3674,
+          "direction": "positive"
         },
         {
           "feature": "chip_trust_net_vol_ratio",
           "label": "投信買賣超佔量比",
           "value": 0.0,
-          "shap_value": -1.5626,
+          "shap_value": -1.1706,
           "direction": "negative"
-        },
-        {
-          "feature": "fund_rev_yoy_pct",
-          "label": "月營收年增率 YoY (%)",
-          "value": 44.1202,
-          "shap_value": 1.0989,
-          "direction": "positive"
         },
         {
           "feature": "contradiction_index",
           "label": "多空敘事矛盾度",
-          "value": 0.22,
-          "shap_value": 0.8916,
-          "direction": "positive"
-        },
-        {
-          "feature": "event_impact_score",
-          "label": "跨市場事件衝擊強度",
-          "value": 3.17,
-          "shap_value": 0.7,
-          "direction": "positive"
-        },
-        {
-          "feature": "decay_horizon_days",
-          "label": "事件影響衰減週期",
-          "value": 20.0,
-          "shap_value": 0.4547,
-          "direction": "positive"
-        },
-        {
-          "feature": "chip_foreign_streak_days",
-          "label": "外資連買賣天數",
-          "value": -2.0,
-          "shap_value": 0.3876,
+          "value": 0.2,
+          "shap_value": 0.5681,
           "direction": "positive"
         },
         {
           "feature": "tech_bias_60ma_pct",
           "label": "60MA 乖離率 (%)",
-          "value": -9.853,
-          "shap_value": -0.3095,
+          "value": -7.0732,
+          "shap_value": -0.4908,
+          "direction": "negative"
+        },
+        {
+          "feature": "chip_foreign_streak_days",
+          "label": "外資連買賣天數",
+          "value": -1.0,
+          "shap_value": 0.2732,
+          "direction": "positive"
+        },
+        {
+          "feature": "event_impact_score",
+          "label": "跨市場事件衝擊強度",
+          "value": 1.8,
+          "shap_value": 0.2319,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_bias_5ma_pct",
+          "label": "5MA 乖離率 (%)",
+          "value": -0.5848,
+          "shap_value": -0.2203,
+          "direction": "negative"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.65,
+          "shap_value": -0.2177,
           "direction": "negative"
         }
       ],
@@ -2171,13 +2171,13 @@
           }
         ]
       },
-      "reasoning_report_md": "# 2359 所羅門 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-14` 股價 `96.60`)\n- **所屬供應鏈**：[[邊緣AI與機器人]] ｜ **核心預測**：`NEUTRAL` (`+0.24%` / 信心度 `61%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] 與終端需求擴張 ──► [[邊緣AI與機器人]] 產能吃緊與訂單能見度提升 ──► [[2359_所羅門]] 具實質基本面支撐\n- **1-Hop 關聯節點**：[[邊緣AI與機器人]], [[NVIDIA]], [[Jetson]], [[Tesla]], [[2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地]]\n- **2-Hop 擴散節點**：[[2395_研華]], [[先進製程與CoWoS封裝]], [[AI伺服器與散熱]], [[2330_台積電]], [[3711_日月光投控]], [[2317_鴻海]]\n- **量化特徵**：事件衝擊 `+3.17` ｜ 傳導權重 `0.93` ｜ 矛盾度 `0.22` ｜ 衰減常數 `20 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+44.12%`、MoM `+39.56%`、連增月數 `1`、估值分位 `0.11`\n- **法人籌碼 (5維)**：外資佔量比 `-0.0608`、投信佔量比 `+0.0000`、自營商 `-0.0043`、外資連買賣 `-2` 天、三法人同向度 `-0.67`\n- **技術面 (6維)**：5MA 乖離 `-0.43%`、20MA 乖離 `+12.67%`、60MA 乖離 `-9.85%`、14日 RSI `52.4`、MACD 斜率 `-0.3662`、量比 `0.97` / 14日 ATR `7.96%`\n\n**SHAP 核心貢獻排行**：\n- **供應鏈傳導權重** (`0.93`): SHAP 貢獻 `-1.7679`\n- **投信買賣超佔量比** (`0.0`): SHAP 貢獻 `-1.5626`\n- **月營收年增率 YoY (%)** (`44.1202`): SHAP 貢獻 `+1.0989`\n- **多空敘事矛盾度** (`0.22`): SHAP 貢獻 `+0.8916`\n- **跨市場事件衝擊強度** (`3.17`): SHAP 貢獻 `+0.7000`\n\n### 3. 多空風險提示\n留意短期技術面漲多乖離與上游零組件交期變化；若美股龍頭資本支出轉向恐使預期修正。\n",
+      "reasoning_report_md": "# 2359 所羅門 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-16` 股價 `98.60`)\n- **所屬供應鏈**：[[邊緣AI與機器人]] ｜ **核心預測**：`NEUTRAL` (`+0.05%` / 信心度 `63%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] Jetson 平台邊緣 AI 落地與 [[Tesla]] Optimus 機器人量產預期 ──► [[邊緣AI與機器人]] 產業鏈進入商業化量產階段（Ezurio/Au-Zone SoM 驗證） ──► [[2359_所羅門]] 作為機器人本體與視覺整合供應商受惠，但需面對中國埃夫特（Estun）等競爭者加速佈局工業物理 AI 的長期壓力\n- **1-Hop 關聯節點**：[[邊緣AI與機器人]], [[NVIDIA]], [[Jetson]], [[Tesla]], [[2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地]]\n- **2-Hop 擴散節點**：[[2395_研華]], [[先進製程與CoWoS封裝]], [[AI伺服器與散熱]], [[2330_台積電]], [[3711_日月光投控]], [[2317_鴻海]]\n- **量化特徵**：事件衝擊 `+1.80` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.20` ｜ 衰減常數 `10 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+44.12%`、MoM `+39.56%`、連增月數 `1`、估值分位 `0.12`\n- **法人籌碼 (5維)**：外資佔量比 `-0.0259`、投信佔量比 `+0.0000`、自營商 `+0.0024`、外資連買賣 `-1` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `-0.58%`、20MA 乖離 `+13.20%`、60MA 乖離 `-7.07%`、14日 RSI `53.9`、MACD 斜率 `-0.2702`、量比 `0.76` / 14日 ATR `8.56%`\n\n**SHAP 核心貢獻排行**：\n- **月營收年增率 YoY (%)** (`44.1202`): SHAP 貢獻 `+1.3674`\n- **投信買賣超佔量比** (`0.0`): SHAP 貢獻 `-1.1706`\n- **多空敘事矛盾度** (`0.2`): SHAP 貢獻 `+0.5681`\n- **60MA 乖離率 (%)** (`-7.0732`): SHAP 貢獻 `-0.4908`\n- **外資連買賣天數** (`-1.0`): SHAP 貢獻 `+0.2732`\n\n### 3. 多空風險提示\n短期內市場對機器人題材炒作情緒高漲（權證選逾90天），但缺乏具體大單或財報數據支撐，且中國競品加速可能壓縮長期估值空間，需警惕獲利了結賣壓。\n",
       "historical_accuracy": {
         "samples": 207,
         "dir_acc_pct": 41.5,
         "bull_dir_acc_pct": 48.2,
         "bear_dir_acc_pct": 36.7,
-        "rmse": 9.97,
+        "rmse": 9.96,
         "mae": 7.7
       }
     },
@@ -2191,12 +2191,12 @@
         "Eaton"
       ],
       "base_date": "2026-12-16",
-      "latest_trade_date": "2026-12-14",
-      "latest_close": 485.5,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 531.0,
       "horizon_days": 5,
-      "predicted_return_pct": 2.28,
+      "predicted_return_pct": 2.21,
       "predicted_direction": "BULLISH",
-      "confidence_score": 0.78,
+      "confidence_score": 0.76,
       "llm_quantized_features": {
         "event_impact_score": 4.2,
         "supply_chain_weight": 0.85,
@@ -2207,74 +2207,74 @@
         "fund_rev_yoy_pct": 33.3643,
         "fund_rev_mom_pct": 39.518,
         "fund_rev_growth_streak": 1.0,
-        "fund_valuation_percentile": 0.0583,
-        "chip_foreign_net_vol_ratio": 0.0948,
-        "chip_trust_net_vol_ratio": -0.008,
-        "chip_dealer_net_vol_ratio": -0.0055,
-        "chip_foreign_streak_days": 2.0,
-        "chip_institutional_alignment": -0.3333,
-        "tech_bias_5ma_pct": -1.5013,
-        "tech_bias_20ma_pct": -1.1302,
-        "tech_bias_60ma_pct": -15.881,
-        "tech_rsi_14": 44.7179,
-        "tech_macd_hist_slope": -0.2803,
-        "tech_vol_ratio_and_atr_pct": 5.103
+        "fund_valuation_percentile": 0.1167,
+        "chip_foreign_net_vol_ratio": -0.0017,
+        "chip_trust_net_vol_ratio": 0.0181,
+        "chip_dealer_net_vol_ratio": 0.0325,
+        "chip_foreign_streak_days": -2.0,
+        "chip_institutional_alignment": 0.3333,
+        "tech_bias_5ma_pct": 7.1861,
+        "tech_bias_20ma_pct": 7.3866,
+        "tech_bias_60ma_pct": -6.9305,
+        "tech_rsi_14": 53.5527,
+        "tech_macd_hist_slope": 0.4622,
+        "tech_vol_ratio_and_atr_pct": 6.306
       },
       "shap_top_features": [
         {
           "feature": "fund_rev_mom_pct",
           "label": "月營收月增率 MoM (%)",
           "value": 39.518,
-          "shap_value": 1.4037,
+          "shap_value": 1.5747,
           "direction": "positive"
+        },
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.1167,
+          "shap_value": -1.2331,
+          "direction": "negative"
         },
         {
           "feature": "decay_horizon_days",
           "label": "事件影響衰減週期",
           "value": 25.0,
-          "shap_value": 1.3272,
+          "shap_value": 1.138,
           "direction": "positive"
         },
         {
           "feature": "fund_rev_yoy_pct",
           "label": "月營收年增率 YoY (%)",
           "value": 33.3643,
-          "shap_value": -1.1013,
+          "shap_value": -1.0608,
           "direction": "negative"
         },
         {
-          "feature": "fund_valuation_percentile",
-          "label": "估值歷史分位數",
-          "value": 0.0583,
-          "shap_value": -0.9624,
-          "direction": "negative"
-        },
-        {
-          "feature": "fund_rev_growth_streak",
-          "label": "營收連增月數",
-          "value": 1.0,
-          "shap_value": 0.3718,
-          "direction": "positive"
-        },
-        {
-          "feature": "chip_foreign_streak_days",
-          "label": "外資連買賣天數",
-          "value": 2.0,
-          "shap_value": -0.0919,
-          "direction": "negative"
-        },
-        {
-          "feature": "tech_rsi_14",
-          "label": "14日 RSI 強弱指標",
-          "value": 44.7179,
-          "shap_value": 0.0828,
+          "feature": "tech_bias_5ma_pct",
+          "label": "5MA 乖離率 (%)",
+          "value": 7.1861,
+          "shap_value": 0.4558,
           "direction": "positive"
         },
         {
           "feature": "contradiction_index",
           "label": "多空敘事矛盾度",
           "value": 0.15,
-          "shap_value": -0.0807,
+          "shap_value": -0.2354,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_growth_streak",
+          "label": "營收連增月數",
+          "value": 1.0,
+          "shap_value": 0.2042,
+          "direction": "positive"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.85,
+          "shap_value": -0.1144,
           "direction": "negative"
         }
       ],
@@ -2436,7 +2436,7 @@
           }
         ]
       },
-      "reasoning_report_md": "# 1519 華城 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-14` 股價 `485.50`)\n- **所屬供應鏈**：[[重電與綠能儲能]] ｜ **核心預測**：`BULLISH` (`+2.28%` / 信心度 `78%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[GE Vernova]] 與 [[Eaton]] 受益於美國 AI 數據中心電力瓶頸及核能政策 ──► [[重電與綠能儲能]] 變壓器與配電系統需求結構性爆發 ──► [[1519_華城]] 訂單滿載至 2030 年且 11 月營收年增 33%，同時卡位台積電擴產與核能工程商機\n- **1-Hop 關聯節點**：[[重電與綠能儲能]], [[GE_Vernova]], [[Eaton]], [[2026-12-11_美國AIDC變壓器長約與台電強韌電網]]\n- **2-Hop 擴散節點**：[[1513_中興電]]\n- **量化特徵**：事件衝擊 `+4.20` ｜ 傳導權重 `0.85` ｜ 矛盾度 `0.15` ｜ 衰減常數 `25 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+33.36%`、MoM `+39.52%`、連增月數 `1`、估值分位 `0.06`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0948`、投信佔量比 `-0.0080`、自營商 `-0.0055`、外資連買賣 `2` 天、三法人同向度 `-0.33`\n- **技術面 (6維)**：5MA 乖離 `-1.50%`、20MA 乖離 `-1.13%`、60MA 乖離 `-15.88%`、14日 RSI `44.7`、MACD 斜率 `-0.2803`、量比 `1.08` / 14日 ATR `6.99%`\n\n**SHAP 核心貢獻排行**：\n- **月營收月增率 MoM (%)** (`39.518`): SHAP 貢獻 `+1.4037`\n- **事件影響衰減週期** (`25.0`): SHAP 貢獻 `+1.3272`\n- **月營收年增率 YoY (%)** (`33.3643`): SHAP 貢獻 `-1.1013`\n- **估值歷史分位數** (`0.0583`): SHAP 貢獻 `-0.9624`\n- **營收連增月數** (`1.0`): SHAP 貢獻 `+0.3718`\n\n### 3. 多空風險提示\n需留意全球變壓器產能擴張速度若快於數據中心建設節奏，可能引發價格競爭；此外，地緣政治對核能政策持續性的影響需持續追蹤。\n",
+      "reasoning_report_md": "# 1519 華城 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-16` 股價 `531.00`)\n- **所屬供應鏈**：[[重電與綠能儲能]] ｜ **核心預測**：`BULLISH` (`+2.21%` / 信心度 `76%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[AI數據中心]] 電力基礎設施瓶頸與核能政策利好 ──► [[GE Vernova]] / [[Eaton]] 訂單能見度與產業趨勢確認 ──► [[重電與綠能儲能]] 變壓器與高壓設備需求結構性成長 ──► [[1519_華城]] 11月營收年增33%且訂單滿載至2030年\n- **1-Hop 關聯節點**：[[重電與綠能儲能]], [[GE_Vernova]], [[Eaton]], [[2026-12-11_美國AIDC變壓器長約與台電強韌電網]]\n- **2-Hop 擴散節點**：[[1513_中興電]]\n- **量化特徵**：事件衝擊 `+4.20` ｜ 傳導權重 `0.85` ｜ 矛盾度 `0.15` ｜ 衰減常數 `25 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+33.36%`、MoM `+39.52%`、連增月數 `1`、估值分位 `0.12`\n- **法人籌碼 (5維)**：外資佔量比 `-0.0017`、投信佔量比 `+0.0181`、自營商 `+0.0325`、外資連買賣 `-2` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `+7.19%`、20MA 乖離 `+7.39%`、60MA 乖離 `-6.93%`、14日 RSI `53.6`、MACD 斜率 `+0.4622`、量比 `1.73` / 14日 ATR `6.27%`\n\n**SHAP 核心貢獻排行**：\n- **月營收月增率 MoM (%)** (`39.518`): SHAP 貢獻 `+1.5747`\n- **估值歷史分位數** (`0.1167`): SHAP 貢獻 `-1.2331`\n- **事件影響衰減週期** (`25.0`): SHAP 貢獻 `+1.1380`\n- **月營收年增率 YoY (%)** (`33.3643`): SHAP 貢獻 `-1.0608`\n- **5MA 乖離率 (%)** (`7.1861`): SHAP 貢獻 `+0.4558`\n\n### 3. 多空風險提示\n需留意變壓器產能擴張速度若跟不上數據中心建設節奏可能引發價格競爭，以及短期股價因利多消息密集釋放後的獲利了結賣壓。\n",
       "historical_accuracy": {
         "samples": 207,
         "dir_acc_pct": 50.5,
@@ -2456,12 +2456,12 @@
         "Eaton"
       ],
       "base_date": "2026-12-16",
-      "latest_trade_date": "2026-12-14",
-      "latest_close": 134.0,
+      "latest_trade_date": "2026-12-16",
+      "latest_close": 134.5,
       "horizon_days": 5,
-      "predicted_return_pct": 0.51,
+      "predicted_return_pct": -0.07,
       "predicted_direction": "NEUTRAL",
-      "confidence_score": 0.62,
+      "confidence_score": 0.59,
       "llm_quantized_features": {
         "event_impact_score": 3.2,
         "supply_chain_weight": 0.65,
@@ -2472,74 +2472,74 @@
         "fund_rev_yoy_pct": 8.3631,
         "fund_rev_mom_pct": -4.0466,
         "fund_rev_growth_streak": 9.0,
-        "fund_valuation_percentile": 0.0167,
-        "chip_foreign_net_vol_ratio": -0.2142,
-        "chip_trust_net_vol_ratio": 0.0081,
-        "chip_dealer_net_vol_ratio": 0.1238,
-        "chip_foreign_streak_days": -2.0,
-        "chip_institutional_alignment": 0.3333,
-        "tech_bias_5ma_pct": -1.6153,
-        "tech_bias_20ma_pct": -2.7223,
-        "tech_bias_60ma_pct": -11.8759,
-        "tech_rsi_14": 41.6448,
-        "tech_macd_hist_slope": -0.1051,
-        "tech_vol_ratio_and_atr_pct": 3.2561
+        "fund_valuation_percentile": 0.0271,
+        "chip_foreign_net_vol_ratio": 0.1278,
+        "chip_trust_net_vol_ratio": 0.0026,
+        "chip_dealer_net_vol_ratio": 0.1296,
+        "chip_foreign_streak_days": 1.0,
+        "chip_institutional_alignment": 1.0,
+        "tech_bias_5ma_pct": 0.0744,
+        "tech_bias_20ma_pct": -1.6813,
+        "tech_bias_60ma_pct": -10.9468,
+        "tech_rsi_14": 43.4084,
+        "tech_macd_hist_slope": 0.0581,
+        "tech_vol_ratio_and_atr_pct": 3.1852
       },
       "shap_top_features": [
         {
           "feature": "decay_horizon_days",
           "label": "事件影響衰減週期",
           "value": 20.0,
-          "shap_value": 0.749,
+          "shap_value": 0.685,
           "direction": "positive"
         },
         {
           "feature": "fund_rev_yoy_pct",
           "label": "月營收年增率 YoY (%)",
           "value": 8.3631,
-          "shap_value": 0.3502,
-          "direction": "positive"
-        },
-        {
-          "feature": "chip_trust_net_vol_ratio",
-          "label": "投信買賣超佔量比",
-          "value": 0.0081,
-          "shap_value": 0.2867,
+          "shap_value": 0.3285,
           "direction": "positive"
         },
         {
           "feature": "fund_rev_mom_pct",
           "label": "月營收月增率 MoM (%)",
           "value": -4.0466,
-          "shap_value": -0.2724,
+          "shap_value": -0.3036,
           "direction": "negative"
+        },
+        {
+          "feature": "chip_trust_net_vol_ratio",
+          "label": "投信買賣超佔量比",
+          "value": 0.0026,
+          "shap_value": 0.2819,
+          "direction": "positive"
         },
         {
           "feature": "event_impact_score",
           "label": "跨市場事件衝擊強度",
           "value": 3.2,
-          "shap_value": -0.2457,
+          "shap_value": -0.2643,
           "direction": "negative"
         },
         {
-          "feature": "tech_bias_60ma_pct",
-          "label": "60MA 乖離率 (%)",
-          "value": -11.8759,
-          "shap_value": 0.1184,
-          "direction": "positive"
-        },
-        {
-          "feature": "tech_bias_5ma_pct",
-          "label": "5MA 乖離率 (%)",
-          "value": -1.6153,
-          "shap_value": -0.0754,
+          "feature": "chip_foreign_streak_days",
+          "label": "外資連買賣天數",
+          "value": 1.0,
+          "shap_value": -0.0958,
           "direction": "negative"
         },
         {
           "feature": "fund_valuation_percentile",
           "label": "估值歷史分位數",
-          "value": 0.0167,
-          "shap_value": -0.0681,
+          "value": 0.0271,
+          "shap_value": -0.0696,
+          "direction": "negative"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.65,
+          "shap_value": -0.0677,
           "direction": "negative"
         }
       ],
@@ -2701,7 +2701,7 @@
           }
         ]
       },
-      "reasoning_report_md": "# 1513 中興電 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-14` 股價 `134.00`)\n- **所屬供應鏈**：[[重電與綠能儲能]] ｜ **核心預測**：`NEUTRAL` (`+0.51%` / 信心度 `62%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[AI數據中心]] 電力基礎設施瓶頸與核能政策利好 ──► [[GE Vernova]] / [[Eaton]] 訂單能見度提升 ──► [[重電與綠能儲能]] 產業鏈需求結構性成長 ──► [[1513_中興電]] 高壓開關與配電設備受惠，但短期面臨電網接入延遲與產能擴張節奏的不確定性\n- **1-Hop 關聯節點**：[[重電與綠能儲能]], [[GE_Vernova]], [[Eaton]], [[2026-12-11_美國AIDC變壓器長約與台電強韌電網]]\n- **2-Hop 擴散節點**：[[1519_華城]]\n- **量化特徵**：事件衝擊 `+3.20` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.45` ｜ 衰減常數 `20 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+8.36%`、MoM `-4.05%`、連增月數 `9`、估值分位 `0.02`\n- **法人籌碼 (5維)**：外資佔量比 `-0.2142`、投信佔量比 `+0.0081`、自營商 `+0.1238`、外資連買賣 `-2` 天、三法人同向度 `+0.33`\n- **技術面 (6維)**：5MA 乖離 `-1.62%`、20MA 乖離 `-2.72%`、60MA 乖離 `-11.88%`、14日 RSI `41.6`、MACD 斜率 `-0.1051`、量比 `1.20` / 14日 ATR `4.13%`\n\n**SHAP 核心貢獻排行**：\n- **事件影響衰減週期** (`20.0`): SHAP 貢獻 `+0.7490`\n- **月營收年增率 YoY (%)** (`8.3631`): SHAP 貢獻 `+0.3502`\n- **投信買賣超佔量比** (`0.0081`): SHAP 貢獻 `+0.2867`\n- **月營收月增率 MoM (%)** (`-4.0466`): SHAP 貢獻 `-0.2724`\n- **跨市場事件衝擊強度** (`3.2`): SHAP 貢獻 `-0.2457`\n\n### 3. 多空風險提示\n需留意美國數據中心電網容量瓶頸可能導致部分項目延遲（如德州18個項目），以及變壓器產能擴張若過快可能引發價格競爭，壓抑毛利率。\n",
+      "reasoning_report_md": "# 1513 中興電 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-16` (採用最新收盤日 `2026-12-16` 股價 `134.50`)\n- **所屬供應鏈**：[[重電與綠能儲能]] ｜ **核心預測**：`NEUTRAL` (`-0.07%` / 信心度 `59%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[AI數據中心]] 電力基礎設施瓶頸與核能政策利好 ──► [[GE Vernova]] / [[Eaton]] 訂單能見度提升與估值分歧 ──► [[重電與綠能儲能]] 產業鏈需求結構性增長 ──► [[1513_中興電]] 高壓開關與配電設備受惠，但受短期籌碼分歧影響\n- **1-Hop 關聯節點**：[[重電與綠能儲能]], [[GE_Vernova]], [[Eaton]], [[2026-12-11_美國AIDC變壓器長約與台電強韌電網]]\n- **2-Hop 擴散節點**：[[1519_華城]]\n- **量化特徵**：事件衝擊 `+3.20` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.45` ｜ 衰減常數 `20 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+8.36%`、MoM `-4.05%`、連增月數 `9`、估值分位 `0.03`\n- **法人籌碼 (5維)**：外資佔量比 `+0.1278`、投信佔量比 `+0.0026`、自營商 `+0.1296`、外資連買賣 `1` 天、三法人同向度 `+1.00`\n- **技術面 (6維)**：5MA 乖離 `+0.07%`、20MA 乖離 `-1.68%`、60MA 乖離 `-10.95%`、14日 RSI `43.4`、MACD 斜率 `+0.0581`、量比 `1.31` / 14日 ATR `3.80%`\n\n**SHAP 核心貢獻排行**：\n- **事件影響衰減週期** (`20.0`): SHAP 貢獻 `+0.6850`\n- **月營收年增率 YoY (%)** (`8.3631`): SHAP 貢獻 `+0.3285`\n- **月營收月增率 MoM (%)** (`-4.0466`): SHAP 貢獻 `-0.3036`\n- **投信買賣超佔量比** (`0.0026`): SHAP 貢獻 `+0.2819`\n- **跨市場事件衝擊強度** (`3.2`): SHAP 貢獻 `-0.2643`\n\n### 3. 多空風險提示\n需留意 [[Eaton]] 估值過高疑慮引發的連鎖反應，以及變壓器產能擴張速度若跟不上數據中心建設節奏可能導致的價格競爭加劇風險。\n",
       "historical_accuracy": {
         "samples": 207,
         "dir_acc_pct": 46.5,
