@@ -1,0 +1,2715 @@
+{
+  "generated_at": "2026-12-17 13:46:09 CST",
+  "base_date": "2026-12-17",
+  "horizon_days": 5,
+  "model": "Hybrid XGBoost (0.65) + LightGBM (0.35) + LangGraph 2-Hop Wiki Causal Features",
+  "predictions": [
+    {
+      "ticker": "2330",
+      "company_name": "台積電",
+      "industry_model_id": "01_cowos",
+      "chain_name": "先進製程與CoWoS封裝",
+      "us_leaders": [
+        "NVIDIA",
+        "TSMC",
+        "Broadcom"
+      ],
+      "base_date": "2026-12-17",
+      "latest_trade_date": "2026-12-17",
+      "latest_close": 2095.0,
+      "horizon_days": 5,
+      "predicted_return_pct": -2.83,
+      "predicted_direction": "BEARISH",
+      "confidence_score": 0.77,
+      "llm_quantized_features": {
+        "event_impact_score": 1.8,
+        "supply_chain_weight": 0.95,
+        "contradiction_index": 0.45,
+        "decay_horizon_days": 20
+      },
+      "financial_snapshot": {
+        "fund_rev_yoy_pct": 63.5285,
+        "fund_rev_mom_pct": -4.257,
+        "fund_rev_growth_streak": 14.0,
+        "fund_valuation_percentile": 0.0167,
+        "chip_foreign_net_vol_ratio": 0.0,
+        "chip_trust_net_vol_ratio": 0.0,
+        "chip_dealer_net_vol_ratio": 0.0,
+        "chip_foreign_streak_days": 0.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": 2.9484,
+        "tech_bias_20ma_pct": -1.9976,
+        "tech_bias_60ma_pct": -9.0074,
+        "tech_rsi_14": 44.7073,
+        "tech_macd_hist_slope": 0.2992,
+        "tech_vol_ratio_and_atr_pct": 2.0216
+      },
+      "shap_top_features": [
+        {
+          "feature": "fund_rev_mom_pct",
+          "label": "月營收月增率 MoM (%)",
+          "value": -4.257,
+          "shap_value": -1.4251,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_macd_hist_slope",
+          "label": "MACD 柱狀體斜率",
+          "value": 0.2992,
+          "shap_value": -0.7948,
+          "direction": "negative"
+        },
+        {
+          "feature": "decay_horizon_days",
+          "label": "事件影響衰減週期",
+          "value": 20.0,
+          "shap_value": 0.5659,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_growth_streak",
+          "label": "營收連增月數",
+          "value": 14.0,
+          "shap_value": -0.5562,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 63.5285,
+          "shap_value": -0.5534,
+          "direction": "negative"
+        },
+        {
+          "feature": "event_impact_score",
+          "label": "跨市場事件衝擊強度",
+          "value": 1.8,
+          "shap_value": -0.4631,
+          "direction": "negative"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.95,
+          "shap_value": 0.4397,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.0167,
+          "shap_value": -0.3758,
+          "direction": "negative"
+        }
+      ],
+      "wiki_hop_summary": {
+        "root": "2330_台積電",
+        "hop1_nodes": [
+          "先進製程與CoWoS封裝",
+          "NVIDIA",
+          "TSMC",
+          "Broadcom",
+          "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+          "Marvell"
+        ],
+        "hop2_nodes": [
+          "3711_日月光投控",
+          "AI伺服器與散熱",
+          "邊緣AI與機器人",
+          "2317_鴻海",
+          "3017_奇鋐",
+          "2395_研華"
+        ],
+        "edges": [
+          {
+            "source": "2330_台積電",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 1,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "2330_台積電",
+            "target": "NVIDIA",
+            "hop": 1,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "2330_台積電",
+            "target": "TSMC",
+            "hop": 1,
+            "label": "TSMC"
+          },
+          {
+            "source": "2330_台積電",
+            "target": "Broadcom",
+            "hop": 1,
+            "label": "Broadcom"
+          },
+          {
+            "source": "2330_台積電",
+            "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+            "hop": 1,
+            "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+          },
+          {
+            "source": "2330_台積電",
+            "target": "Marvell",
+            "hop": 1,
+            "label": "Marvell"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "2330_台積電",
+            "hop": 2,
+            "label": "2330_台積電"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "3711_日月光投控",
+            "hop": 2,
+            "label": "3711_日月光投控"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "TSMC",
+            "hop": 2,
+            "label": "TSMC"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "Broadcom",
+            "hop": 2,
+            "label": "Broadcom"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 2,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 2,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "AI伺服器與散熱",
+            "hop": 2,
+            "label": "AI伺服器與散熱"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "邊緣AI與機器人",
+            "hop": 2,
+            "label": "邊緣AI與機器人"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2330_台積電",
+            "hop": 2,
+            "label": "2330_台積電"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3711_日月光投控",
+            "hop": 2,
+            "label": "3711_日月光投控"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2317_鴻海",
+            "hop": 2,
+            "label": "2317_鴻海"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3017_奇鋐",
+            "hop": 2,
+            "label": "3017_奇鋐"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2395_研華",
+            "hop": 2,
+            "label": "2395_研華"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2359_所羅門",
+            "hop": 2,
+            "label": "2359_所羅門"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+            "hop": 2,
+            "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+            "hop": 2,
+            "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+            "hop": 2,
+            "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+          }
+        ]
+      },
+      "reasoning_report_md": "# 2330 台積電 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-17` (採用最新收盤日 `2026-12-17` 股價 `2095.00`)\n- **所屬供應鏈**：[[先進製程與CoWoS封裝]] ｜ **核心預測**：`BEARISH` (`-2.83%` / 信心度 `77%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] / [[Broadcom]] 先進製程需求強勁 ──► [[先進製程與CoWoS封裝]] 台積電N2滿載與德州廠啟動 ──► [[2330_台積電]] 營收創新高但面臨三星競爭與資本支出壓力\n- **1-Hop 關聯節點**：[[先進製程與CoWoS封裝]], [[NVIDIA]], [[TSMC]], [[Broadcom]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **2-Hop 擴散節點**：[[3711_日月光投控]], [[AI伺服器與散熱]], [[邊緣AI與機器人]], [[2317_鴻海]], [[3017_奇鋐]], [[2395_研華]]\n- **量化特徵**：事件衝擊 `+1.80` ｜ 傳導權重 `0.95` ｜ 矛盾度 `0.45` ｜ 衰減常數 `20 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+63.53%`、MoM `-4.26%`、連增月數 `14`、估值分位 `0.02`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0000`、投信佔量比 `+0.0000`、自營商 `+0.0000`、外資連買賣 `0` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `+2.95%`、20MA 乖離 `-2.00%`、60MA 乖離 `-9.01%`、14日 RSI `44.7`、MACD 斜率 `+0.2992`、量比 `0.80` / 14日 ATR `3.44%`\n\n**SHAP 核心貢獻排行**：\n- **月營收月增率 MoM (%)** (`-4.257`): SHAP 貢獻 `-1.4251`\n- **MACD 柱狀體斜率** (`0.2992`): SHAP 貢獻 `-0.7948`\n- **事件影響衰減週期** (`20.0`): SHAP 貢獻 `+0.5659`\n- **營收連增月數** (`14.0`): SHAP 貢獻 `-0.5562`\n- **月營收年增率 YoY (%)** (`63.5285`): SHAP 貢獻 `-0.5534`\n\n### 3. 多空風險提示\n需留意三星德州擴產引發的人才競爭與地緣政治風險，以及2027年法人對EPS下修的預期與AI訂單資金鏈緊張可能帶來的獲利了結賣壓。\n",
+      "historical_accuracy": {
+        "samples": 209,
+        "dir_acc_pct": 49.3,
+        "bull_dir_acc_pct": 50.6,
+        "bear_dir_acc_pct": 48.3,
+        "rmse": 5.39,
+        "mae": 4.35
+      }
+    },
+    {
+      "ticker": "3711",
+      "company_name": "日月光投控",
+      "industry_model_id": "01_cowos",
+      "chain_name": "先進製程與CoWoS封裝",
+      "us_leaders": [
+        "NVIDIA",
+        "TSMC",
+        "Broadcom"
+      ],
+      "base_date": "2026-12-17",
+      "latest_trade_date": "2026-12-17",
+      "latest_close": 533.0,
+      "horizon_days": 5,
+      "predicted_return_pct": -1.49,
+      "predicted_direction": "BEARISH",
+      "confidence_score": 0.69,
+      "llm_quantized_features": {
+        "event_impact_score": 1.2,
+        "supply_chain_weight": 0.65,
+        "contradiction_index": 0.45,
+        "decay_horizon_days": 12
+      },
+      "financial_snapshot": {
+        "fund_rev_yoy_pct": 61.5614,
+        "fund_rev_mom_pct": 7.2387,
+        "fund_rev_growth_streak": 18.0,
+        "fund_valuation_percentile": 0.0292,
+        "chip_foreign_net_vol_ratio": 0.0,
+        "chip_trust_net_vol_ratio": 0.0,
+        "chip_dealer_net_vol_ratio": 0.0,
+        "chip_foreign_streak_days": 0.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": 6.5361,
+        "tech_bias_20ma_pct": 1.6061,
+        "tech_bias_60ma_pct": -12.9358,
+        "tech_rsi_14": 48.401,
+        "tech_macd_hist_slope": 0.5075,
+        "tech_vol_ratio_and_atr_pct": 4.4559
+      },
+      "shap_top_features": [
+        {
+          "feature": "event_impact_score",
+          "label": "跨市場事件衝擊強度",
+          "value": 1.2,
+          "shap_value": -1.2811,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_mom_pct",
+          "label": "月營收月增率 MoM (%)",
+          "value": 7.2387,
+          "shap_value": -0.7478,
+          "direction": "negative"
+        },
+        {
+          "feature": "chip_trust_net_vol_ratio",
+          "label": "投信買賣超佔量比",
+          "value": 0.0,
+          "shap_value": 0.7058,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 61.5614,
+          "shap_value": -0.6042,
+          "direction": "negative"
+        },
+        {
+          "feature": "chip_dealer_net_vol_ratio",
+          "label": "自營商買賣超佔量比",
+          "value": 0.0,
+          "shap_value": 0.502,
+          "direction": "positive"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.65,
+          "shap_value": 0.4555,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_rsi_14",
+          "label": "14日 RSI 強弱指標",
+          "value": 48.401,
+          "shap_value": -0.4166,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.0292,
+          "shap_value": 0.358,
+          "direction": "positive"
+        }
+      ],
+      "wiki_hop_summary": {
+        "root": "3711_日月光投控",
+        "hop1_nodes": [
+          "先進製程與CoWoS封裝",
+          "NVIDIA",
+          "TSMC",
+          "Broadcom",
+          "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        ],
+        "hop2_nodes": [
+          "2330_台積電",
+          "AI伺服器與散熱",
+          "邊緣AI與機器人",
+          "2317_鴻海",
+          "3017_奇鋐",
+          "2395_研華"
+        ],
+        "edges": [
+          {
+            "source": "3711_日月光投控",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 1,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "3711_日月光投控",
+            "target": "NVIDIA",
+            "hop": 1,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "3711_日月光投控",
+            "target": "TSMC",
+            "hop": 1,
+            "label": "TSMC"
+          },
+          {
+            "source": "3711_日月光投控",
+            "target": "Broadcom",
+            "hop": 1,
+            "label": "Broadcom"
+          },
+          {
+            "source": "3711_日月光投控",
+            "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+            "hop": 1,
+            "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "2330_台積電",
+            "hop": 2,
+            "label": "2330_台積電"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "3711_日月光投控",
+            "hop": 2,
+            "label": "3711_日月光投控"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "TSMC",
+            "hop": 2,
+            "label": "TSMC"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "Broadcom",
+            "hop": 2,
+            "label": "Broadcom"
+          },
+          {
+            "source": "先進製程與CoWoS封裝",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 2,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 2,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "AI伺服器與散熱",
+            "hop": 2,
+            "label": "AI伺服器與散熱"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "邊緣AI與機器人",
+            "hop": 2,
+            "label": "邊緣AI與機器人"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2330_台積電",
+            "hop": 2,
+            "label": "2330_台積電"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3711_日月光投控",
+            "hop": 2,
+            "label": "3711_日月光投控"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2317_鴻海",
+            "hop": 2,
+            "label": "2317_鴻海"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3017_奇鋐",
+            "hop": 2,
+            "label": "3017_奇鋐"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2395_研華",
+            "hop": 2,
+            "label": "2395_研華"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2359_所羅門",
+            "hop": 2,
+            "label": "2359_所羅門"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+            "hop": 2,
+            "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+            "hop": 2,
+            "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+            "hop": 2,
+            "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          }
+        ]
+      },
+      "reasoning_report_md": "# 3711 日月光投控 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-17` (採用最新收盤日 `2026-12-17` 股價 `533.00`)\n- **所屬供應鏈**：[[先進製程與CoWoS封裝]] ｜ **核心預測**：`BEARISH` (`-1.49%` / 信心度 `69%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[TSMC]] 德州2nm廠啟動與[[Broadcom]] ASIC需求強勁 ──► [[先進製程與CoWoS封裝]] 產能擴充與外溢效應 ──► [[3711_日月光投控]] 受惠於封裝訂單，但受[[NVIDIA]]缺席首批客戶及[[Samsung]]競爭壓力影響\n- **1-Hop 關聯節點**：[[先進製程與CoWoS封裝]], [[NVIDIA]], [[TSMC]], [[Broadcom]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **2-Hop 擴散節點**：[[2330_台積電]], [[AI伺服器與散熱]], [[邊緣AI與機器人]], [[2317_鴻海]], [[3017_奇鋐]], [[2395_研華]]\n- **量化特徵**：事件衝擊 `+1.20` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.45` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+61.56%`、MoM `+7.24%`、連增月數 `18`、估值分位 `0.03`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0000`、投信佔量比 `+0.0000`、自營商 `+0.0000`、外資連買賣 `0` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `+6.54%`、20MA 乖離 `+1.61%`、60MA 乖離 `-12.94%`、14日 RSI `48.4`、MACD 斜率 `+0.5075`、量比 `0.89` / 14日 ATR `6.98%`\n\n**SHAP 核心貢獻排行**：\n- **跨市場事件衝擊強度** (`1.2`): SHAP 貢獻 `-1.2811`\n- **月營收月增率 MoM (%)** (`7.2387`): SHAP 貢獻 `-0.7478`\n- **投信買賣超佔量比** (`0.0`): SHAP 貢獻 `+0.7058`\n- **月營收年增率 YoY (%)** (`61.5614`): SHAP 貢獻 `-0.6042`\n- **自營商買賣超佔量比** (`0.0`): SHAP 貢獻 `+0.5020`\n\n### 3. 多空風險提示\n需留意[[NVIDIA]]缺席台積電德州2nm首批客戶可能反映其供應鏈策略調整，以及[[Samsung]]大規模擴產帶來的競爭壓力與人才短缺風險，可能影響短期獲利預期。\n",
+      "historical_accuracy": {
+        "samples": 209,
+        "dir_acc_pct": 53.6,
+        "bull_dir_acc_pct": 57.3,
+        "bear_dir_acc_pct": 50.8,
+        "rmse": 10.3,
+        "mae": 8.26
+      }
+    },
+    {
+      "ticker": "2317",
+      "company_name": "鴻海",
+      "industry_model_id": "02_ai_server",
+      "chain_name": "AI伺服器與散熱",
+      "us_leaders": [
+        "NVIDIA",
+        "Supermicro",
+        "Dell"
+      ],
+      "base_date": "2026-12-17",
+      "latest_trade_date": "2026-12-17",
+      "latest_close": 217.0,
+      "horizon_days": 5,
+      "predicted_return_pct": -3.59,
+      "predicted_direction": "BEARISH",
+      "confidence_score": 0.82,
+      "llm_quantized_features": {
+        "event_impact_score": 2.2,
+        "supply_chain_weight": 0.85,
+        "contradiction_index": 0.45,
+        "decay_horizon_days": 12
+      },
+      "financial_snapshot": {
+        "fund_rev_yoy_pct": 49.3347,
+        "fund_rev_mom_pct": -3.4108,
+        "fund_rev_growth_streak": 15.0,
+        "fund_valuation_percentile": 0.0292,
+        "chip_foreign_net_vol_ratio": 0.0,
+        "chip_trust_net_vol_ratio": 0.0,
+        "chip_dealer_net_vol_ratio": 0.0,
+        "chip_foreign_streak_days": 0.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": 3.3333,
+        "tech_bias_20ma_pct": 0.3932,
+        "tech_bias_60ma_pct": -7.354,
+        "tech_rsi_14": 47.6261,
+        "tech_macd_hist_slope": 0.2824,
+        "tech_vol_ratio_and_atr_pct": 1.7173
+      },
+      "shap_top_features": [
+        {
+          "feature": "tech_bias_5ma_pct",
+          "label": "5MA 乖離率 (%)",
+          "value": 3.3333,
+          "shap_value": -1.2448,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_growth_streak",
+          "label": "營收連增月數",
+          "value": 15.0,
+          "shap_value": -0.7399,
+          "direction": "negative"
+        },
+        {
+          "feature": "event_impact_score",
+          "label": "跨市場事件衝擊強度",
+          "value": 2.2,
+          "shap_value": -0.7024,
+          "direction": "negative"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.85,
+          "shap_value": 0.5463,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_macd_hist_slope",
+          "label": "MACD 柱狀體斜率",
+          "value": 0.2824,
+          "shap_value": -0.5212,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_60ma_pct",
+          "label": "60MA 乖離率 (%)",
+          "value": -7.354,
+          "shap_value": -0.4029,
+          "direction": "negative"
+        },
+        {
+          "feature": "chip_trust_net_vol_ratio",
+          "label": "投信買賣超佔量比",
+          "value": 0.0,
+          "shap_value": 0.3356,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_bias_20ma_pct",
+          "label": "20MA 乖離率 (%)",
+          "value": 0.3932,
+          "shap_value": -0.3112,
+          "direction": "negative"
+        }
+      ],
+      "wiki_hop_summary": {
+        "root": "2317_鴻海",
+        "hop1_nodes": [
+          "AI伺服器與散熱",
+          "NVIDIA",
+          "Supermicro",
+          "Dell",
+          "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+        ],
+        "hop2_nodes": [
+          "3017_奇鋐",
+          "Broadcom",
+          "先進製程與CoWoS封裝",
+          "邊緣AI與機器人",
+          "2330_台積電",
+          "3711_日月光投控"
+        ],
+        "edges": [
+          {
+            "source": "2317_鴻海",
+            "target": "AI伺服器與散熱",
+            "hop": 1,
+            "label": "AI伺服器與散熱"
+          },
+          {
+            "source": "2317_鴻海",
+            "target": "NVIDIA",
+            "hop": 1,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "2317_鴻海",
+            "target": "Supermicro",
+            "hop": 1,
+            "label": "Supermicro"
+          },
+          {
+            "source": "2317_鴻海",
+            "target": "Dell",
+            "hop": 1,
+            "label": "Dell"
+          },
+          {
+            "source": "2317_鴻海",
+            "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+            "hop": 1,
+            "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "2317_鴻海",
+            "hop": 2,
+            "label": "2317_鴻海"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "3017_奇鋐",
+            "hop": 2,
+            "label": "3017_奇鋐"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "Supermicro",
+            "hop": 2,
+            "label": "Supermicro"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "Dell",
+            "hop": 2,
+            "label": "Dell"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "AI伺服器與散熱",
+            "hop": 2,
+            "label": "AI伺服器與散熱"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "Broadcom",
+            "hop": 2,
+            "label": "Broadcom"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 2,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "AI伺服器與散熱",
+            "hop": 2,
+            "label": "AI伺服器與散熱"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "邊緣AI與機器人",
+            "hop": 2,
+            "label": "邊緣AI與機器人"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2330_台積電",
+            "hop": 2,
+            "label": "2330_台積電"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3711_日月光投控",
+            "hop": 2,
+            "label": "3711_日月光投控"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2317_鴻海",
+            "hop": 2,
+            "label": "2317_鴻海"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3017_奇鋐",
+            "hop": 2,
+            "label": "3017_奇鋐"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2395_研華",
+            "hop": 2,
+            "label": "2395_研華"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2359_所羅門",
+            "hop": 2,
+            "label": "2359_所羅門"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+            "hop": 2,
+            "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+            "hop": 2,
+            "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+            "hop": 2,
+            "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+          }
+        ]
+      },
+      "reasoning_report_md": "# 2317 鴻海 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-17` (採用最新收盤日 `2026-12-17` 股價 `217.00`)\n- **所屬供應鏈**：[[AI伺服器與散熱]] ｜ **核心預測**：`BEARISH` (`-3.59%` / 信心度 `82%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] GB200/GB300 放量與 [[Dell]] 訂單落地 ──► [[AI伺服器與散熱]] 需求驗證（亞灣超算採購、台達電/鴻海營收亮眼） ──► [[2317_鴻海]] 營運動能確認，但受 [[NVIDIA]] 中國出貨凍結傳聞與 [[Supermicro]] 合規風險干擾\n- **1-Hop 關聯節點**：[[AI伺服器與散熱]], [[NVIDIA]], [[Supermicro]], [[Dell]], [[2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量]]\n- **2-Hop 擴散節點**：[[3017_奇鋐]], [[Broadcom]], [[先進製程與CoWoS封裝]], [[邊緣AI與機器人]], [[2330_台積電]], [[3711_日月光投控]]\n- **量化特徵**：事件衝擊 `+2.20` ｜ 傳導權重 `0.85` ｜ 矛盾度 `0.45` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+49.33%`、MoM `-3.41%`、連增月數 `15`、估值分位 `0.03`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0000`、投信佔量比 `+0.0000`、自營商 `+0.0000`、外資連買賣 `0` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `+3.33%`、20MA 乖離 `+0.39%`、60MA 乖離 `-7.35%`、14日 RSI `47.6`、MACD 斜率 `+0.2824`、量比 `0.68` / 14日 ATR `3.29%`\n\n**SHAP 核心貢獻排行**：\n- **5MA 乖離率 (%)** (`3.3333`): SHAP 貢獻 `-1.2448`\n- **營收連增月數** (`15.0`): SHAP 貢獻 `-0.7399`\n- **跨市場事件衝擊強度** (`2.2`): SHAP 貢獻 `-0.7024`\n- **供應鏈傳導權重** (`0.85`): SHAP 貢獻 `+0.5463`\n- **MACD 柱狀體斜率** (`0.2824`): SHAP 貢獻 `-0.5212`\n\n### 3. 多空風險提示\nNVIDIA 據報凍結中國晶片出貨（涉及 350 億美元營收）可能引發全球 AI 伺服器出貨節奏波動與市場情緒震盪；Supermicro 面臨晶片走私審查遊說壓力，需警惕供應鏈合規成本上升及短期估值修正風險。\n",
+      "historical_accuracy": {
+        "samples": 209,
+        "dir_acc_pct": 55.6,
+        "bull_dir_acc_pct": 61.8,
+        "bear_dir_acc_pct": 50.9,
+        "rmse": 6.13,
+        "mae": 4.97
+      }
+    },
+    {
+      "ticker": "3017",
+      "company_name": "奇鋐",
+      "industry_model_id": "02_ai_server",
+      "chain_name": "AI伺服器與散熱",
+      "us_leaders": [
+        "NVIDIA",
+        "Supermicro",
+        "Dell"
+      ],
+      "base_date": "2026-12-17",
+      "latest_trade_date": "2026-12-17",
+      "latest_close": 2585.0,
+      "horizon_days": 5,
+      "predicted_return_pct": -1.0,
+      "predicted_direction": "BEARISH",
+      "confidence_score": 0.59,
+      "llm_quantized_features": {
+        "event_impact_score": 1.8,
+        "supply_chain_weight": 0.85,
+        "contradiction_index": 0.45,
+        "decay_horizon_days": 10
+      },
+      "financial_snapshot": {
+        "fund_rev_yoy_pct": 38.8246,
+        "fund_rev_mom_pct": 9.1756,
+        "fund_rev_growth_streak": 23.0,
+        "fund_valuation_percentile": 0.0208,
+        "chip_foreign_net_vol_ratio": 0.0,
+        "chip_trust_net_vol_ratio": 0.0,
+        "chip_dealer_net_vol_ratio": 0.0,
+        "chip_foreign_streak_days": 0.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": 9.8131,
+        "tech_bias_20ma_pct": -0.5769,
+        "tech_bias_60ma_pct": -12.4767,
+        "tech_rsi_14": 48.6464,
+        "tech_macd_hist_slope": 0.8159,
+        "tech_vol_ratio_and_atr_pct": 6.4287
+      },
+      "shap_top_features": [
+        {
+          "feature": "fund_rev_mom_pct",
+          "label": "月營收月增率 MoM (%)",
+          "value": 9.1756,
+          "shap_value": 3.2497,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_bias_60ma_pct",
+          "label": "60MA 乖離率 (%)",
+          "value": -12.4767,
+          "shap_value": -2.3254,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_5ma_pct",
+          "label": "5MA 乖離率 (%)",
+          "value": 9.8131,
+          "shap_value": -2.0449,
+          "direction": "negative"
+        },
+        {
+          "feature": "contradiction_index",
+          "label": "多空敘事矛盾度",
+          "value": 0.45,
+          "shap_value": -0.7664,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_growth_streak",
+          "label": "營收連增月數",
+          "value": 23.0,
+          "shap_value": 0.7457,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_macd_hist_slope",
+          "label": "MACD 柱狀體斜率",
+          "value": 0.8159,
+          "shap_value": -0.508,
+          "direction": "negative"
+        },
+        {
+          "feature": "chip_trust_net_vol_ratio",
+          "label": "投信買賣超佔量比",
+          "value": 0.0,
+          "shap_value": -0.4119,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.0208,
+          "shap_value": -0.4075,
+          "direction": "negative"
+        }
+      ],
+      "wiki_hop_summary": {
+        "root": "3017_奇鋐",
+        "hop1_nodes": [
+          "AI伺服器與散熱",
+          "NVIDIA",
+          "Supermicro",
+          "Dell",
+          "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+        ],
+        "hop2_nodes": [
+          "2317_鴻海",
+          "Broadcom",
+          "先進製程與CoWoS封裝",
+          "邊緣AI與機器人",
+          "2330_台積電",
+          "3711_日月光投控"
+        ],
+        "edges": [
+          {
+            "source": "3017_奇鋐",
+            "target": "AI伺服器與散熱",
+            "hop": 1,
+            "label": "AI伺服器與散熱"
+          },
+          {
+            "source": "3017_奇鋐",
+            "target": "NVIDIA",
+            "hop": 1,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "3017_奇鋐",
+            "target": "Supermicro",
+            "hop": 1,
+            "label": "Supermicro"
+          },
+          {
+            "source": "3017_奇鋐",
+            "target": "Dell",
+            "hop": 1,
+            "label": "Dell"
+          },
+          {
+            "source": "3017_奇鋐",
+            "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+            "hop": 1,
+            "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "2317_鴻海",
+            "hop": 2,
+            "label": "2317_鴻海"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "3017_奇鋐",
+            "hop": 2,
+            "label": "3017_奇鋐"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "Supermicro",
+            "hop": 2,
+            "label": "Supermicro"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "Dell",
+            "hop": 2,
+            "label": "Dell"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "AI伺服器與散熱",
+            "hop": 2,
+            "label": "AI伺服器與散熱"
+          },
+          {
+            "source": "AI伺服器與散熱",
+            "target": "Broadcom",
+            "hop": 2,
+            "label": "Broadcom"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 2,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "AI伺服器與散熱",
+            "hop": 2,
+            "label": "AI伺服器與散熱"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "邊緣AI與機器人",
+            "hop": 2,
+            "label": "邊緣AI與機器人"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2330_台積電",
+            "hop": 2,
+            "label": "2330_台積電"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3711_日月光投控",
+            "hop": 2,
+            "label": "3711_日月光投控"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2317_鴻海",
+            "hop": 2,
+            "label": "2317_鴻海"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3017_奇鋐",
+            "hop": 2,
+            "label": "3017_奇鋐"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2395_研華",
+            "hop": 2,
+            "label": "2395_研華"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2359_所羅門",
+            "hop": 2,
+            "label": "2359_所羅門"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+            "hop": 2,
+            "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+            "hop": 2,
+            "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+            "hop": 2,
+            "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+          }
+        ]
+      },
+      "reasoning_report_md": "# 3017 奇鋐 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-17` (採用最新收盤日 `2026-12-17` 股價 `2585.00`)\n- **所屬供應鏈**：[[AI伺服器與散熱]] ｜ **核心預測**：`BEARISH` (`-1.00%` / 信心度 `59%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] GB200/GB300 液冷機櫃放量與 [[Supermicro]] 訂單能見度 ──► [[AI伺服器與散熱]] 需求結構性成長 ──► [[3017_奇鋐]] 越南擴產與營收創新高，但受 [[NVIDIA]] 中國出貨凍結傳聞與美股 AI 伺服器股（Supermicro/Dell）因利率與合規疑慮回檔之短期情緒壓制\n- **1-Hop 關聯節點**：[[AI伺服器與散熱]], [[NVIDIA]], [[Supermicro]], [[Dell]], [[2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量]]\n- **2-Hop 擴散節點**：[[2317_鴻海]], [[Broadcom]], [[先進製程與CoWoS封裝]], [[邊緣AI與機器人]], [[2330_台積電]], [[3711_日月光投控]]\n- **量化特徵**：事件衝擊 `+1.80` ｜ 傳導權重 `0.85` ｜ 矛盾度 `0.45` ｜ 衰減常數 `10 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+38.82%`、MoM `+9.18%`、連增月數 `23`、估值分位 `0.02`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0000`、投信佔量比 `+0.0000`、自營商 `+0.0000`、外資連買賣 `0` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `+9.81%`、20MA 乖離 `-0.58%`、60MA 乖離 `-12.48%`、14日 RSI `48.6`、MACD 斜率 `+0.8159`、量比 `1.13` / 14日 ATR `8.48%`\n\n**SHAP 核心貢獻排行**：\n- **月營收月增率 MoM (%)** (`9.1756`): SHAP 貢獻 `+3.2497`\n- **60MA 乖離率 (%)** (`-12.4767`): SHAP 貢獻 `-2.3254`\n- **5MA 乖離率 (%)** (`9.8131`): SHAP 貢獻 `-2.0449`\n- **多空敘事矛盾度** (`0.45`): SHAP 貢獻 `-0.7664`\n- **營收連增月數** (`23.0`): SHAP 貢獻 `+0.7457`\n\n### 3. 多空風險提示\n需警惕 [[NVIDIA]] 中國市場出貨凍結傳聞對全球 AI 伺服器出貨節奏的潛在衝擊，以及美股端 [[Supermicro]] 與 [[Dell]] 因利率上升與晶片走私審查導致的股價波動，可能引發台系散熱供應鏈的獲利了結賣壓與籌碼分歧。\n",
+      "historical_accuracy": {
+        "samples": 209,
+        "dir_acc_pct": 48.3,
+        "bull_dir_acc_pct": 43.8,
+        "bear_dir_acc_pct": 51.7,
+        "rmse": 11.4,
+        "mae": 9.07
+      }
+    },
+    {
+      "ticker": "3450",
+      "company_name": "聯鈞",
+      "industry_model_id": "03_cpo",
+      "chain_name": "矽光子與CPO",
+      "us_leaders": [
+        "Broadcom",
+        "Marvell",
+        "Coherent"
+      ],
+      "base_date": "2026-12-17",
+      "latest_trade_date": "2026-12-17",
+      "latest_close": 265.0,
+      "horizon_days": 5,
+      "predicted_return_pct": -2.5,
+      "predicted_direction": "BEARISH",
+      "confidence_score": 0.74,
+      "llm_quantized_features": {
+        "event_impact_score": 3.2,
+        "supply_chain_weight": 0.65,
+        "contradiction_index": 0.45,
+        "decay_horizon_days": 12
+      },
+      "financial_snapshot": {
+        "fund_rev_yoy_pct": 92.9506,
+        "fund_rev_mom_pct": -0.1984,
+        "fund_rev_growth_streak": 8.0,
+        "fund_valuation_percentile": 0.0083,
+        "chip_foreign_net_vol_ratio": 0.0,
+        "chip_trust_net_vol_ratio": 0.0,
+        "chip_dealer_net_vol_ratio": 0.0,
+        "chip_foreign_streak_days": 0.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": 4.9089,
+        "tech_bias_20ma_pct": -5.8447,
+        "tech_bias_60ma_pct": -31.273,
+        "tech_rsi_14": 40.9749,
+        "tech_macd_hist_slope": 0.4655,
+        "tech_vol_ratio_and_atr_pct": 6.974
+      },
+      "shap_top_features": [
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.0083,
+          "shap_value": -0.4441,
+          "direction": "negative"
+        },
+        {
+          "feature": "chip_dealer_net_vol_ratio",
+          "label": "自營商買賣超佔量比",
+          "value": 0.0,
+          "shap_value": 0.4361,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_mom_pct",
+          "label": "月營收月增率 MoM (%)",
+          "value": -0.1984,
+          "shap_value": -0.3564,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_60ma_pct",
+          "label": "60MA 乖離率 (%)",
+          "value": -31.273,
+          "shap_value": 0.3333,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_macd_hist_slope",
+          "label": "MACD 柱狀體斜率",
+          "value": 0.4655,
+          "shap_value": -0.3123,
+          "direction": "negative"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.65,
+          "shap_value": -0.2458,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_vol_ratio_and_atr_pct",
+          "label": "量比×14日ATR複合動能",
+          "value": 6.974,
+          "shap_value": -0.1782,
+          "direction": "negative"
+        },
+        {
+          "feature": "event_impact_score",
+          "label": "跨市場事件衝擊強度",
+          "value": 3.2,
+          "shap_value": -0.1621,
+          "direction": "negative"
+        }
+      ],
+      "wiki_hop_summary": {
+        "root": "3450_聯鈞",
+        "hop1_nodes": [
+          "矽光子與CPO",
+          "Broadcom",
+          "Marvell",
+          "Coherent",
+          "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+        ],
+        "hop2_nodes": [
+          "3163_波若威",
+          "NVIDIA",
+          "先進製程與CoWoS封裝",
+          "2330_台積電",
+          "3711_日月光投控",
+          "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        ],
+        "edges": [
+          {
+            "source": "3450_聯鈞",
+            "target": "矽光子與CPO",
+            "hop": 1,
+            "label": "矽光子與CPO"
+          },
+          {
+            "source": "3450_聯鈞",
+            "target": "Broadcom",
+            "hop": 1,
+            "label": "Broadcom"
+          },
+          {
+            "source": "3450_聯鈞",
+            "target": "Marvell",
+            "hop": 1,
+            "label": "Marvell"
+          },
+          {
+            "source": "3450_聯鈞",
+            "target": "Coherent",
+            "hop": 1,
+            "label": "Coherent"
+          },
+          {
+            "source": "3450_聯鈞",
+            "target": "2026-12-12_CPO矽光子6.4T擴產與多空分歧",
+            "hop": 1,
+            "label": "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "3450_聯鈞",
+            "hop": 2,
+            "label": "3450_聯鈞"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "3163_波若威",
+            "hop": 2,
+            "label": "3163_波若威"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "Broadcom",
+            "hop": 2,
+            "label": "Broadcom"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "Marvell",
+            "hop": 2,
+            "label": "Marvell"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "Coherent",
+            "hop": 2,
+            "label": "Coherent"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "矽光子與CPO",
+            "hop": 2,
+            "label": "矽光子與CPO"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "Broadcom",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 2,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "Broadcom",
+            "target": "矽光子與CPO",
+            "hop": 2,
+            "label": "矽光子與CPO"
+          },
+          {
+            "source": "Broadcom",
+            "target": "2330_台積電",
+            "hop": 2,
+            "label": "2330_台積電"
+          },
+          {
+            "source": "Broadcom",
+            "target": "3711_日月光投控",
+            "hop": 2,
+            "label": "3711_日月光投控"
+          },
+          {
+            "source": "Broadcom",
+            "target": "3450_聯鈞",
+            "hop": 2,
+            "label": "3450_聯鈞"
+          },
+          {
+            "source": "Broadcom",
+            "target": "3163_波若威",
+            "hop": 2,
+            "label": "3163_波若威"
+          },
+          {
+            "source": "Broadcom",
+            "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+            "hop": 2,
+            "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+          },
+          {
+            "source": "Broadcom",
+            "target": "2026-12-12_CPO矽光子6.4T擴產與多空分歧",
+            "hop": 2,
+            "label": "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+          },
+          {
+            "source": "Broadcom",
+            "target": "Broadcom",
+            "hop": 2,
+            "label": "Broadcom"
+          },
+          {
+            "source": "Marvell",
+            "target": "矽光子與CPO",
+            "hop": 2,
+            "label": "矽光子與CPO"
+          },
+          {
+            "source": "Marvell",
+            "target": "3450_聯鈞",
+            "hop": 2,
+            "label": "3450_聯鈞"
+          },
+          {
+            "source": "Marvell",
+            "target": "3163_波若威",
+            "hop": 2,
+            "label": "3163_波若威"
+          }
+        ]
+      },
+      "reasoning_report_md": "# 3450 聯鈞 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-17` (採用最新收盤日 `2026-12-17` 股價 `265.00`)\n- **所屬供應鏈**：[[矽光子與CPO]] ｜ **核心預測**：`BEARISH` (`-2.50%` / 信心度 `74%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[Amazon]] 矽光子/雷射晶片大單 ──► [[Coherent]] 獲 BofA 升評與 [[Marvell]] 受益 Oracle AI 資本支出確認 ──► [[矽光子與CPO]] 產業鏈需求驗證 ──► [[3450_聯鈞]] 作為 CPO 封裝與光模組供應商受惠，但短期面臨估值分歧\n- **1-Hop 關聯節點**：[[矽光子與CPO]], [[Broadcom]], [[Marvell]], [[Coherent]], [[2026-12-12_CPO矽光子6.4T擴產與多空分歧]]\n- **2-Hop 擴散節點**：[[3163_波若威]], [[NVIDIA]], [[先進製程與CoWoS封裝]], [[2330_台積電]], [[3711_日月光投控]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **量化特徵**：事件衝擊 `+3.20` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.45` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+92.95%`、MoM `-0.20%`、連增月數 `8`、估值分位 `0.01`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0000`、投信佔量比 `+0.0000`、自營商 `+0.0000`、外資連買賣 `0` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `+4.91%`、20MA 乖離 `-5.84%`、60MA 乖離 `-31.27%`、14日 RSI `41.0`、MACD 斜率 `+0.4655`、量比 `1.00` / 14日 ATR `10.07%`\n\n**SHAP 核心貢獻排行**：\n- **估值歷史分位數** (`0.0083`): SHAP 貢獻 `-0.4441`\n- **自營商買賣超佔量比** (`0.0`): SHAP 貢獻 `+0.4361`\n- **月營收月增率 MoM (%)** (`-0.1984`): SHAP 貢獻 `-0.3564`\n- **60MA 乖離率 (%)** (`-31.273`): SHAP 貢獻 `+0.3333`\n- **MACD 柱狀體斜率** (`0.4655`): SHAP 貢獻 `-0.3123`\n\n### 3. 多空風險提示\n美股龍頭（Marvell/Coherent）漲勢已反映部分利多，且 12/16 出現 BEARISH 標記與中度分歧，需警惕短期獲利了結賣壓及地緣政治（川普-習會談）帶來的政策不確定性對供應鏈的潛在干擾。\n",
+      "historical_accuracy": {
+        "samples": 209,
+        "dir_acc_pct": 53.6,
+        "bull_dir_acc_pct": 55.7,
+        "bear_dir_acc_pct": 52.1,
+        "rmse": 13.89,
+        "mae": 11.17
+      }
+    },
+    {
+      "ticker": "3163",
+      "company_name": "波若威",
+      "industry_model_id": "03_cpo",
+      "chain_name": "矽光子與CPO",
+      "us_leaders": [
+        "Broadcom",
+        "Marvell",
+        "Coherent"
+      ],
+      "base_date": "2026-12-17",
+      "latest_trade_date": "2026-12-17",
+      "latest_close": 353.0,
+      "horizon_days": 5,
+      "predicted_return_pct": -4.35,
+      "predicted_direction": "BEARISH",
+      "confidence_score": 0.86,
+      "llm_quantized_features": {
+        "event_impact_score": 3.2,
+        "supply_chain_weight": 0.65,
+        "contradiction_index": 0.45,
+        "decay_horizon_days": 15
+      },
+      "financial_snapshot": {
+        "fund_rev_yoy_pct": 45.8308,
+        "fund_rev_mom_pct": 50.2027,
+        "fund_rev_growth_streak": 5.0,
+        "fund_valuation_percentile": 0.0083,
+        "chip_foreign_net_vol_ratio": 0.0,
+        "chip_trust_net_vol_ratio": 0.0,
+        "chip_dealer_net_vol_ratio": 0.0,
+        "chip_foreign_streak_days": 0.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": 2.5865,
+        "tech_bias_20ma_pct": -5.6087,
+        "tech_bias_60ma_pct": -29.5022,
+        "tech_rsi_14": 42.1909,
+        "tech_macd_hist_slope": 0.2612,
+        "tech_vol_ratio_and_atr_pct": 6.491
+      },
+      "shap_top_features": [
+        {
+          "feature": "fund_rev_growth_streak",
+          "label": "營收連增月數",
+          "value": 5.0,
+          "shap_value": -1.0358,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_mom_pct",
+          "label": "月營收月增率 MoM (%)",
+          "value": 50.2027,
+          "shap_value": -0.9129,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_60ma_pct",
+          "label": "60MA 乖離率 (%)",
+          "value": -29.5022,
+          "shap_value": -0.6995,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 45.8308,
+          "shap_value": -0.6699,
+          "direction": "negative"
+        },
+        {
+          "feature": "chip_trust_net_vol_ratio",
+          "label": "投信買賣超佔量比",
+          "value": 0.0,
+          "shap_value": -0.6034,
+          "direction": "negative"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.65,
+          "shap_value": -0.5419,
+          "direction": "negative"
+        },
+        {
+          "feature": "event_impact_score",
+          "label": "跨市場事件衝擊強度",
+          "value": 3.2,
+          "shap_value": -0.2715,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_5ma_pct",
+          "label": "5MA 乖離率 (%)",
+          "value": 2.5865,
+          "shap_value": -0.2479,
+          "direction": "negative"
+        }
+      ],
+      "wiki_hop_summary": {
+        "root": "3163_波若威",
+        "hop1_nodes": [
+          "矽光子與CPO",
+          "Broadcom",
+          "Marvell",
+          "Coherent",
+          "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+        ],
+        "hop2_nodes": [
+          "3450_聯鈞",
+          "NVIDIA",
+          "先進製程與CoWoS封裝",
+          "2330_台積電",
+          "3711_日月光投控",
+          "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        ],
+        "edges": [
+          {
+            "source": "3163_波若威",
+            "target": "矽光子與CPO",
+            "hop": 1,
+            "label": "矽光子與CPO"
+          },
+          {
+            "source": "3163_波若威",
+            "target": "Broadcom",
+            "hop": 1,
+            "label": "Broadcom"
+          },
+          {
+            "source": "3163_波若威",
+            "target": "Marvell",
+            "hop": 1,
+            "label": "Marvell"
+          },
+          {
+            "source": "3163_波若威",
+            "target": "Coherent",
+            "hop": 1,
+            "label": "Coherent"
+          },
+          {
+            "source": "3163_波若威",
+            "target": "2026-12-12_CPO矽光子6.4T擴產與多空分歧",
+            "hop": 1,
+            "label": "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "3450_聯鈞",
+            "hop": 2,
+            "label": "3450_聯鈞"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "3163_波若威",
+            "hop": 2,
+            "label": "3163_波若威"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "Broadcom",
+            "hop": 2,
+            "label": "Broadcom"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "Marvell",
+            "hop": 2,
+            "label": "Marvell"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "Coherent",
+            "hop": 2,
+            "label": "Coherent"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "矽光子與CPO",
+            "hop": 2,
+            "label": "矽光子與CPO"
+          },
+          {
+            "source": "矽光子與CPO",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "Broadcom",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 2,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "Broadcom",
+            "target": "矽光子與CPO",
+            "hop": 2,
+            "label": "矽光子與CPO"
+          },
+          {
+            "source": "Broadcom",
+            "target": "2330_台積電",
+            "hop": 2,
+            "label": "2330_台積電"
+          },
+          {
+            "source": "Broadcom",
+            "target": "3711_日月光投控",
+            "hop": 2,
+            "label": "3711_日月光投控"
+          },
+          {
+            "source": "Broadcom",
+            "target": "3450_聯鈞",
+            "hop": 2,
+            "label": "3450_聯鈞"
+          },
+          {
+            "source": "Broadcom",
+            "target": "3163_波若威",
+            "hop": 2,
+            "label": "3163_波若威"
+          },
+          {
+            "source": "Broadcom",
+            "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+            "hop": 2,
+            "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+          },
+          {
+            "source": "Broadcom",
+            "target": "2026-12-12_CPO矽光子6.4T擴產與多空分歧",
+            "hop": 2,
+            "label": "2026-12-12_CPO矽光子6.4T擴產與多空分歧"
+          },
+          {
+            "source": "Broadcom",
+            "target": "Broadcom",
+            "hop": 2,
+            "label": "Broadcom"
+          },
+          {
+            "source": "Marvell",
+            "target": "矽光子與CPO",
+            "hop": 2,
+            "label": "矽光子與CPO"
+          },
+          {
+            "source": "Marvell",
+            "target": "3450_聯鈞",
+            "hop": 2,
+            "label": "3450_聯鈞"
+          },
+          {
+            "source": "Marvell",
+            "target": "3163_波若威",
+            "hop": 2,
+            "label": "3163_波若威"
+          }
+        ]
+      },
+      "reasoning_report_md": "# 3163 波若威 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-17` (採用最新收盤日 `2026-12-17` 股價 `353.00`)\n- **所屬供應鏈**：[[矽光子與CPO]] ｜ **核心預測**：`BEARISH` (`-4.35%` / 信心度 `86%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[Amazon]] 矽光子雷射晶片大單 ──► [[Coherent]] 獲 BofA 升評與 [[Marvell]] 受益 Oracle AI 資本支出確認 ──► [[矽光子與CPO]] 產業鏈需求驗證 ──► [[3163_波若威]] 光通訊元件出貨預期上修\n- **1-Hop 關聯節點**：[[矽光子與CPO]], [[Broadcom]], [[Marvell]], [[Coherent]], [[2026-12-12_CPO矽光子6.4T擴產與多空分歧]]\n- **2-Hop 擴散節點**：[[3450_聯鈞]], [[NVIDIA]], [[先進製程與CoWoS封裝]], [[2330_台積電]], [[3711_日月光投控]], [[2026-12-12_台積電N2滿載與CoWoS外溢日月光]]\n- **量化特徵**：事件衝擊 `+3.20` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.45` ｜ 衰減常數 `15 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+45.83%`、MoM `+50.20%`、連增月數 `5`、估值分位 `0.01`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0000`、投信佔量比 `+0.0000`、自營商 `+0.0000`、外資連買賣 `0` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `+2.59%`、20MA 乖離 `-5.61%`、60MA 乖離 `-29.50%`、14日 RSI `42.2`、MACD 斜率 `+0.2612`、量比 `0.72` / 14日 ATR `12.01%`\n\n**SHAP 核心貢獻排行**：\n- **營收連增月數** (`5.0`): SHAP 貢獻 `-1.0358`\n- **月營收月增率 MoM (%)** (`50.2027`): SHAP 貢獻 `-0.9129`\n- **60MA 乖離率 (%)** (`-29.5022`): SHAP 貢獻 `-0.6995`\n- **月營收年增率 YoY (%)** (`45.8308`): SHAP 貢獻 `-0.6699`\n- **投信買賣超佔量比** (`0.0`): SHAP 貢獻 `-0.6034`\n\n### 3. 多空風險提示\n需留意 2026-12-12 事件標記之『多空分歧』與短期籌碼獲利了結壓力，以及地緣政治談判（川普與習近平）對供應鏈穩定性的潛在變數。\n",
+      "historical_accuracy": {
+        "samples": 209,
+        "dir_acc_pct": 44.2,
+        "bull_dir_acc_pct": 42.7,
+        "bear_dir_acc_pct": 45.4,
+        "rmse": 16.18,
+        "mae": 12.97
+      }
+    },
+    {
+      "ticker": "2395",
+      "company_name": "研華",
+      "industry_model_id": "04_edge_robot",
+      "chain_name": "邊緣AI與機器人",
+      "us_leaders": [
+        "NVIDIA",
+        "Jetson",
+        "Tesla"
+      ],
+      "base_date": "2026-12-17",
+      "latest_trade_date": "2026-12-17",
+      "latest_close": 717.0,
+      "horizon_days": 5,
+      "predicted_return_pct": 1.22,
+      "predicted_direction": "BULLISH",
+      "confidence_score": 0.71,
+      "llm_quantized_features": {
+        "event_impact_score": 2.8,
+        "supply_chain_weight": 0.65,
+        "contradiction_index": 0.2,
+        "decay_horizon_days": 15
+      },
+      "financial_snapshot": {
+        "fund_rev_yoy_pct": 97.5417,
+        "fund_rev_mom_pct": 3.1643,
+        "fund_rev_growth_streak": 15.0,
+        "fund_valuation_percentile": 0.5083,
+        "chip_foreign_net_vol_ratio": 0.0,
+        "chip_trust_net_vol_ratio": 0.0,
+        "chip_dealer_net_vol_ratio": 0.0,
+        "chip_foreign_streak_days": 0.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": 5.7834,
+        "tech_bias_20ma_pct": 14.8486,
+        "tech_bias_60ma_pct": 9.9131,
+        "tech_rsi_14": 63.9148,
+        "tech_macd_hist_slope": 0.204,
+        "tech_vol_ratio_and_atr_pct": 3.8857
+      },
+      "shap_top_features": [
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.5083,
+          "shap_value": 1.6332,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_mom_pct",
+          "label": "月營收月增率 MoM (%)",
+          "value": 3.1643,
+          "shap_value": -1.1787,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 97.5417,
+          "shap_value": 0.6767,
+          "direction": "positive"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.65,
+          "shap_value": -0.3241,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_20ma_pct",
+          "label": "20MA 乖離率 (%)",
+          "value": 14.8486,
+          "shap_value": -0.3147,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_60ma_pct",
+          "label": "60MA 乖離率 (%)",
+          "value": 9.9131,
+          "shap_value": 0.2832,
+          "direction": "positive"
+        },
+        {
+          "feature": "contradiction_index",
+          "label": "多空敘事矛盾度",
+          "value": 0.2,
+          "shap_value": -0.2653,
+          "direction": "negative"
+        },
+        {
+          "feature": "event_impact_score",
+          "label": "跨市場事件衝擊強度",
+          "value": 2.8,
+          "shap_value": -0.1588,
+          "direction": "negative"
+        }
+      ],
+      "wiki_hop_summary": {
+        "root": "2395_研華",
+        "hop1_nodes": [
+          "邊緣AI與機器人",
+          "NVIDIA",
+          "Jetson",
+          "Tesla",
+          "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        ],
+        "hop2_nodes": [
+          "2359_所羅門",
+          "先進製程與CoWoS封裝",
+          "AI伺服器與散熱",
+          "2330_台積電",
+          "3711_日月光投控",
+          "2317_鴻海"
+        ],
+        "edges": [
+          {
+            "source": "2395_研華",
+            "target": "邊緣AI與機器人",
+            "hop": 1,
+            "label": "邊緣AI與機器人"
+          },
+          {
+            "source": "2395_研華",
+            "target": "NVIDIA",
+            "hop": 1,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "2395_研華",
+            "target": "Jetson",
+            "hop": 1,
+            "label": "Jetson"
+          },
+          {
+            "source": "2395_研華",
+            "target": "Tesla",
+            "hop": 1,
+            "label": "Tesla"
+          },
+          {
+            "source": "2395_研華",
+            "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+            "hop": 1,
+            "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "2395_研華",
+            "hop": 2,
+            "label": "2395_研華"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "2359_所羅門",
+            "hop": 2,
+            "label": "2359_所羅門"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "Jetson",
+            "hop": 2,
+            "label": "Jetson"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "Tesla",
+            "hop": 2,
+            "label": "Tesla"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "邊緣AI與機器人",
+            "hop": 2,
+            "label": "邊緣AI與機器人"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 2,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "AI伺服器與散熱",
+            "hop": 2,
+            "label": "AI伺服器與散熱"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "邊緣AI與機器人",
+            "hop": 2,
+            "label": "邊緣AI與機器人"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2330_台積電",
+            "hop": 2,
+            "label": "2330_台積電"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3711_日月光投控",
+            "hop": 2,
+            "label": "3711_日月光投控"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2317_鴻海",
+            "hop": 2,
+            "label": "2317_鴻海"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3017_奇鋐",
+            "hop": 2,
+            "label": "3017_奇鋐"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2395_研華",
+            "hop": 2,
+            "label": "2395_研華"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2359_所羅門",
+            "hop": 2,
+            "label": "2359_所羅門"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+            "hop": 2,
+            "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+            "hop": 2,
+            "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+            "hop": 2,
+            "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          }
+        ]
+      },
+      "reasoning_report_md": "# 2395 研華 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-17` (採用最新收盤日 `2026-12-17` 股價 `717.00`)\n- **所屬供應鏈**：[[邊緣AI與機器人]] ｜ **核心預測**：`BULLISH` (`+1.22%` / 信心度 `71%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] Jetson 生態系擴張與 [[Arm]]/[[Anthropic]] 邊緣 AI 標準化 ──► [[邊緣AI與機器人]] 工業自動化場景落地加速 ──► [[2395_研華]] 邊緣伺服器與模組量產受惠，券商上修目標價至 678 元\n- **1-Hop 關聯節點**：[[邊緣AI與機器人]], [[NVIDIA]], [[Jetson]], [[Tesla]], [[2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地]]\n- **2-Hop 擴散節點**：[[2359_所羅門]], [[先進製程與CoWoS封裝]], [[AI伺服器與散熱]], [[2330_台積電]], [[3711_日月光投控]], [[2317_鴻海]]\n- **量化特徵**：事件衝擊 `+2.80` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.20` ｜ 衰減常數 `15 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+97.54%`、MoM `+3.16%`、連增月數 `15`、估值分位 `0.51`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0000`、投信佔量比 `+0.0000`、自營商 `+0.0000`、外資連買賣 `0` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `+5.78%`、20MA 乖離 `+14.85%`、60MA 乖離 `+9.91%`、14日 RSI `63.9`、MACD 斜率 `+0.2040`、量比 `1.04` / 14日 ATR `5.44%`\n\n**SHAP 核心貢獻排行**：\n- **估值歷史分位數** (`0.5083`): SHAP 貢獻 `+1.6332`\n- **月營收月增率 MoM (%)** (`3.1643`): SHAP 貢獻 `-1.1787`\n- **月營收年增率 YoY (%)** (`97.5417`): SHAP 貢獻 `+0.6767`\n- **供應鏈傳導權重** (`0.65`): SHAP 貢獻 `-0.3241`\n- **20MA 乖離率 (%)** (`14.8486`): SHAP 貢獻 `-0.3147`\n\n### 3. 多空風險提示\n需留意 [[Tesla]] 股價年內下跌 19% 對機器人題材情緒的拖累，以及邊緣 AI 標準化過程中對現有客製化方案可能產生的競爭壓力。\n",
+      "historical_accuracy": {
+        "samples": 209,
+        "dir_acc_pct": 51.2,
+        "bull_dir_acc_pct": 53.9,
+        "bear_dir_acc_pct": 49.2,
+        "rmse": 7.51,
+        "mae": 5.8
+      }
+    },
+    {
+      "ticker": "2359",
+      "company_name": "所羅門",
+      "industry_model_id": "04_edge_robot",
+      "chain_name": "邊緣AI與機器人",
+      "us_leaders": [
+        "NVIDIA",
+        "Jetson",
+        "Tesla"
+      ],
+      "base_date": "2026-12-17",
+      "latest_trade_date": "2026-12-17",
+      "latest_close": 106.0,
+      "horizon_days": 5,
+      "predicted_return_pct": -0.27,
+      "predicted_direction": "NEUTRAL",
+      "confidence_score": 0.61,
+      "llm_quantized_features": {
+        "event_impact_score": 1.8,
+        "supply_chain_weight": 0.65,
+        "contradiction_index": 0.35,
+        "decay_horizon_days": 12
+      },
+      "financial_snapshot": {
+        "fund_rev_yoy_pct": 44.1202,
+        "fund_rev_mom_pct": 39.5632,
+        "fund_rev_growth_streak": 1.0,
+        "fund_valuation_percentile": 0.1208,
+        "chip_foreign_net_vol_ratio": 0.0,
+        "chip_trust_net_vol_ratio": 0.0,
+        "chip_dealer_net_vol_ratio": 0.0,
+        "chip_foreign_streak_days": 0.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": 5.5987,
+        "tech_bias_20ma_pct": 19.7131,
+        "tech_bias_60ma_pct": 0.2791,
+        "tech_rsi_14": 59.7046,
+        "tech_macd_hist_slope": 0.1783,
+        "tech_vol_ratio_and_atr_pct": 4.1052
+      },
+      "shap_top_features": [
+        {
+          "feature": "chip_trust_net_vol_ratio",
+          "label": "投信買賣超佔量比",
+          "value": 0.0,
+          "shap_value": -1.3589,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 44.1202,
+          "shap_value": 1.1582,
+          "direction": "positive"
+        },
+        {
+          "feature": "event_impact_score",
+          "label": "跨市場事件衝擊強度",
+          "value": 1.8,
+          "shap_value": 0.8282,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_bias_60ma_pct",
+          "label": "60MA 乖離率 (%)",
+          "value": 0.2791,
+          "shap_value": -0.7632,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_macd_hist_slope",
+          "label": "MACD 柱狀體斜率",
+          "value": 0.1783,
+          "shap_value": -0.4307,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.1208,
+          "shap_value": 0.41,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_rsi_14",
+          "label": "14日 RSI 強弱指標",
+          "value": 59.7046,
+          "shap_value": -0.3872,
+          "direction": "negative"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.65,
+          "shap_value": -0.3259,
+          "direction": "negative"
+        }
+      ],
+      "wiki_hop_summary": {
+        "root": "2359_所羅門",
+        "hop1_nodes": [
+          "邊緣AI與機器人",
+          "NVIDIA",
+          "Jetson",
+          "Tesla",
+          "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        ],
+        "hop2_nodes": [
+          "2395_研華",
+          "先進製程與CoWoS封裝",
+          "AI伺服器與散熱",
+          "2330_台積電",
+          "3711_日月光投控",
+          "2317_鴻海"
+        ],
+        "edges": [
+          {
+            "source": "2359_所羅門",
+            "target": "邊緣AI與機器人",
+            "hop": 1,
+            "label": "邊緣AI與機器人"
+          },
+          {
+            "source": "2359_所羅門",
+            "target": "NVIDIA",
+            "hop": 1,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "2359_所羅門",
+            "target": "Jetson",
+            "hop": 1,
+            "label": "Jetson"
+          },
+          {
+            "source": "2359_所羅門",
+            "target": "Tesla",
+            "hop": 1,
+            "label": "Tesla"
+          },
+          {
+            "source": "2359_所羅門",
+            "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+            "hop": 1,
+            "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "2395_研華",
+            "hop": 2,
+            "label": "2395_研華"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "2359_所羅門",
+            "hop": 2,
+            "label": "2359_所羅門"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "Jetson",
+            "hop": 2,
+            "label": "Jetson"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "Tesla",
+            "hop": 2,
+            "label": "Tesla"
+          },
+          {
+            "source": "邊緣AI與機器人",
+            "target": "邊緣AI與機器人",
+            "hop": 2,
+            "label": "邊緣AI與機器人"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "先進製程與CoWoS封裝",
+            "hop": 2,
+            "label": "先進製程與CoWoS封裝"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "AI伺服器與散熱",
+            "hop": 2,
+            "label": "AI伺服器與散熱"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "邊緣AI與機器人",
+            "hop": 2,
+            "label": "邊緣AI與機器人"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2330_台積電",
+            "hop": 2,
+            "label": "2330_台積電"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3711_日月光投控",
+            "hop": 2,
+            "label": "3711_日月光投控"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2317_鴻海",
+            "hop": 2,
+            "label": "2317_鴻海"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "3017_奇鋐",
+            "hop": 2,
+            "label": "3017_奇鋐"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2395_研華",
+            "hop": 2,
+            "label": "2395_研華"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2359_所羅門",
+            "hop": 2,
+            "label": "2359_所羅門"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_台積電N2滿載與CoWoS外溢日月光",
+            "hop": 2,
+            "label": "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量",
+            "hop": 2,
+            "label": "2026-12-11_NVIDIA_GB200液冷機櫃與奇鋐鴻海放量"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
+            "hop": 2,
+            "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+          },
+          {
+            "source": "NVIDIA",
+            "target": "NVIDIA",
+            "hop": 2,
+            "label": "NVIDIA"
+          }
+        ]
+      },
+      "reasoning_report_md": "# 2359 所羅門 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-17` (採用最新收盤日 `2026-12-17` 股價 `106.00`)\n- **所屬供應鏈**：[[邊緣AI與機器人]] ｜ **核心預測**：`NEUTRAL` (`-0.27%` / 信心度 `61%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[NVIDIA]] Jetson 生態系擴張與 [[Arm]]/[[Anthropic]] 邊緣 AI 標準化 ──► [[邊緣AI與機器人]] 工業自動化場景標準化與量產加速 ──► [[2359_所羅門]] 機器人整合方案受益，但受 [[Tesla]] 股價疲弱與短期技術面回調影響\n- **1-Hop 關聯節點**：[[邊緣AI與機器人]], [[NVIDIA]], [[Jetson]], [[Tesla]], [[2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地]]\n- **2-Hop 擴散節點**：[[2395_研華]], [[先進製程與CoWoS封裝]], [[AI伺服器與散熱]], [[2330_台積電]], [[3711_日月光投控]], [[2317_鴻海]]\n- **量化特徵**：事件衝擊 `+1.80` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.35` ｜ 衰減常數 `12 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+44.12%`、MoM `+39.56%`、連增月數 `1`、估值分位 `0.12`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0000`、投信佔量比 `+0.0000`、自營商 `+0.0000`、外資連買賣 `0` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `+5.60%`、20MA 乖離 `+19.71%`、60MA 乖離 `+0.28%`、14日 RSI `59.7`、MACD 斜率 `+0.1783`、量比 `0.63` / 14日 ATR `8.40%`\n\n**SHAP 核心貢獻排行**：\n- **投信買賣超佔量比** (`0.0`): SHAP 貢獻 `-1.3589`\n- **月營收年增率 YoY (%)** (`44.1202`): SHAP 貢獻 `+1.1582`\n- **跨市場事件衝擊強度** (`1.8`): SHAP 貢獻 `+0.8282`\n- **60MA 乖離率 (%)** (`0.2791`): SHAP 貢獻 `-0.7632`\n- **MACD 柱狀體斜率** (`0.1783`): SHAP 貢獻 `-0.4307`\n\n### 3. 多空風險提示\n需留意 [[Tesla]] 股價年內下跌 19% 對機器人題材情緒的拖累，以及所羅門近期股價急殺回測季線所顯示的短線籌碼不穩與獲利了結賣壓。\n",
+      "historical_accuracy": {
+        "samples": 209,
+        "dir_acc_pct": 41.1,
+        "bull_dir_acc_pct": 49.4,
+        "bear_dir_acc_pct": 35.0,
+        "rmse": 9.98,
+        "mae": 7.73
+      }
+    },
+    {
+      "ticker": "1519",
+      "company_name": "華城",
+      "industry_model_id": "05_heavy_electric",
+      "chain_name": "重電與綠能儲能",
+      "us_leaders": [
+        "GE Vernova",
+        "Eaton"
+      ],
+      "base_date": "2026-12-17",
+      "latest_trade_date": "2026-12-17",
+      "latest_close": 584.0,
+      "horizon_days": 5,
+      "predicted_return_pct": 2.52,
+      "predicted_direction": "BULLISH",
+      "confidence_score": 0.79,
+      "llm_quantized_features": {
+        "event_impact_score": 4.2,
+        "supply_chain_weight": 0.85,
+        "contradiction_index": 0.2,
+        "decay_horizon_days": 25
+      },
+      "financial_snapshot": {
+        "fund_rev_yoy_pct": 33.3643,
+        "fund_rev_mom_pct": 39.518,
+        "fund_rev_growth_streak": 1.0,
+        "fund_valuation_percentile": 0.1167,
+        "chip_foreign_net_vol_ratio": 0.0,
+        "chip_trust_net_vol_ratio": 0.0,
+        "chip_dealer_net_vol_ratio": 0.0,
+        "chip_foreign_streak_days": 0.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": 13.7736,
+        "tech_bias_20ma_pct": 16.7358,
+        "tech_bias_60ma_pct": 2.7702,
+        "tech_rsi_14": 61.2218,
+        "tech_macd_hist_slope": 0.825,
+        "tech_vol_ratio_and_atr_pct": 5.6773
+      },
+      "shap_top_features": [
+        {
+          "feature": "decay_horizon_days",
+          "label": "事件影響衰減週期",
+          "value": 25.0,
+          "shap_value": 1.8754,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_mom_pct",
+          "label": "月營收月增率 MoM (%)",
+          "value": 39.518,
+          "shap_value": 1.8418,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.1167,
+          "shap_value": -1.3326,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 33.3643,
+          "shap_value": -0.6634,
+          "direction": "negative"
+        },
+        {
+          "feature": "supply_chain_weight",
+          "label": "供應鏈傳導權重",
+          "value": 0.85,
+          "shap_value": -0.3762,
+          "direction": "negative"
+        },
+        {
+          "feature": "tech_bias_5ma_pct",
+          "label": "5MA 乖離率 (%)",
+          "value": 13.7736,
+          "shap_value": 0.3076,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_growth_streak",
+          "label": "營收連增月數",
+          "value": 1.0,
+          "shap_value": 0.2215,
+          "direction": "positive"
+        },
+        {
+          "feature": "chip_foreign_streak_days",
+          "label": "外資連買賣天數",
+          "value": 0.0,
+          "shap_value": -0.1064,
+          "direction": "negative"
+        }
+      ],
+      "wiki_hop_summary": {
+        "root": "1519_華城",
+        "hop1_nodes": [
+          "重電與綠能儲能",
+          "GE_Vernova",
+          "Eaton",
+          "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+        ],
+        "hop2_nodes": [
+          "1513_中興電"
+        ],
+        "edges": [
+          {
+            "source": "1519_華城",
+            "target": "重電與綠能儲能",
+            "hop": 1,
+            "label": "重電與綠能儲能"
+          },
+          {
+            "source": "1519_華城",
+            "target": "GE_Vernova",
+            "hop": 1,
+            "label": "GE Vernova"
+          },
+          {
+            "source": "1519_華城",
+            "target": "Eaton",
+            "hop": 1,
+            "label": "Eaton"
+          },
+          {
+            "source": "1519_華城",
+            "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "hop": 1,
+            "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+          },
+          {
+            "source": "重電與綠能儲能",
+            "target": "1519_華城",
+            "hop": 2,
+            "label": "1519_華城"
+          },
+          {
+            "source": "重電與綠能儲能",
+            "target": "1513_中興電",
+            "hop": 2,
+            "label": "1513_中興電"
+          },
+          {
+            "source": "重電與綠能儲能",
+            "target": "GE_Vernova",
+            "hop": 2,
+            "label": "GE Vernova"
+          },
+          {
+            "source": "重電與綠能儲能",
+            "target": "Eaton",
+            "hop": 2,
+            "label": "Eaton"
+          },
+          {
+            "source": "重電與綠能儲能",
+            "target": "重電與綠能儲能",
+            "hop": 2,
+            "label": "重電與綠能儲能"
+          },
+          {
+            "source": "GE_Vernova",
+            "target": "重電與綠能儲能",
+            "hop": 2,
+            "label": "重電與綠能儲能"
+          },
+          {
+            "source": "GE_Vernova",
+            "target": "1519_華城",
+            "hop": 2,
+            "label": "1519_華城"
+          },
+          {
+            "source": "GE_Vernova",
+            "target": "1513_中興電",
+            "hop": 2,
+            "label": "1513_中興電"
+          },
+          {
+            "source": "GE_Vernova",
+            "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "hop": 2,
+            "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+          },
+          {
+            "source": "GE_Vernova",
+            "target": "GE_Vernova",
+            "hop": 2,
+            "label": "GE Vernova"
+          },
+          {
+            "source": "Eaton",
+            "target": "重電與綠能儲能",
+            "hop": 2,
+            "label": "重電與綠能儲能"
+          },
+          {
+            "source": "Eaton",
+            "target": "1519_華城",
+            "hop": 2,
+            "label": "1519_華城"
+          },
+          {
+            "source": "Eaton",
+            "target": "1513_中興電",
+            "hop": 2,
+            "label": "1513_中興電"
+          },
+          {
+            "source": "Eaton",
+            "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "hop": 2,
+            "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+          },
+          {
+            "source": "Eaton",
+            "target": "Eaton",
+            "hop": 2,
+            "label": "Eaton"
+          },
+          {
+            "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "target": "GE_Vernova",
+            "hop": 2,
+            "label": "GE Vernova"
+          },
+          {
+            "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "target": "Eaton",
+            "hop": 2,
+            "label": "Eaton"
+          },
+          {
+            "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "target": "重電與綠能儲能",
+            "hop": 2,
+            "label": "重電與綠能儲能"
+          },
+          {
+            "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "target": "1519_華城",
+            "hop": 2,
+            "label": "1519_華城"
+          },
+          {
+            "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "target": "1513_中興電",
+            "hop": 2,
+            "label": "1513_中興電"
+          }
+        ]
+      },
+      "reasoning_report_md": "# 1519 華城 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-17` (採用最新收盤日 `2026-12-17` 股價 `584.00`)\n- **所屬供應鏈**：[[重電與綠能儲能]] ｜ **核心預測**：`BULLISH` (`+2.52%` / 信心度 `79%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[AI Data Center Buildout]] 電力瓶頸與 [[GE Vernova]] 訂單能見度提升 ──► [[重電與綠能儲能]] 變壓器與電機組件需求爆發 ──► [[1519_華城]] 產能預估增80%且總座預期明後年營運大爆發\n- **1-Hop 關聯節點**：[[重電與綠能儲能]], [[GE_Vernova]], [[Eaton]], [[2026-12-11_美國AIDC變壓器長約與台電強韌電網]]\n- **2-Hop 擴散節點**：[[1513_中興電]]\n- **量化特徵**：事件衝擊 `+4.20` ｜ 傳導權重 `0.85` ｜ 矛盾度 `0.20` ｜ 衰減常數 `25 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+33.36%`、MoM `+39.52%`、連增月數 `1`、估值分位 `0.12`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0000`、投信佔量比 `+0.0000`、自營商 `+0.0000`、外資連買賣 `0` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `+13.77%`、20MA 乖離 `+16.74%`、60MA 乖離 `+2.77%`、14日 RSI `61.2`、MACD 斜率 `+0.8250`、量比 `1.54` / 14日 ATR `6.08%`\n\n**SHAP 核心貢獻排行**：\n- **事件影響衰減週期** (`25.0`): SHAP 貢獻 `+1.8754`\n- **月營收月增率 MoM (%)** (`39.518`): SHAP 貢獻 `+1.8418`\n- **估值歷史分位數** (`0.1167`): SHAP 貢獻 `-1.3326`\n- **月營收年增率 YoY (%)** (`33.3643`): SHAP 貢獻 `-0.6634`\n- **供應鏈傳導權重** (`0.85`): SHAP 貢獻 `-0.3762`\n\n### 3. 多空風險提示\n需留意市場對「AI建設放緩」敘事的短期情緒干擾，以及重電設備價格競爭可能對毛利率造成的潛在壓力。\n",
+      "historical_accuracy": {
+        "samples": 209,
+        "dir_acc_pct": 50.5,
+        "bull_dir_acc_pct": 48.9,
+        "bear_dir_acc_pct": 51.7,
+        "rmse": 7.78,
+        "mae": 6.1
+      }
+    },
+    {
+      "ticker": "1513",
+      "company_name": "中興電",
+      "industry_model_id": "05_heavy_electric",
+      "chain_name": "重電與綠能儲能",
+      "us_leaders": [
+        "GE Vernova",
+        "Eaton"
+      ],
+      "base_date": "2026-12-17",
+      "latest_trade_date": "2026-12-17",
+      "latest_close": 137.0,
+      "horizon_days": 5,
+      "predicted_return_pct": -0.38,
+      "predicted_direction": "NEUTRAL",
+      "confidence_score": 0.62,
+      "llm_quantized_features": {
+        "event_impact_score": 2.8,
+        "supply_chain_weight": 0.65,
+        "contradiction_index": 0.35,
+        "decay_horizon_days": 20
+      },
+      "financial_snapshot": {
+        "fund_rev_yoy_pct": 8.3631,
+        "fund_rev_mom_pct": -4.0466,
+        "fund_rev_growth_streak": 9.0,
+        "fund_valuation_percentile": 0.0271,
+        "chip_foreign_net_vol_ratio": 0.0,
+        "chip_trust_net_vol_ratio": 0.0,
+        "chip_dealer_net_vol_ratio": 0.0,
+        "chip_foreign_streak_days": 0.0,
+        "chip_institutional_alignment": 0.0,
+        "tech_bias_5ma_pct": 2.0104,
+        "tech_bias_20ma_pct": 0.2011,
+        "tech_bias_60ma_pct": -8.9903,
+        "tech_rsi_14": 46.6403,
+        "tech_macd_hist_slope": 0.1712,
+        "tech_vol_ratio_and_atr_pct": 2.0475
+      },
+      "shap_top_features": [
+        {
+          "feature": "decay_horizon_days",
+          "label": "事件影響衰減週期",
+          "value": 20.0,
+          "shap_value": 0.6104,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_yoy_pct",
+          "label": "月營收年增率 YoY (%)",
+          "value": 8.3631,
+          "shap_value": 0.407,
+          "direction": "positive"
+        },
+        {
+          "feature": "fund_rev_mom_pct",
+          "label": "月營收月增率 MoM (%)",
+          "value": -4.0466,
+          "shap_value": -0.3869,
+          "direction": "negative"
+        },
+        {
+          "feature": "event_impact_score",
+          "label": "跨市場事件衝擊強度",
+          "value": 2.8,
+          "shap_value": -0.3636,
+          "direction": "negative"
+        },
+        {
+          "feature": "chip_trust_net_vol_ratio",
+          "label": "投信買賣超佔量比",
+          "value": 0.0,
+          "shap_value": 0.2048,
+          "direction": "positive"
+        },
+        {
+          "feature": "tech_bias_20ma_pct",
+          "label": "20MA 乖離率 (%)",
+          "value": 0.2011,
+          "shap_value": -0.0982,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_valuation_percentile",
+          "label": "估值歷史分位數",
+          "value": 0.0271,
+          "shap_value": -0.0694,
+          "direction": "negative"
+        },
+        {
+          "feature": "fund_rev_growth_streak",
+          "label": "營收連增月數",
+          "value": 9.0,
+          "shap_value": -0.0679,
+          "direction": "negative"
+        }
+      ],
+      "wiki_hop_summary": {
+        "root": "1513_中興電",
+        "hop1_nodes": [
+          "重電與綠能儲能",
+          "GE_Vernova",
+          "Eaton",
+          "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+        ],
+        "hop2_nodes": [
+          "1519_華城"
+        ],
+        "edges": [
+          {
+            "source": "1513_中興電",
+            "target": "重電與綠能儲能",
+            "hop": 1,
+            "label": "重電與綠能儲能"
+          },
+          {
+            "source": "1513_中興電",
+            "target": "GE_Vernova",
+            "hop": 1,
+            "label": "GE Vernova"
+          },
+          {
+            "source": "1513_中興電",
+            "target": "Eaton",
+            "hop": 1,
+            "label": "Eaton"
+          },
+          {
+            "source": "1513_中興電",
+            "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "hop": 1,
+            "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+          },
+          {
+            "source": "重電與綠能儲能",
+            "target": "1519_華城",
+            "hop": 2,
+            "label": "1519_華城"
+          },
+          {
+            "source": "重電與綠能儲能",
+            "target": "1513_中興電",
+            "hop": 2,
+            "label": "1513_中興電"
+          },
+          {
+            "source": "重電與綠能儲能",
+            "target": "GE_Vernova",
+            "hop": 2,
+            "label": "GE Vernova"
+          },
+          {
+            "source": "重電與綠能儲能",
+            "target": "Eaton",
+            "hop": 2,
+            "label": "Eaton"
+          },
+          {
+            "source": "重電與綠能儲能",
+            "target": "重電與綠能儲能",
+            "hop": 2,
+            "label": "重電與綠能儲能"
+          },
+          {
+            "source": "GE_Vernova",
+            "target": "重電與綠能儲能",
+            "hop": 2,
+            "label": "重電與綠能儲能"
+          },
+          {
+            "source": "GE_Vernova",
+            "target": "1519_華城",
+            "hop": 2,
+            "label": "1519_華城"
+          },
+          {
+            "source": "GE_Vernova",
+            "target": "1513_中興電",
+            "hop": 2,
+            "label": "1513_中興電"
+          },
+          {
+            "source": "GE_Vernova",
+            "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "hop": 2,
+            "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+          },
+          {
+            "source": "GE_Vernova",
+            "target": "GE_Vernova",
+            "hop": 2,
+            "label": "GE Vernova"
+          },
+          {
+            "source": "Eaton",
+            "target": "重電與綠能儲能",
+            "hop": 2,
+            "label": "重電與綠能儲能"
+          },
+          {
+            "source": "Eaton",
+            "target": "1519_華城",
+            "hop": 2,
+            "label": "1519_華城"
+          },
+          {
+            "source": "Eaton",
+            "target": "1513_中興電",
+            "hop": 2,
+            "label": "1513_中興電"
+          },
+          {
+            "source": "Eaton",
+            "target": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "hop": 2,
+            "label": "2026-12-11_美國AIDC變壓器長約與台電強韌電網"
+          },
+          {
+            "source": "Eaton",
+            "target": "Eaton",
+            "hop": 2,
+            "label": "Eaton"
+          },
+          {
+            "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "target": "GE_Vernova",
+            "hop": 2,
+            "label": "GE Vernova"
+          },
+          {
+            "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "target": "Eaton",
+            "hop": 2,
+            "label": "Eaton"
+          },
+          {
+            "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "target": "重電與綠能儲能",
+            "hop": 2,
+            "label": "重電與綠能儲能"
+          },
+          {
+            "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "target": "1519_華城",
+            "hop": 2,
+            "label": "1519_華城"
+          },
+          {
+            "source": "2026-12-11_美國AIDC變壓器長約與台電強韌電網",
+            "target": "1513_中興電",
+            "hop": 2,
+            "label": "1513_中興電"
+          }
+        ]
+      },
+      "reasoning_report_md": "# 1513 中興電 — 跨市場供應鏈 5 日預測推理報告\n- **預測基準日**：`2026-12-17` (採用最新收盤日 `2026-12-17` 股價 `137.00`)\n- **所屬供應鏈**：[[重電與綠能儲能]] ｜ **核心預測**：`NEUTRAL` (`-0.38%` / 信心度 `62%`)\n\n### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)\n- **因果傳導路徑**：[[AI Data Center Buildout]] 電力基礎設施瓶頸與核能政策驅動 ──► [[GE Vernova]] / [[Eaton]] 訂單能見度提升與內部人買入訊號 ──► [[重電與綠能儲能]] 產業資本支出高峰確認 ──► [[1513_中興電]] 高壓開關與配電設備需求受惠\n- **1-Hop 關聯節點**：[[重電與綠能儲能]], [[GE_Vernova]], [[Eaton]], [[2026-12-11_美國AIDC變壓器長約與台電強韌電網]]\n- **2-Hop 擴散節點**：[[1519_華城]]\n- **量化特徵**：事件衝擊 `+2.80` ｜ 傳導權重 `0.65` ｜ 矛盾度 `0.35` ｜ 衰減常數 `20 天`\n\n### 2. 三維度 15 維數據診斷與 SHAP 歸因\n- **基本面 (4維)**：月營收 YoY `+8.36%`、MoM `-4.05%`、連增月數 `9`、估值分位 `0.03`\n- **法人籌碼 (5維)**：外資佔量比 `+0.0000`、投信佔量比 `+0.0000`、自營商 `+0.0000`、外資連買賣 `0` 天、三法人同向度 `+0.00`\n- **技術面 (6維)**：5MA 乖離 `+2.01%`、20MA 乖離 `+0.20%`、60MA 乖離 `-8.99%`、14日 RSI `46.6`、MACD 斜率 `+0.1712`、量比 `0.73` / 14日 ATR `3.75%`\n\n**SHAP 核心貢獻排行**：\n- **事件影響衰減週期** (`20.0`): SHAP 貢獻 `+0.6104`\n- **月營收年增率 YoY (%)** (`8.3631`): SHAP 貢獻 `+0.4070`\n- **月營收月增率 MoM (%)** (`-4.0466`): SHAP 貢獻 `-0.3869`\n- **跨市場事件衝擊強度** (`2.8`): SHAP 貢獻 `-0.3636`\n- **投信買賣超佔量比** (`0.0`): SHAP 貢獻 `+0.2048`\n\n### 3. 多空風險提示\n需留意市場對 AI 建設放緩的敘事雜音，以及 GE Vernova 股價距高點仍有落差所反映的短期情緒波動，可能導致供應鏈傳導效應出現暫時性延遲或估值修正。\n",
+      "historical_accuracy": {
+        "samples": 209,
+        "dir_acc_pct": 47.1,
+        "bull_dir_acc_pct": 40.9,
+        "bear_dir_acc_pct": 51.7,
+        "rmse": 5.51,
+        "mae": 4.25
+      }
+    }
+  ]
+}
