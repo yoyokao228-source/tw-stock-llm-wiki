@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 13:46:09 CST",
-  "base_date": "2026-12-17",
+  "updated_at": "2026-12-15 20:07:44 CST",
+  "base_date": "2026-12-15",
   "tickers": {
     "2330": {
       "root": "2330_台積電",
@@ -342,11 +342,11 @@
       ],
       "hop2_nodes": [
         "3017_奇鋐",
-        "Broadcom",
         "先進製程與CoWoS封裝",
         "邊緣AI與機器人",
         "2330_台積電",
-        "3711_日月光投控"
+        "3711_日月光投控",
+        "2395_研華"
       ],
       "edges": [
         {
@@ -414,12 +414,6 @@
           "target": "AI伺服器與散熱",
           "hop": 2,
           "label": "AI伺服器與散熱"
-        },
-        {
-          "source": "AI伺服器與散熱",
-          "target": "Broadcom",
-          "hop": 2,
-          "label": "Broadcom"
         },
         {
           "source": "NVIDIA",
@@ -492,6 +486,12 @@
           "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
           "hop": 2,
           "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
         }
       ]
     },
@@ -506,11 +506,11 @@
       ],
       "hop2_nodes": [
         "2317_鴻海",
-        "Broadcom",
         "先進製程與CoWoS封裝",
         "邊緣AI與機器人",
         "2330_台積電",
-        "3711_日月光投控"
+        "3711_日月光投控",
+        "2395_研華"
       ],
       "edges": [
         {
@@ -578,12 +578,6 @@
           "target": "AI伺服器與散熱",
           "hop": 2,
           "label": "AI伺服器與散熱"
-        },
-        {
-          "source": "AI伺服器與散熱",
-          "target": "Broadcom",
-          "hop": 2,
-          "label": "Broadcom"
         },
         {
           "source": "NVIDIA",
@@ -656,6 +650,12 @@
           "target": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地",
           "hop": 2,
           "label": "2026-12-12_NVIDIA_GROOT機器人與邊緣AI落地"
+        },
+        {
+          "source": "NVIDIA",
+          "target": "NVIDIA",
+          "hop": 2,
+          "label": "NVIDIA"
         }
       ]
     },

@@ -21,7 +21,9 @@ import xgboost as xgb
 from src.config import (
     ALL_19_FEATURE_NAMES,
     FINANCIAL_FEATURE_NAMES,
+    HORIZON_METADATA,
     INDUSTRY_MODEL_PROFILES,
+    MULTI_HORIZON_DAYS,
     OUTPUTS_DIR,
     PREDICTION_HORIZON_DAYS,
     SUPPLY_CHAIN_TARGETS,
@@ -69,6 +71,13 @@ def apply_time_decay(event_features: Dict[str, Any], delta_days: float = 0.0) ->
         "contradiction_index": round(contra, 4),
         "decay_horizon_days": float(tau),
     }
+
+
+def compute_horizon_decay_factor(tau: float, horizon_days: int) -> float:
+    """計算事件在未來 H 個交易日視窗內的平均時間衰減存活權重 (1/H) * Σ exp(-t/τ)"""
+    h = max(1, int(horizon_days))
+    t_scale = max(1.0, float(tau))
+    return float(sum(math.exp(-float(t) / t_scale) for t in range(h)) / float(h))
 
 
 def compute_causal_rolling_zscore(
@@ -224,66 +233,103 @@ class HybridStockPredictor:
         hist_z = pd.concat([seq_z.iloc[:-1].set_axis(hist_raw.index[:-1]), seq_z.iloc[[-1]].set_axis([hist_raw.index[-1]])], axis=0)
         X_infer_z = seq_z.iloc[[-1]].reset_index(drop=True)
 
-        # 嚴格剔除離 base_date 不足 horizon_days 的尾部資料以免 target_return 發生未來函數洩漏
-        valid_mask = fin_dataset["target_return_5d_pct"].notna()
-        valid_dates = fin_dataset.index[valid_mask]
-        cutoff_idx = max(0, len(valid_dates) - self.horizon_days)
-        train_idx = valid_dates[:cutoff_idx] if cutoff_idx >= 30 else valid_dates
-
-        X_train = hist_z.loc[train_idx, ALL_19_FEATURE_NAMES]
-        y_raw = fin_dataset.loc[train_idx, "target_return_5d_pct"]
-        t_clip = float(prof["target_clip"])
-        y_clipped = y_raw.clip(-t_clip, t_clip)
-        y_debiased = y_clipped - float(y_clipped.mean())
-        recent_regime_bias = float(y_raw.tail(20).mean()) * 0.5 if len(y_raw) >= 20 else 0.0
-
-        xgb_model, lgb_model, xgb_w, lgb_w = self._fit_hybrid_models(
-            X_train, y_debiased, chain_id=target.chain_id
-        )
-
-        raw_xgb = float(xgb_model.predict(X_infer_z)[0])
-        raw_lgb = float(lgb_model.predict(X_infer_z)[0])
-        ml_pred = (xgb_w * raw_xgb + lgb_w * raw_lgb) + recent_regime_bias
-
-        # 融合 LLM 跨市場事件非線性修正項（對高權重、低矛盾度事件給予方向校准）
-        ev_tilt = (
+        # 針對多週期 (1日 / 3日 / 5日 / 兩週 10日 / 一個月 20日) 分別進行防未來洩漏訓練、預測與 SHAP 歸因
+        ev_tilt_base = (
             decayed_ev["event_impact_score"]
             * decayed_ev["supply_chain_weight"]
             * (1.0 - 0.5 * decayed_ev["contradiction_index"])
             * 0.45
         )
-        final_pred = float(np.clip(0.80 * ml_pred + 0.20 * ev_tilt, -18.0, 18.0))
+        horizon_predictions: Dict[str, Dict[str, Any]] = {}
 
-        # 多空方向與信心分數校準
-        if final_pred >= 0.8:
-            direction = "BULLISH"
-        elif final_pred <= -0.8:
-            direction = "BEARISH"
-        else:
-            direction = "NEUTRAL"
+        for h in MULTI_HORIZON_DAYS:
+            h_meta = HORIZON_METADATA[h]
+            h_key = str(h_meta["key"])
+            clip_scale = float(h_meta["clip_scale"])
+            dir_thresh = float(h_meta["dir_threshold"])
+            target_col = f"target_return_{h}d_pct"
 
-        model_agreement = 1.0 - min(1.0, abs(raw_xgb - raw_lgb) / 6.0)
-        magnitude_conf = min(0.32, abs(final_pred) / 15.0)
-        contradiction_penalty = decayed_ev["contradiction_index"] * 0.18
-        confidence = float(np.clip(0.55 + magnitude_conf + 0.12 * model_agreement - contradiction_penalty, 0.48, 0.94))
+            if target_col in fin_dataset.columns:
+                target_series = fin_dataset[target_col]
+            else:
+                target_series = (fin_dataset["Close"].shift(-h) / fin_dataset["Close"] - 1.0) * 100.0
 
-        # SHAP 可解釋性分析 (TreeExplainer on XGBRegressor)
-        explainer = shap.TreeExplainer(xgb_model)
-        shap_vals = explainer.shap_values(X_infer_z)
-        sv = np.asarray(shap_vals).reshape(-1)
-        shap_records = []
-        for fname, val, s_val in zip(ALL_19_FEATURE_NAMES, X_infer_raw.iloc[0].values, sv):
-            shap_records.append(
-                {
-                    "feature": fname,
-                    "label": FEATURE_LABELS_ZH.get(fname, fname),
-                    "value": round(float(val), 4),
-                    "shap_value": round(float(s_val), 4),
-                    "direction": "positive" if s_val >= 0 else "negative",
-                }
+            # 嚴格剔除離 base_date 不足 h 個交易日的尾部資料以免 target_return 發生未來函數洩漏
+            valid_mask = target_series.notna()
+            valid_dates = fin_dataset.index[valid_mask]
+            cutoff_idx = max(0, len(valid_dates) - h)
+            train_idx = valid_dates[:cutoff_idx] if cutoff_idx >= 30 else valid_dates
+
+            X_train = hist_z.loc[train_idx, ALL_19_FEATURE_NAMES]
+            y_raw = target_series.loc[train_idx]
+            t_clip = float(prof["target_clip"]) * clip_scale
+            y_clipped = y_raw.clip(-t_clip, t_clip)
+            y_debiased = y_clipped - float(y_clipped.mean())
+            recent_regime_bias = float(y_raw.tail(20).mean()) * 0.5 if len(y_raw) >= 20 else 0.0
+
+            xgb_model, lgb_model, xgb_w, lgb_w = self._fit_hybrid_models(
+                X_train, y_debiased, chain_id=target.chain_id
             )
-        shap_records.sort(key=lambda x: abs(x["shap_value"]), reverse=True)
-        shap_top = shap_records[:8]
+
+            raw_xgb = float(xgb_model.predict(X_infer_z)[0])
+            raw_lgb = float(lgb_model.predict(X_infer_z)[0])
+            ml_pred = (xgb_w * raw_xgb + lgb_w * raw_lgb) + recent_regime_bias
+
+            # 結合時間衰減與預測窗長對事件的平方根放大因子
+            decay_factor = compute_horizon_decay_factor(decayed_ev["decay_horizon_days"], h)
+            ev_tilt_h = ev_tilt_base * decay_factor * math.sqrt(float(h) / 5.0)
+            final_pred_h = float(np.clip(0.80 * ml_pred + 0.20 * ev_tilt_h, -18.0 * clip_scale, 18.0 * clip_scale))
+
+            if final_pred_h >= dir_thresh:
+                direction_h = "BULLISH"
+            elif final_pred_h <= -dir_thresh:
+                direction_h = "BEARISH"
+            else:
+                direction_h = "NEUTRAL"
+
+            model_agreement = 1.0 - min(1.0, abs(raw_xgb - raw_lgb) / (6.0 * clip_scale))
+            magnitude_conf = min(0.32, abs(final_pred_h) / (15.0 * clip_scale))
+            contradiction_penalty = decayed_ev["contradiction_index"] * 0.18
+            confidence_h = float(np.clip(0.55 + magnitude_conf + 0.12 * model_agreement - contradiction_penalty, 0.48, 0.94))
+
+            # SHAP 可解釋性分析 (TreeExplainer on XGBRegressor)
+            explainer = shap.TreeExplainer(xgb_model)
+            shap_vals = explainer.shap_values(X_infer_z)
+            sv = np.asarray(shap_vals).reshape(-1)
+            shap_records_h = []
+            for fname, val, s_val in zip(ALL_19_FEATURE_NAMES, X_infer_raw.iloc[0].values, sv):
+                shap_records_h.append(
+                    {
+                        "feature": fname,
+                        "label": FEATURE_LABELS_ZH.get(fname, fname),
+                        "value": round(float(val), 4),
+                        "shap_value": round(float(s_val), 4),
+                        "direction": "positive" if s_val >= 0 else "negative",
+                    }
+                )
+            shap_records_h.sort(key=lambda x: abs(x["shap_value"]), reverse=True)
+            shap_top_h = shap_records_h[:8]
+
+            horizon_predictions[h_key] = {
+                "horizon_days": h,
+                "key": h_key,
+                "label": h_meta["label"],
+                "short_label": h_meta["short_label"],
+                "predicted_return_pct": round(final_pred_h, 2),
+                "predicted_direction": direction_h,
+                "confidence_score": round(confidence_h, 2),
+                "effective_event_decay": round(decay_factor, 4),
+                "effective_event_impact": round(float(decayed_ev["event_impact_score"] * decay_factor), 2),
+                "shap_top_features": shap_top_h,
+            }
+
+        # 向後相容：預設頂層欄位維持 5d 主週期
+        primary_h_key = HORIZON_METADATA.get(self.horizon_days, HORIZON_METADATA[5])["key"]
+        primary_res = horizon_predictions[primary_h_key]
+        final_pred = float(primary_res["predicted_return_pct"])
+        direction = str(primary_res["predicted_direction"])
+        confidence = float(primary_res["confidence_score"])
+        shap_top = list(primary_res["shap_top_features"])
 
         reasoning_md = self._build_reasoning_markdown(
             target=target,
@@ -300,6 +346,7 @@ class HybridStockPredictor:
             confidence=confidence,
             shap_top=shap_top,
             wiki_context=wiki_context,
+            horizon_predictions=horizon_predictions,
         )
 
         return {
@@ -311,10 +358,11 @@ class HybridStockPredictor:
             "base_date": base_date,
             "latest_trade_date": meta.get("latest_trade_date", base_date),
             "latest_close": round(float(fin_dataset.iloc[-1]["Close"]), 2),
-            "horizon_days": self.horizon_days,
+            "horizon_days": primary_res["horizon_days"],
             "predicted_return_pct": round(final_pred, 2),
             "predicted_direction": direction,
             "confidence_score": round(confidence, 2),
+            "horizon_predictions": horizon_predictions,
             "llm_quantized_features": {
                 "event_impact_score": round(float(decayed_ev["event_impact_score"]), 2),
                 "supply_chain_weight": round(float(decayed_ev["supply_chain_weight"]), 2),
@@ -343,6 +391,7 @@ class HybridStockPredictor:
         confidence: float,
         shap_top: List[Dict[str, Any]],
         wiki_context: Optional[Dict[str, Any]],
+        horizon_predictions: Optional[Dict[str, Dict[str, Any]]] = None,
     ) -> str:
         chain_summary = raw_ev.get("causal_chain_summary") or (
             f"[[{target.us_leaders[0]}]] 動態 ──► [[{target.chain_name}]] ──► [[{target.ticker}_{target.company_name}]]"
@@ -360,10 +409,37 @@ class HybridStockPredictor:
             for item in shap_top[:5]
         )
 
-        return f"""# {target.ticker} {target.company_name} — 跨市場供應鏈 5 日預測推理報告
-- **預測基準日**：`{base_date}` (採用最新收盤日 `{latest_trade_date}` 股價 `{latest_close:.2f}`)
-- **所屬供應鏈**：[[{target.chain_name}]] ｜ **核心預測**：`{direction}` (`{pred_return:+.2f}%` / 信心度 `{confidence:.0%}`)
+        horizon_table_md = ""
+        if horizon_predictions:
+            h_rows = []
+            for h in MULTI_HORIZON_DAYS:
+                hk = HORIZON_METADATA[h]["key"]
+                hp = horizon_predictions.get(hk)
+                if not hp:
+                    continue
+                top_driver = hp["shap_top_features"][0] if hp.get("shap_top_features") else None
+                drv_str = (
+                    f"{top_driver['label']} (`{top_driver['shap_value']:+.3f}`)"
+                    if top_driver
+                    else "-"
+                )
+                h_rows.append(
+                    f"| {hp['label']} | `{hp['predicted_return_pct']:+.2f}%` | **{hp['predicted_direction']}** | "
+                    f"{hp['confidence_score']:.0%} | {hp['effective_event_impact']:+.2f} (`×{hp['effective_event_decay']:.2f}`) | {drv_str} |"
+                )
+            if h_rows:
+                horizon_table_md = (
+                    "\n### 0. 多週期預測期限結構 (1日 / 3日 / 5日 / 兩週 / 一個月)\n"
+                    "| 預測週期 | 預期報酬 | 多空方向 | 信心度 | 衰減後事件衝擊 | 首要 SHAP 驅動因子 |\n"
+                    "| :--- | ---: | :---: | ---: | ---: | :--- |\n"
+                    + "\n".join(h_rows)
+                    + "\n"
+                )
 
+        return f"""# {target.ticker} {target.company_name} — 跨市場供應鏈多週期預測推理報告
+- **預測基準日**：`{base_date}` (採用最新收盤日 `{latest_trade_date}` 股價 `{latest_close:.2f}`)
+- **所屬供應鏈**：[[{target.chain_name}]] ｜ **5日核心基準預測**：`{direction}` (`{pred_return:+.2f}%` / 信心度 `{confidence:.0%}`)
+{horizon_table_md}
 ### 1. 事件因果鏈摘要 (2-Hop Wiki 圖譜)
 - **因果傳導路徑**：{chain_summary}
 - **1-Hop 關聯節點**：{hop1}
@@ -375,7 +451,7 @@ class HybridStockPredictor:
 - **法人籌碼 (5維)**：外資佔量比 `{fin_vec['chip_foreign_net_vol_ratio']:+.4f}`、投信佔量比 `{fin_vec['chip_trust_net_vol_ratio']:+.4f}`、自營商 `{fin_vec['chip_dealer_net_vol_ratio']:+.4f}`、外資連買賣 `{int(fin_vec['chip_foreign_streak_days'])}` 天、三法人同向度 `{fin_vec['chip_institutional_alignment']:+.2f}`
 - **技術面 (6維)**：5MA 乖離 `{fin_vec['tech_bias_5ma_pct']:+.2f}%`、20MA 乖離 `{fin_vec['tech_bias_20ma_pct']:+.2f}%`、60MA 乖離 `{fin_vec['tech_bias_60ma_pct']:+.2f}%`、14日 RSI `{fin_vec['tech_rsi_14']:.1f}`、MACD 斜率 `{fin_vec['tech_macd_hist_slope']:+.4f}`、量比 `{raw_vol_ratio:.2f}` / 14日 ATR `{raw_atr_pct:.2f}%`
 
-**SHAP 核心貢獻排行**：
+**SHAP 核心貢獻排行 (5日基準)**：
 {shap_lines}
 
 ### 3. 多空風險提示
@@ -390,7 +466,9 @@ def save_predictions_bundle(predictions: List[Dict[str, Any]], base_date: str) -
         "generated_at": datetime.now(TW_TZ).strftime("%Y-%m-%d %H:%M:%S CST"),
         "base_date": base_date,
         "horizon_days": PREDICTION_HORIZON_DAYS,
-        "model": "Hybrid XGBoost (0.65) + LightGBM (0.35) + LangGraph 2-Hop Wiki Causal Features",
+        "horizons": MULTI_HORIZON_DAYS,
+        "horizon_labels": {v["key"]: v["label"] for v in HORIZON_METADATA.values()},
+        "model": "Hybrid XGBoost + LightGBM Industry Profiles + Multi-Horizon (1d/3d/5d/10d/20d) + LangGraph 2-Hop Wiki",
         "predictions": predictions,
     }
     latest_path = OUTPUTS_DIR / "latest_predictions.json"

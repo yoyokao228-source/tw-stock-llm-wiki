@@ -26,8 +26,57 @@ DAILY_CUTOFF_HOUR = 8
 DAILY_CUTOFF_MINUTE = 30
 DAILY_CUTOFF_SECOND = 0
 
-# 預設預測區間 (N=5 個交易日)
+# 預設預測區間 (N=5 個交易日) 與多週期設定 (1日 / 3日 / 5日 / 兩週10日 / 一個月20日)
 PREDICTION_HORIZON_DAYS = 5
+MULTI_HORIZON_DAYS: List[int] = [1, 3, 5, 10, 20]
+HORIZON_KEYS: List[str] = ["1d", "3d", "5d", "10d", "20d"]
+HORIZON_METADATA: Dict[int, Dict[str, Any]] = {
+    1: {
+        "key": "1d",
+        "days": 1,
+        "label": "1日 (隔日)",
+        "short_label": "1日",
+        "dir_threshold": 0.35,
+        "clip_scale": 0.45,
+        "purge_calendar_days": 3,
+    },
+    3: {
+        "key": "3d",
+        "days": 3,
+        "label": "3日 (短線)",
+        "short_label": "3日",
+        "dir_threshold": 0.60,
+        "clip_scale": 0.75,
+        "purge_calendar_days": 5,
+    },
+    5: {
+        "key": "5d",
+        "days": 5,
+        "label": "5日 (一週)",
+        "short_label": "5日",
+        "dir_threshold": 0.80,
+        "clip_scale": 1.00,
+        "purge_calendar_days": 8,
+    },
+    10: {
+        "key": "10d",
+        "days": 10,
+        "label": "兩週 (10日)",
+        "short_label": "兩週",
+        "dir_threshold": 1.20,
+        "clip_scale": 1.40,
+        "purge_calendar_days": 16,
+    },
+    20: {
+        "key": "20d",
+        "days": 20,
+        "label": "一個月 (20日)",
+        "short_label": "一個月",
+        "dir_threshold": 1.80,
+        "clip_scale": 1.95,
+        "purge_calendar_days": 31,
+    },
+}
 
 # API 環境變數設定 (皆支援無金鑰優雅降級)
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()

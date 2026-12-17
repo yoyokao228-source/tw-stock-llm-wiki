@@ -166,19 +166,26 @@ def node_export_outputs(state: PipelineState) -> PipelineState:
 
     latest_json = save_predictions_bundle(predictions, base_date)
 
-    # 彙整綜合 Markdown 日報至 outputs/latest_report.md
+    # 彙整綜合 Markdown 日報至 outputs/latest_report.md (含多週期 1日/3日/5日/兩週/一個月 預測對照)
+    def _fmt_h(pred_obj: Dict[str, Any], h_key: str) -> str:
+        hp = pred_obj.get("horizon_predictions", {}).get(h_key)
+        if not hp:
+            return f"`{pred_obj.get('predicted_return_pct', 0.0):+.2f}%`" if h_key == "5d" else "-"
+        return f"`{hp['predicted_return_pct']:+.2f}%` ({hp['predicted_direction'][:4]})"
+
     summary_rows = [
         f"| {p['ticker']} {p['company_name']} | {p['chain_name']} | {p['latest_close']:.2f} | "
-        f"`{p['predicted_return_pct']:+.2f}%` | **{p['predicted_direction']}** | {p['confidence_score']:.0%} | "
-        f"{p['llm_quantized_features']['event_impact_score']:+.2f} | {p['llm_quantized_features']['contradiction_index']:.2f} |"
+        f"{_fmt_h(p, '1d')} | {_fmt_h(p, '3d')} | {_fmt_h(p, '5d')} | {_fmt_h(p, '10d')} | {_fmt_h(p, '20d')} | "
+        f"{p['confidence_score']:.0%} | {p['llm_quantized_features']['event_impact_score']:+.2f} |"
         for p in sorted(predictions, key=lambda x: x["predicted_return_pct"], reverse=True)
     ]
     report_md = (
-        f"# 跨市場供應鏈事件推理與 5 日股價預測日報 ({base_date})\n\n"
+        f"# 跨市場供應鏈事件推理與多週期股價預測日報 ({base_date})\n\n"
         f"- **截止對齊時間**：`{state.get('cutoff_cst')}`\n"
+        f"- **預測週期**：1日 / 3日 / 5日 / 兩週 (10日) / 一個月 (20日)\n"
         f"- **Wiki 更新節點數**：`{len(state.get('wiki_compile_result', {}).get('updated_files', []))}`\n\n"
-        f"| 標的 | 供應鏈 | 最新收盤 | 5日預測報酬 | 方向 | 信心度 | 事件衝擊 | 矛盾度 |\n"
-        f"| :--- | :--- | ---: | ---: | :---: | ---: | ---: | ---: |\n"
+        f"| 標的 | 供應鏈 | 收盤價 | 1日 | 3日 | 5日 | 兩週 (10日) | 一個月 (20日) | 信心度 | 事件衝擊 |\n"
+        f"| :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n"
         + "\n".join(summary_rows)
         + "\n\n---\n\n"
         + "\n\n---\n\n".join(p["reasoning_report_md"] for p in predictions)

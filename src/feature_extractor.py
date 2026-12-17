@@ -42,6 +42,7 @@ import yfinance as yf  # noqa: E402
 from src.config import (
     FINANCIAL_FEATURE_NAMES,
     FINMIND_TOKEN,
+    MULTI_HORIZON_DAYS,
     OUTPUTS_DIR,
     PREDICTION_HORIZON_DAYS,
     SUPPLY_CHAIN_TARGETS,
@@ -508,8 +509,17 @@ class FinancialFeatureExtractor:
         tech_df["raw_vol_ratio_5d"] = vol_ratio
         tech_df["raw_atr_14_pct"] = atr_pct
 
-        # 未來 N=5 日累積報酬率 (百分比) 與收盤價
-        fwd_ret_pct = (close.shift(-horizon_days) / close - 1.0) * 100.0
+        # 未來多週期累積報酬率 (1日, 3日, 5日, 兩週10日, 一個月20日，百分比)
+        target_cols: Dict[str, pd.Series] = {
+            f"target_return_{h}d_pct": (close.shift(-h) / close - 1.0) * 100.0
+            for h in MULTI_HORIZON_DAYS
+        }
+        if f"target_return_{horizon_days}d_pct" not in target_cols:
+            target_cols[f"target_return_{horizon_days}d_pct"] = (
+                close.shift(-horizon_days) / close - 1.0
+            ) * 100.0
+        if "target_return_5d_pct" not in target_cols:
+            target_cols["target_return_5d_pct"] = (close.shift(-5) / close - 1.0) * 100.0
 
         combined = pd.concat(
             [
@@ -532,7 +542,7 @@ class FinancialFeatureExtractor:
                     ]
                 ],
                 tech_df,
-                pd.DataFrame({"target_return_5d_pct": fwd_ret_pct}, index=dates),
+                pd.DataFrame(target_cols, index=dates),
             ],
             axis=1,
         )

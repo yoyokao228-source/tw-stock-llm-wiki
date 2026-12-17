@@ -72,9 +72,12 @@
   <div id="view-warroom" class="flex-1 flex overflow-hidden">
     <!-- 左側 10 檔核心標的清單 -->
     <aside class="w-72 sm:w-80 bg-white border-r border-slate-200 flex flex-col shrink-0 overflow-hidden">
-      <div class="p-3 border-b border-slate-100 bg-slate-50/70">
-        <div class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">五大前景供應鏈 × 10 檔核心標的</div>
-        <div class="text-[11px] text-slate-400 mt-0.5" id="wr-meta-subtitle">基準日 N=5 交易日累積報酬預測</div>
+      <div class="p-3 border-b border-slate-100 bg-slate-50/70 space-y-2">
+        <div>
+          <div class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">五大前景供應鏈 × 10 檔核心標的</div>
+          <div class="text-[11px] text-slate-400 mt-0.5" id="wr-meta-subtitle">基準日 N=5 交易日累積報酬預測</div>
+        </div>
+        <div id="wr-sidebar-horizon-bar" class="grid grid-cols-5 gap-1 bg-slate-200/70 p-0.5 rounded-lg"></div>
       </div>
       <div id="wr-stock-list" class="flex-1 overflow-y-auto p-3 space-y-4">
         <div class="text-xs text-slate-400 text-center py-8">載入預測模型結果中...</div>
@@ -163,9 +166,9 @@
 
       <div class="space-y-1.5 pt-1">
         <div class="text-[11px] text-slate-400 font-medium">💡 快捷提問：</div>
-        <button onclick="askPreset('請比較目前 10 檔核心標的中，未來 5 日預測報酬最高與風險矛盾度最高的標的分別是誰？SHAP 關鍵因子為何？')"
+        <button onclick="askPreset('請比較目前 10 檔核心標的在 1日、3日、5日、兩週(10日)與一個月(20日) 多週期下的預測報酬表現，誰的短長線動能最強？SHAP 關鍵因子為何？')"
                 class="w-full text-left px-3 py-2 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-200 text-slate-700 transition">
-          1. 比較 10 檔標的之 5 日預測排名與 SHAP 歸因？
+          1. 比較 10 檔標的在多週期 (1日~1個月) 之預測與 SHAP 歸因？
         </button>
         <button onclick="askPreset('NVIDIA 與 Broadcom 最新動態是如何透過 2-Hop 供應鏈圖譜傳導至 2330 台積電與 3017 奇鋐的？')"
                 class="w-full text-left px-3 py-2 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-200 text-slate-700 transition">
@@ -195,21 +198,65 @@
     const notesCache = {};
     let activeView = "warroom";
     let selectedTicker = "2330";
+    let selectedHorizonKey = "5d";
     let activePath = "AGENTS.md";
     let currentFilter = "";
     let activeEquityWindow = "full_cycle";
+
+    const HORIZON_TABS = [
+      { key: "1d", label: "1日 (隔日)", short: "1日", days: 1 },
+      { key: "3d", label: "3日 (短線)", short: "3日", days: 3 },
+      { key: "5d", label: "5日 (一週)", short: "5日", days: 5 },
+      { key: "10d", label: "兩週 (10日)", short: "兩週", days: 10 },
+      { key: "20d", label: "一個月 (20日)", short: "一個月", days: 20 },
+    ];
+
+    function getActiveHorizonMeta(hKey = selectedHorizonKey) {
+      return HORIZON_TABS.find(h => h.key === hKey) || HORIZON_TABS[2];
+    }
+
+    function getActiveHorizonPred(p, hKey = selectedHorizonKey) {
+      if (p && p.horizon_predictions && p.horizon_predictions[hKey]) {
+        return p.horizon_predictions[hKey];
+      }
+      return p || {};
+    }
+
+    function selectHorizon(key) {
+      selectedHorizonKey = key;
+      renderSidebarHorizonBar();
+      renderWarRoomList();
+      renderWarRoomDetail();
+    }
+
+    function renderSidebarHorizonBar() {
+      const bar = document.getElementById("wr-sidebar-horizon-bar");
+      if (!bar) return;
+      bar.innerHTML = HORIZON_TABS.map(h => {
+        const active = h.key === selectedHorizonKey;
+        return `<button onclick="selectHorizon('${h.key}')"
+                  class="py-1 px-1 rounded-md text-[10px] font-bold transition truncate ${active ? 'bg-white text-blue-700 shadow-sm' : 'text-slate-600 hover:text-slate-900'}">
+                  ${escapeHtml(h.short)}
+                </button>`;
+      }).join("");
+    }
 
     function switchEquityWindow(win) {
       activeEquityWindow = win;
       renderWarRoomDetail();
     }
 
-    function getTickerAccuracy(p) {
-      if (p && p.historical_accuracy) return p.historical_accuracy;
-      if (ablationData && ablationData.ticker_accuracy && p && ablationData.ticker_accuracy[p.ticker]) {
-        return ablationData.ticker_accuracy[p.ticker];
+    function getTickerAccuracy(p, hKey = selectedHorizonKey) {
+      let baseAcc = null;
+      if (p && p.historical_accuracy) baseAcc = p.historical_accuracy;
+      else if (ablationData && ablationData.ticker_accuracy && p && ablationData.ticker_accuracy[p.ticker]) {
+        baseAcc = ablationData.ticker_accuracy[p.ticker];
       }
-      return null;
+      if (!baseAcc) return null;
+      if (baseAcc.horizons && baseAcc.horizons[hKey]) {
+        return baseAcc.horizons[hKey];
+      }
+      return baseAcc;
     }
 
     function escapeHtml(s) {
@@ -293,6 +340,7 @@
       }
       await Promise.all(toFetch.map(([k, u]) => fetchNoteContent(k, u)));
 
+      renderSidebarHorizonBar();
       renderWarRoomList();
       renderWarRoomDetail();
       renderSidebar();
@@ -322,7 +370,8 @@
         listEl.innerHTML = `<div class="text-xs text-slate-400 text-center py-8">尚無 outputs/latest_predictions.json</div>`;
         return;
       }
-      document.getElementById("wr-meta-subtitle").innerText = `基準日 ${predictionsBundle.base_date || ""} · N=${predictionsBundle.horizon_days || 5} 交易日`;
+      const activeH = getActiveHorizonMeta();
+      document.getElementById("wr-meta-subtitle").innerText = `基準日 ${predictionsBundle.base_date || ""} · ${activeH.label}累積報酬`;
 
       const groups = {};
       for (const p of preds) {
@@ -340,10 +389,13 @@
           <div class="space-y-1.5">`;
         for (const p of items) {
           const isSel = p.ticker === selectedTicker;
-          const ret = Number(p.predicted_return_pct || 0);
-          const badgeClass = p.predicted_direction === "BULLISH"
+          const hp = getActiveHorizonPred(p);
+          const ret = Number(hp.predicted_return_pct ?? p.predicted_return_pct ?? 0);
+          const dir = hp.predicted_direction || p.predicted_direction || "NEUTRAL";
+          const conf = Number(hp.confidence_score ?? p.confidence_score ?? 0);
+          const badgeClass = dir === "BULLISH"
             ? "bg-emerald-50 text-emerald-700 border-emerald-200"
-            : p.predicted_direction === "BEARISH"
+            : dir === "BEARISH"
               ? "bg-rose-50 text-rose-700 border-rose-200"
               : "bg-slate-100 text-slate-600 border-slate-200";
           const retColor = ret > 0 ? "text-emerald-600" : ret < 0 ? "text-rose-600" : "text-slate-600";
@@ -356,11 +408,11 @@
                     class="w-full text-left p-2.5 rounded-xl border transition flex items-center justify-between gap-2 ${isSel ? 'bg-blue-50/80 border-blue-400 shadow-sm' : 'bg-white border-slate-200 hover:border-blue-300 hover:bg-slate-50'}">
               <div class="min-w-0">
                 <div class="text-xs font-bold text-slate-900 truncate flex items-center">${escapeHtml(p.ticker)} ${escapeHtml(p.company_name)}${accBadge}</div>
-                <div class="text-[10px] text-slate-400 mt-0.5">收盤 ${p.latest_close} · 信心 ${(Number(p.confidence_score || 0) * 100).toFixed(0)}%</div>
+                <div class="text-[10px] text-slate-400 mt-0.5">收盤 ${p.latest_close} · 信心 ${(conf * 100).toFixed(0)}%</div>
               </div>
               <div class="text-right shrink-0">
                 <div class="text-xs font-extrabold font-mono ${retColor}">${ret >= 0 ? "+" : ""}${ret.toFixed(2)}%</div>
-                <span class="inline-block mt-0.5 px-1.5 py-0.2 rounded text-[9px] font-bold border ${badgeClass}">${p.predicted_direction}</span>
+                <span class="inline-block mt-0.5 px-1.5 py-0.2 rounded text-[9px] font-bold border ${badgeClass}">${dir}</span>
               </div>
             </button>`;
         }
@@ -383,13 +435,17 @@
         return;
       }
 
+      const activeH = getActiveHorizonMeta();
+      const activePred = getActiveHorizonPred(p);
       const q = p.llm_quantized_features || {};
       const fin = p.financial_snapshot || {};
-      const ret = Number(p.predicted_return_pct || 0);
+      const ret = Number(activePred.predicted_return_pct ?? p.predicted_return_pct ?? 0);
+      const dirVal = activePred.predicted_direction || p.predicted_direction || "NEUTRAL";
+      const confVal = Number(activePred.confidence_score ?? p.confidence_score ?? 0);
       const retColor = ret > 0 ? "text-emerald-600" : ret < 0 ? "text-rose-600" : "text-slate-700";
-      const dirBadge = p.predicted_direction === "BULLISH"
+      const dirBadge = dirVal === "BULLISH"
         ? "bg-emerald-100 text-emerald-800 border-emerald-200"
-        : p.predicted_direction === "BEARISH"
+        : dirVal === "BEARISH"
           ? "bg-rose-100 text-rose-800 border-rose-200"
           : "bg-slate-100 text-slate-700 border-slate-200";
 
@@ -400,8 +456,91 @@
       const contra = Number(q.contradiction_index || 0);
       const tau = Number(q.decay_horizon_days || 7);
 
-      // SHAP 貢獻條圖
-      const shaps = p.shap_top_features || [];
+      // 多週期預測期限結構卡片 + 軌跡 SVG (0日 -> 1日 -> 3日 -> 5日 -> 兩週 -> 一個月)
+      const horizonCardsHtml = HORIZON_TABS.map(h => {
+        const hp = getActiveHorizonPred(p, h.key);
+        const hRet = Number(hp.predicted_return_pct ?? p.predicted_return_pct ?? 0);
+        const hDir = hp.predicted_direction || p.predicted_direction || "NEUTRAL";
+        const hConf = Number(hp.confidence_score ?? p.confidence_score ?? 0);
+        const hEffImp = hp.effective_event_impact !== undefined ? Number(hp.effective_event_impact) : imp;
+        const accH = getTickerAccuracy(p, h.key);
+        const isAct = h.key === selectedHorizonKey;
+        const hDirClass = hDir === "BULLISH"
+          ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+          : hDir === "BEARISH"
+            ? "bg-rose-50 text-rose-700 border-rose-200"
+            : "bg-slate-100 text-slate-600 border-slate-200";
+        return `
+          <button onclick="selectHorizon('${h.key}')"
+                  class="text-left p-3 rounded-xl border transition ${isAct ? 'bg-blue-50/80 border-blue-500 ring-1 ring-blue-300 shadow-sm' : 'bg-slate-50/70 border-slate-200 hover:border-blue-300 hover:bg-white'}">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-xs font-bold text-slate-800">${escapeHtml(h.label)}</span>
+              <span class="px-1.5 py-0.2 rounded text-[9px] font-bold border ${hDirClass}">${hDir}</span>
+            </div>
+            <div class="text-lg font-black font-mono mt-1 ${hRet > 0 ? 'text-emerald-600' : hRet < 0 ? 'text-rose-600' : 'text-slate-700'}">
+              ${hRet >= 0 ? "+" : ""}${hRet.toFixed(2)}%
+            </div>
+            <div class="text-[10px] text-slate-500 font-mono mt-1 space-y-0.5">
+              <div>信心 ${(hConf * 100).toFixed(0)}% · 衝擊 ${hEffImp >= 0 ? "+" : ""}${hEffImp.toFixed(2)}</div>
+              ${accH ? `<div>歷史準確 ${Number(accH.dir_acc_pct).toFixed(1)}%</div>` : ""}
+            </div>
+          </button>`;
+      }).join("");
+
+      const trajPoints = [
+        { label: "基準日(0d)", val: 0.0, key: "" },
+        ...HORIZON_TABS.map(h => {
+          const hp = getActiveHorizonPred(p, h.key);
+          return {
+            label: h.short,
+            val: Number(hp.predicted_return_pct ?? p.predicted_return_pct ?? 0),
+            key: h.key,
+          };
+        }),
+      ];
+      const tVals = trajPoints.map(pt => pt.val);
+      const tMin = Math.min(-1.5, ...tVals) * 1.18;
+      const tMax = Math.max(1.5, ...tVals) * 1.18;
+      const TW = 720, TH = 155, tpL = 46, tpR = 26, tpT = 20, tpB = 26;
+      const tPlotW = TW - tpL - tpR, tPlotH = TH - tpT - tpB;
+      const txAt = (i) => tpL + (i / Math.max(1, trajPoints.length - 1)) * tPlotW;
+      const tyAt = (v) => tpT + ((tMax - v) / Math.max(0.01, tMax - tMin)) * tPlotH;
+      const zeroY = tyAt(0);
+      const trajPoly = trajPoints.map((pt, i) => `${txAt(i).toFixed(1)},${tyAt(pt.val).toFixed(1)}`).join(" ");
+      const trajDotsSvg = trajPoints.map((pt, i) => {
+        const cx = txAt(i);
+        const cy = tyAt(pt.val);
+        const isSelPt = pt.key === selectedHorizonKey;
+        const dotColor = pt.key === "" ? "#64748b" : (pt.val >= 0 ? "#059669" : "#e11d48");
+        const lblY = pt.val >= 0 ? Math.max(12, cy - 8) : Math.min(TH - 14, cy + 13);
+        return `
+          <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${isSelPt ? 5.5 : 3.8}" fill="${dotColor}" stroke="#ffffff" stroke-width="1.5" />
+          ${isSelPt ? `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="8" fill="none" stroke="#2563eb" stroke-width="1.5" />` : ""}
+          <text x="${cx.toFixed(1)}" y="${lblY.toFixed(1)}" text-anchor="middle" font-size="10" font-weight="bold" font-family="monospace" fill="${dotColor}">${pt.val >= 0 ? "+" : ""}${pt.val.toFixed(2)}%</text>
+          <text x="${cx.toFixed(1)}" y="${TH - 6}" text-anchor="middle" font-size="10" font-family="sans-serif" fill="${isSelPt ? '#1d4ed8' : '#64748b'}" font-weight="${isSelPt ? 'bold' : 'normal'}">${escapeHtml(pt.label)}</text>`;
+      }).join("");
+
+      const multiHorizonSectionHtml = `
+        <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-4">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div>
+              <h3 class="font-bold text-slate-900 text-sm">📈 多週期預測期限結構（1日 → 3日 → 5日 → 兩週 10日 → 一個月 20日）</h3>
+              <p class="text-[11px] text-slate-400">依預測視窗長度調整事件衰減權重 w(t)=e<sup>-t/τ</sup>、防洩漏 Purge Gap 與波動目標區間（點選卡片可切換全頁視角與 SHAP 歸因）</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">${horizonCardsHtml}</div>
+          <div class="w-full overflow-x-auto">
+            <svg viewBox="0 0 ${TW} ${TH}" class="w-full h-auto max-h-44 bg-slate-50/50 rounded-xl border border-slate-100">
+              <line x1="${tpL}" y1="${zeroY.toFixed(1)}" x2="${TW - tpR}" y2="${zeroY.toFixed(1)}" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1" />
+              <text x="${tpL - 6}" y="${(zeroY + 3).toFixed(1)}" text-anchor="end" font-size="10" fill="#64748b" font-family="monospace">0%</text>
+              <polyline fill="none" stroke="#2563eb" stroke-width="2.4" stroke-linejoin="round" points="${trajPoly}" />
+              ${trajDotsSvg}
+            </svg>
+          </div>
+        </section>`;
+
+      // SHAP 貢獻條圖 (依選定週期切換)
+      const shaps = activePred.shap_top_features || p.shap_top_features || [];
       const maxShap = Math.max(0.01, ...shaps.map(s => Math.abs(s.shap_value || 0)));
       const shapBarsHtml = shaps.map(s => {
         const sv = Number(s.shap_value || 0);
@@ -442,6 +581,43 @@
               <td class="py-2.5 px-2 text-xs font-mono text-right text-rose-600">${Number(e.max_drawdown_pct).toFixed(2)}%</td>
             </tr>`;
         }).join("");
+        const mhSummaryRows = (ablationData.multi_horizon_summary || []).map(m => {
+          const isActH = m.key === selectedHorizonKey;
+          return `
+            <tr class="${isActH ? 'bg-blue-50/70 font-semibold text-slate-900' : 'text-slate-600'} border-t border-slate-100 text-xs">
+              <td class="py-2 px-3">${escapeHtml(m.label)}</td>
+              <td class="py-2 px-2 font-mono text-right">${Number(m.rmse).toFixed(3)}</td>
+              <td class="py-2 px-2 font-mono text-right">${Number(m.mae).toFixed(3)}</td>
+              <td class="py-2 px-2 font-mono text-right">${Number(m.directional_accuracy_pct).toFixed(1)}%</td>
+              <td class="py-2 px-2 font-mono text-right">${Number(m.bull_signal_win_rate_pct).toFixed(1)}%</td>
+              <td class="py-2 px-2 font-mono text-right ${m.cumulative_return_pct >= 0 ? 'text-emerald-600' : 'text-rose-600'}">${m.cumulative_return_pct >= 0 ? "+" : ""}${Number(m.cumulative_return_pct).toFixed(2)}%</td>
+              <td class="py-2 px-2 font-mono text-right font-semibold text-slate-800">NT$${Number(m.end_capital_ntd).toLocaleString()}</td>
+              <td class="py-2 px-2 font-mono text-right">${Number(m.sharpe_ratio).toFixed(2)}</td>
+              <td class="py-2 px-2 font-mono text-right text-rose-600">${Number(m.max_drawdown_pct).toFixed(2)}%</td>
+            </tr>`;
+        }).join("");
+
+        const mhTableBlock = mhSummaryRows ? `
+          <div class="overflow-x-auto mt-4 pt-3 border-t border-slate-100">
+            <div class="text-xs font-bold text-slate-700 mb-2">⏱️ 多週期預測 (1日 / 3日 / 5日 / 兩週 / 一個月) Walk-Forward 樣本外實測對照</div>
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="text-[11px] text-slate-400 uppercase bg-slate-50">
+                  <th class="py-2 px-3">預測週期</th>
+                  <th class="py-2 px-2 text-right">RMSE</th>
+                  <th class="py-2 px-2 text-right">MAE</th>
+                  <th class="py-2 px-2 text-right">方向準確率</th>
+                  <th class="py-2 px-2 text-right">看多命中率</th>
+                  <th class="py-2 px-2 text-right">純做多優化報酬</th>
+                  <th class="py-2 px-2 text-right">100萬期末資產</th>
+                  <th class="py-2 px-2 text-right">Sharpe</th>
+                  <th class="py-2 px-2 text-right">MaxDD</th>
+                </tr>
+              </thead>
+              <tbody>${mhSummaryRows}</tbody>
+            </table>
+          </div>` : "";
+
         ablationHtml = `
           <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
             <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
@@ -467,6 +643,7 @@
                 <tbody>${rows}</tbody>
               </table>
             </div>
+            ${mhTableBlock}
           </section>`;
       }
 
@@ -597,6 +774,14 @@
       const hop2Rendered = renderWikiPills(hop2Pills || `[[${(p.us_leaders || ["NVIDIA"])[0]}]]`);
       const reasoningHtml = renderWikiPills(marked.parse(p.reasoning_report_md || ""));
 
+      const summaryHorizonBtnsHtml = HORIZON_TABS.map(h => {
+        const active = h.key === selectedHorizonKey;
+        return `<button onclick="selectHorizon('${h.key}')"
+                  class="px-2 py-0.5 rounded-md text-[11px] font-semibold transition ${active ? 'bg-blue-600 text-white shadow-sm' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+                  ${escapeHtml(h.short)}
+                </button>`;
+      }).join("");
+
       root.innerHTML = `
         <!-- 頂部標的預測摘要卡 -->
         <section class="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -604,7 +789,8 @@
             <div class="flex items-center gap-2 flex-wrap">
               <span class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-slate-900 text-white">${escapeHtml(p.ticker)}</span>
               <h2 class="text-xl font-extrabold text-slate-900">${escapeHtml(p.company_name)}</h2>
-              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${dirBadge}">${p.predicted_direction}</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold border ${dirBadge}">${dirVal}</span>
+              <span class="inline-flex items-center gap-1 ml-1">${summaryHorizonBtnsHtml}</span>
             </div>
             <div class="text-xs text-slate-500 flex items-center flex-wrap gap-1.5">
               <span>供應鏈：</span>${chainPillHtml}
@@ -619,16 +805,18 @@
 
           <div class="flex items-center gap-5 bg-slate-50 border border-slate-200 rounded-xl px-5 py-3 shrink-0">
             <div>
-              <div class="text-[11px] text-slate-500 font-medium">未來 ${p.horizon_days} 日預測報酬</div>
+              <div class="text-[11px] text-slate-500 font-medium">未來 ${escapeHtml(activeH.label)} 預測報酬</div>
               <div class="text-2xl font-black font-mono ${retColor}">${ret >= 0 ? "+" : ""}${ret.toFixed(2)}%</div>
             </div>
             <div class="h-9 w-px bg-slate-200"></div>
             <div>
               <div class="text-[11px] text-slate-500 font-medium">模型信心分數</div>
-              <div class="text-xl font-extrabold font-mono text-slate-800">${(Number(p.confidence_score || 0) * 100).toFixed(0)}%</div>
+              <div class="text-xl font-extrabold font-mono text-slate-800">${(confVal * 100).toFixed(0)}%</div>
             </div>
           </div>
         </section>
+
+        ${multiHorizonSectionHtml}
 
         <!-- 中間雙欄：4 維事件量化指標 + SHAP 特徵貢獻 -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
@@ -682,7 +870,7 @@
           <!-- SHAP 特徵貢獻度排行 -->
           <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-3.5">
             <div class="flex items-center justify-between">
-              <h3 class="font-bold text-slate-900 text-sm">🧠 SHAP 19 維特徵貢獻度排行 (TreeExplainer)</h3>
+              <h3 class="font-bold text-slate-900 text-sm">🧠 SHAP 19 維特徵貢獻度排行 — ${escapeHtml(activeH.label)}</h3>
               <span class="text-[10px] font-mono text-slate-400">XGBoost + LightGBM</span>
             </div>
             <div class="space-y-2.5">${shapBarsHtml}</div>
@@ -891,13 +1079,19 @@
         name: p.company_name,
         pred_5d_pct: p.predicted_return_pct,
         dir: p.predicted_direction,
+        horizons: Object.fromEntries(
+          HORIZON_TABS.map(h => {
+            const hp = getActiveHorizonPred(p, h.key);
+            return [h.key, { ret_pct: hp.predicted_return_pct, dir: hp.predicted_direction, conf: hp.confidence_score }];
+          })
+        ),
         quant: p.llm_quantized_features,
-        top_shap: (p.shap_top_features || []).slice(0, 3),
+        top_shap: ((getActiveHorizonPred(p).shap_top_features) || p.shap_top_features || []).slice(0, 3),
       }));
 
-      let wikiContext = `=== 最新 10 檔預測與 SHAP 摘要 (${predictionsBundle.base_date}) ===\n${JSON.stringify(predSummary)}\n`;
+      let wikiContext = `=== 最新 10 檔多週期預測與 SHAP 摘要 (${predictionsBundle.base_date}) ===\n${JSON.stringify(predSummary)}\n`;
       if (ablationData) {
-        wikiContext += `\n=== 消融實驗對照結果 ===\n${JSON.stringify(ablationData.experiments)}\n`;
+        wikiContext += `\n=== 消融實驗與多週期實測對照結果 ===\n${JSON.stringify({ experiments: ablationData.experiments, multi_horizon_summary: ablationData.multi_horizon_summary || [] })}\n`;
       }
       for (const [path, content] of Object.entries(notesCache)) {
         if (path.startsWith("wiki_knowledge/chains/") || path.startsWith("wiki_knowledge/entities/2330") || path.startsWith("wiki_knowledge/entities/3017")) {

@@ -17,6 +17,7 @@ from src.config import (
     CHAIN_NAMES,
     EVENT_FEATURE_NAMES,
     FINANCIAL_FEATURE_NAMES,
+    HORIZON_KEYS,
     PROJECT_ROOT,
     SUPPLY_CHAIN_TARGETS,
     TW_TZ,
@@ -153,6 +154,21 @@ class TestSystemIntegrity(unittest.TestCase):
             self.assertIsInstance(p["shap_top_features"], list)
             self.assertGreater(len(p["shap_top_features"]), 0)
             self.assertIn("[[", p["reasoning_report_md"])
+            hp_map = p.get("horizon_predictions", {})
+            self.assertEqual(set(hp_map.keys()), set(HORIZON_KEYS))
+            for hk in HORIZON_KEYS:
+                hp = hp_map[hk]
+                self.assertIn(hp["predicted_direction"], {"BULLISH", "BEARISH", "NEUTRAL"})
+                self.assertIsInstance(hp["predicted_return_pct"], (int, float))
+                self.assertTrue(0.0 <= hp["confidence_score"] <= 1.0)
+                self.assertGreater(len(hp.get("shap_top_features", [])), 0)
+
+        abl = json.loads(abl_path.read_text(encoding="utf-8"))
+        mh = abl.get("multi_horizon_summary", [])
+        self.assertEqual([m["key"] for m in mh], HORIZON_KEYS)
+        for m in mh:
+            self.assertGreater(m["samples"], 0)
+            self.assertTrue(0.0 <= m["directional_accuracy_pct"] <= 100.0)
 
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         for folder in ("entities", "chains", "events"):

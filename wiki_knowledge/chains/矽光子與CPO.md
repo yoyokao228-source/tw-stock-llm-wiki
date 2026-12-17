@@ -10,63 +10,19 @@
 
 
 
+## 2026-12-15
 
-
-## 2026-12-17
-
-### Amazon 矽光子大單與 Coherent 獲 BofA 升評引爆 CPO 鏈
-
-## 2026-12-17
-
-### Amazon 矽光子戰略佈局與 Coherent 獲 BofA 升評
-- **時間戳記 (CST)**：2026-12-17 04:01 (<= 08:30 CST 已驗證)
-- **多空立場標記**：[BULLISH]（強度預估：+4.5）
-- **供應鏈傳導方向**：[[Amazon]] (矽光子/雷射晶片大單) ──► [[矽光子與CPO]] ──► [[Coherent]] (獲 BofA 升評/目標價 $325) / [[Broadcom]] (CPO 交換器) / [[3450_聯鈞]] (光模組/矽光子封裝) / [[3163_波若威]] (光通訊元件)
-- **事件概述與矛盾資訊標記**：
-  1. **美股龍頭動態**：[[Coherent]] 因 Amazon 多億美元雷射晶片訂單及川普與習近平晶片談判預期，股價上漲 4%。Bank of America 將其評級上調並設定 $325 目標價，強調 AI 光學硬體需求爆發。[[Broadcom]] 與 [[Marvell]] 持續主導 CPO 交換器市場，受益於資料中心互連速度提升。
-  2. **台股供應鏈映射**：[[3450_聯鈞]] 被法人視為 CPO 商機核心受益者，預估後年 EPS 上看近 20 元，目標價上看 560 元。[[3163_波若威]] 作為光通訊元件供應商，亦將受益於矽光子模組量產。
-  3. **矛盾資訊標記**：無明顯矛盾。美股大廠資本支出指引與台股法人目標價調整方向一致，均指向 CPO 技術在 2027 年成為 AI 資料中心主流互連方案。
-
-## 2026-12-16
-
-### 跨市場供應鏈增量動態追蹤 (2026-12-16)
-- **時間戳記 (CST)**：2026-12-16 08:30 (<= 08:30 CST 已驗證)
-- **多空立場標記**：[BEARISH]
+### 跨市場供應鏈增量動態追蹤 (2026-12-15)
+- **時間戳記 (CST)**：2026-12-15 08:30 (<= 08:30 CST 已驗證)
+- **多空立場標記**：[MIXED]
 - **供應鏈傳導方向**：[[Broadcom]] / [[Marvell]] / [[Coherent]] ──► [[矽光子與CPO]] ──► [[3450_聯鈞]] / [[3163_波若威]]
-- **矛盾資訊標記**：[中度分歧] — 短期利空或供應鏈風險雜音升溫。
+- **矛盾資訊標記**：[中度分歧] — 正向成長題材 (1則) 與估值/風險雜音 (2則) 並存。
 - **關鍵跨市場新聞摘要**：
-  - [US] **Marvell Technology Inc Stock (MRVL) Moved Up by 4.07% on Dec 15: Facts Behind the Movement - TradingKey**（TradingKey, `2026-12-16 00:15`）
-  - [US] **ADI vs. MRVL: Which AI Semiconductor Stock Has the Edge Now? - The Globe and Mail**（The Globe and Mail, `2026-12-15 23:50`）
-  - [US] **Inference and sovereignty – five AI networking forecasts for 2027 (Reader Forum) - RCR Wireless**（RCR Wireless, `2026-12-15 22:50`）
-  - [US] **Coherent in focus as Piper Sandler initiates with Overweight rating - TradingView**（TradingView, `2026-12-15 21:45`）
-  - [TW] **AI傳輸商機還在，股價卻先斷線！光通訊、CPO大軍再遇賣壓 - 聚財網**（聚財網, `2026-12-15 16:25`）
-
-## 2026-12-14
-
-### 矽光子與CPO供應鏈：上詮擴產搶攻6.4T與NVIDIA財報驅動下的多空博弈
-
-## 2026-12-14
-
-### 矽光子與CPO供應鏈：上詮擴產搶攻6.4T與NVIDIA財報驅動下的多空博弈
-
-- **時間戳記 (CST)**：2026-12-14 07:44 (<= 08:30 CST 已驗證)
-- **多空立場標記**：[MIXED]（強度預估：+2.5）
-- **供應鏈傳導方向**：
-  `[[NVIDIA]]` (GB200/GB300 放量與光互連需求) ──► `[[矽光子與CPO]]` ──► `[[3450_聯鈞]]` (矽光子模組) / `[[3163_波若威]]` (光引擎) / `[[Broadcom]]` (CPO交換機) / `[[Marvell]]` (光DSP)
-  `[[上詮]]` (3363, 雖非指定核心節點但為關鍵上游) (CPO光學元件擴產) ──► `[[矽光子與CPO]]` (6.4T光模組驗證)
-
-- **事件概述與矛盾資訊標記（Contradiction Flag）**：
-  1. **基本面利好（Bullish）**：
-     - **上詮（3363）重資擴產**：根據 FTNN 與工商時報報導，上詮豪砸 33.3 億台幣搶攻 CPO 商機，已有逾 5 家客戶送樣，明年主攻 6.4T 新產能，產能規劃一路開到 2029 年。此舉顯示 CPO 技術從實驗室走向量產的確定性增強，直接利好下游模組廠 `[[3450_聯鈞]]` 與 `[[3163_波若威]]` 的訂單能見度。
-     - **NVIDIA 財報超預期**：經濟日報指出 NVIDIA 季度財報超預期，其供應鏈（含光通訊相關）被視為主要受惠者。NVIDIA 對高頻寬互連（HPC）的需求持續推升 CPO 在 AI 資料中心的滲透率預期。
-     - **探針卡大廠營收創高**：FTNN 報導探針卡大廠 11 月營收年增近 8 成，反映 AI ASIC 與高速測試需求旺盛，間接驗證矽光子與高速光通訊的測試環節景氣。
-
-  2. **市場情緒與籌碼壓力（Bearish/Mixed）**：
-     - **光通訊板塊回檔**：三立新聞與聚財網報導指出，儘管營收創高，但光通訊類股近期出現「跌停潮」或「漲勢暫歇」，市場出現「AI 建設卡關」的疑慮。這顯示市場對短期估值過高或資本支出節奏的擔憂，導致籌碼面出現獲利了結賣壓。
-     - **POET Technologies 門檻提高**：TradingKey 指出 POET Technologies 在 2026 年的突破門檻變高，暗示矽光子技術商業化路徑仍存在不確定性，可能影響市場對 `[[3450_聯鈞]]` 等純矽光子概念股的风险偏好。
-
-  3. **矛盾資訊標記**：
-     - **[CONTRADICTION]**：基本面數據（上詮擴產、NVIDIA 財報超預期、營收年增）與市場價格行為（光通訊跌停潮、回檔）出現明顯背離。這通常代表市場正在消化「預期差」或進行「估值修正」，而非基本面惡化。對於 `[[3450_聯鈞]]` 與 `[[3163_波若威]]` 而言，短期股價可能承壓，但長期 CPO 滲透率提升的邏輯未變。建議關注後續 `[[Broadcom]]` 與 `[[Marvell]]` 對 CPO 產品出貨指引的確認，以釐清市場疑慮。
+  - [US] **BofA flips Marvell and Coherent to Buy as AI optics get picked over GPUs - Startup Fortune**（Startup Fortune, `2026-12-15 08:24`）
+  - [US] **Coherent Rises 2% on BofA Upgrade as CEO Says 2027 Is “Basically Completely Booked Out” - TIKR.com**（TIKR.com, `2026-12-15 02:56`）
+  - [US] **Marvell Stocks Surge 6.95% After Bank of America Upgrade Lifts Target to $200 - TradingView**（TradingView, `2026-12-15 01:35`）
+  - [US] **The AI interconnect inflection point: building a scalable optical foundation - Telecoms**（Telecoms, `2026-12-15 00:18`）
+  - [US] **Coherent Is the Real Loser in Nvidia’s Filing Saga. Nvidia Paid $2 Billion for Its Stock - TIKR.com**（TIKR.com, `2026-12-15 00:06`）
 
 ## 2026-12-13
 
