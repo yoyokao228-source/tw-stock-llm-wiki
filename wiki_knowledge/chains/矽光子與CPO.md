@@ -10,6 +10,21 @@
 
 
 
+
+## 2026-12-18
+
+### 跨市場供應鏈增量動態追蹤 (2026-12-18)
+- **時間戳記 (CST)**：2026-12-18 08:30 (<= 08:30 CST 已驗證)
+- **多空立場標記**：[BULLISH]
+- **供應鏈傳導方向**：[[Broadcom]] / [[Marvell]] / [[Coherent]] ──► [[矽光子與CPO]] ──► [[3450_聯鈞]] / [[3163_波若威]]
+- **矛盾資訊標記**：[低分歧] — 跨市場產業動態與營收擴張敘事大致同向。
+- **關鍵跨市場新聞摘要**：
+  - [US] **Marvell Technology Inc Stock (MRVL) Moved Up by 9.26% on Dec 17: A Full Analysis - TradingKey**（TradingKey, `2026-12-18 03:15`）
+  - [US] **Marvell stock rises 3% ahead of 2nm optical tech demos for AI data centers - scanx.trade**（scanx.trade, `2026-12-18 01:36`）
+  - [US] **Intel Climbs 6% on a Nikkei Report of a Toray Chip Packaging Deal, Despite Wells Fargo Cutting Its Price Target to $50 - 24/7 Wall St.**（24/7 Wall St., `2026-12-18 00:02`）
+  - [TW] **【即時新聞】波若威受惠AI商機營收大增，17日股價強勢亮燈攻上353元漲停板 - CMoney投資網誌**（CMoney投資網誌, `2026-12-17 23:01`）
+  - [US] **2026's biggest winners and losers: SDxCentral's year in review - SDxCentral**（SDxCentral, `2026-12-17 19:56`）
+
 ## 2026-12-15
 
 ### 跨市場供應鏈增量動態追蹤 (2026-12-15)
