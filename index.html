@@ -147,8 +147,8 @@
 
     <div class="p-3 bg-slate-50 border-b border-slate-200 text-xs shrink-0">
       <div class="flex items-center justify-between mb-1">
-        <span class="font-semibold text-slate-700">Groq API Key（僅存於本機瀏覽器）</span>
-        <span id="key-status" class="text-[11px] text-slate-400">未設定</span>
+        <span class="font-semibold text-slate-700">Groq API Key（選填，僅存於本機）</span>
+        <span id="key-status" class="text-[11px] text-blue-600 font-semibold">免金鑰本地 RAG 就緒</span>
       </div>
       <div class="flex gap-1.5">
         <input type="password" id="groq-key-input" placeholder="貼上 gsk_ 開頭的金鑰..."
@@ -302,8 +302,11 @@
       const savedKey = localStorage.getItem("tw_wiki_groq_key");
       if (savedKey) {
         document.getElementById("groq-key-input").value = savedKey;
-        document.getElementById("key-status").innerText = "已就緒 ✅";
+        document.getElementById("key-status").innerText = "Groq 雲端已就緒 ✅";
         document.getElementById("key-status").className = "text-[11px] text-emerald-600 font-semibold";
+      } else {
+        document.getElementById("key-status").innerText = "免金鑰本地 RAG 就緒";
+        document.getElementById("key-status").className = "text-[11px] text-blue-600 font-semibold";
       }
 
       const t = Date.now();
@@ -1056,6 +1059,103 @@
       handleChatSubmit(new Event("submit"));
     }
 
+    function fmtPctSigned(v) {
+      const n = Number(v || 0);
+      return `${n >= 0 ? "+" : ""}${n.toFixed(2)}%`;
+    }
+
+    function buildLocalRagAnswer(question) {
+      const q = String(question || "");
+      const ql = q.toLowerCase();
+      const preds = predictionsBundle.predictions || [];
+      const baseDate = predictionsBundle.base_date || "最新基準日";
+      const footer = `\n\n*(由本地 2-Hop 圖譜與 SHAP 引擎即時彙整；若於上方貼入 Groq API Key 可切換雲端 Llama / Qwen 自由生成)*`;
+
+      if (!preds.length) {
+        return `目前尚未載入最新預測資料，請重新整理頁面後再試。${footer}`;
+      }
+
+      const fmtHorizonLine = (p) => HORIZON_TABS.map(h => {
+        const hp = getActiveHorizonPred(p, h.key);
+        return `${h.short} \`${fmtPctSigned(hp.predicted_return_pct)}\``;
+      }).join(" ｜ ");
+
+      const matchedTickers = preds.filter(p =>
+        q.includes(p.ticker) || q.includes(p.company_name)
+      );
+      const usLeadersList = ["NVIDIA", "Broadcom", "TSMC", "Supermicro", "Dell", "Marvell", "Coherent", "Jetson", "Tesla", "GE Vernova", "Eaton"];
+      const matchedUS = usLeadersList.filter(u => ql.includes(u.toLowerCase()));
+
+      // 情境 1：消融實驗 / Walk-Forward / 回測 / 多頭空頭
+      if (/消融|ablation|baseline|回測|walk-forward|準確率|夏普|sharpe|回撤|空頭|多頭|淨值|100萬/.test(ql) && ablationData) {
+        const exps = ablationData.experiments || [];
+        const expLines = exps.map(e =>
+          `- **${e.name}**：方向準確率 \`${Number(e.directional_accuracy_pct).toFixed(2)}%\`、RMSE \`${Number(e.rmse).toFixed(3)}\`、Macro F1 \`${Number(e.macro_f1).toFixed(3)}\`、MaxDD \`${Number(e.max_drawdown_pct).toFixed(2)}%\``
+        ).join("\n");
+        const rb = ablationData.regime_breakdown || {};
+        const regLines = [rb.bull_regime, rb.bear_regime, rb.full_cycle].filter(Boolean).map(r =>
+          `- **${r.label}**（\`${r.period_start}~${r.period_end}\`）：買進持有 \`${fmtPctSigned(r.buy_and_hold_return_pct)}\` vs 純做多優化 **\`${fmtPctSigned(r.long_only_opt_return_pct)}\`**（期末 \`NT$${Number(r.long_only_opt_end_capital_ntd).toLocaleString()}\`，MaxDD \`${Number(r.long_only_opt_max_dd_pct).toFixed(2)}%\`）`
+        ).join("\n");
+        const mhLines = (ablationData.multi_horizon_summary || []).map(m =>
+          `- **${m.label}**：方向準確率 \`${Number(m.directional_accuracy_pct).toFixed(2)}%\`、純做多優化 \`${fmtPctSigned(m.cumulative_return_pct)}\`、MaxDD \`${Number(m.max_drawdown_pct).toFixed(2)}%\``
+        ).join("\n");
+        return `### 🧪 Walk-Forward 消融實驗與跨景氣回測摘要\n- 測試主視窗：\`${ablationData.period_start} ~ ${ablationData.period_end}\`（${ablationData.window_trading_days} 交易日，嚴格 Purge Gap 防未來洩漏）\n\n**1. 模型對照（5日基準）**\n${expLines}\n\n**2. 多空景氣與 100 萬實盤風控**\n${regLines}\n\n**3. 多週期表現（1日～1個月）**\n${mhLines}${footer}`;
+      }
+
+      // 情境 2：特定美股龍頭 / 2-Hop 傳導路徑（或同時指定美股與台股）
+      if (matchedUS.length > 0 || /傳導|2-hop|2hop|hop|雙向連結/.test(ql)) {
+        const related = preds.filter(p => {
+          const hitT = matchedTickers.some(mt => mt.ticker === p.ticker);
+          const hitU = matchedUS.some(u => (p.us_leaders || []).includes(u));
+          return hitT || hitU;
+        });
+        const targets = related.length ? related : preds.slice(0, 3);
+        const blocks = targets.map(p => {
+          const qf = p.llm_quantized_features || {};
+          const hop = p.wiki_hop_summary || {};
+          const h1 = (hop.hop1_nodes || []).slice(0, 4).map(n => `[[${n}]]`).join("、") || `[[${p.chain_name}]]`;
+          const h2 = (hop.hop2_nodes || []).slice(0, 4).map(n => `[[${n}]]`).join("、") || `[[${(p.us_leaders || ["NVIDIA"])[0]}]]`;
+          const usPills = (p.us_leaders || []).map(u => `[[${u}]]`).join("、");
+          const topShap = (p.shap_top_features || []).slice(0, 2).map(s => `${s.label}(\`${s.shap_value >= 0 ? "+" : ""}${Number(s.shap_value).toFixed(3)}\`)`).join("、");
+          const entityKey = `wiki_knowledge/entities/${p.ticker}_${p.company_name}.md`;
+          const snippet = (notesCache[entityKey] || "").split("\n").filter(ln => ln.includes("[[") || ln.includes("- ")).slice(0, 1).join("").slice(0, 110);
+          return `**[[${p.ticker}_${p.company_name}]]**（供應鏈：[[${p.chain_name}]]｜關聯美股：${usPills}）\n- 1-Hop：${h1}\n- 2-Hop：${h2}\n- 4D 量化：衝擊 \`${Number(qf.event_impact_score || 0).toFixed(2)}\`、權重 \`${Number(qf.supply_chain_weight || 0).toFixed(2)}\`、矛盾度 \`${Number(qf.contradiction_index || 0).toFixed(2)}\`、衰減 τ \`${qf.decay_horizon_days || 7} 天\`\n- 多週期預測：${fmtHorizonLine(p)}\n- 5日首要 SHAP：${topShap || "無"}${snippet ? `\n- Wiki 摘要：${snippet}` : ""}`;
+        }).join("\n\n");
+        return `### 🔗 跨市場 2-Hop 供應鏈傳導分析（${baseDate}）\n\n${blocks}${footer}`;
+      }
+
+      // 情境 3：查詢特定個股
+      if (matchedTickers.length > 0 && !/10 檔|10檔|全部|排名|比較目前/.test(ql)) {
+        const blocks = matchedTickers.map(p => {
+          const qf = p.llm_quantized_features || {};
+          const shaps = (getActiveHorizonPred(p).shap_top_features || p.shap_top_features || []).slice(0, 3)
+            .map(s => `${s.label} \`${s.shap_value >= 0 ? "+" : ""}${Number(s.shap_value).toFixed(4)}\``).join("、");
+          const fin = p.financial_snapshot || {};
+          const acc = getTickerAccuracy(p);
+          return `**[[${p.ticker}_${p.company_name}]]**（[[${p.chain_name}]]｜收盤 \`${p.latest_close}\`）\n- 多週期預測：${fmtHorizonLine(p)}\n- 4D 事件量化：衝擊 \`${Number(qf.event_impact_score || 0).toFixed(2)}\`、供應鏈權重 \`${Number(qf.supply_chain_weight || 0).toFixed(2)}\`、矛盾度 \`${Number(qf.contradiction_index || 0).toFixed(2)}\`、半衰期 \`${qf.decay_horizon_days || 7} 天\`\n- 財務與技術：月營收 YoY \`${fmtPctSigned(fin.fund_rev_yoy_pct)}\`、RSI(14) \`${Number(fin.tech_rsi_14 || 50).toFixed(1)}\`、20MA 乖離 \`${fmtPctSigned(fin.tech_bias_20ma_pct)}\`\n- 關鍵 SHAP 歸因：${shaps}${acc ? `\n- 歷史樣本外準確率（${getActiveHorizonMeta().short}）：\`${Number(acc.dir_acc_pct).toFixed(1)}%\`` : ""}`;
+        }).join("\n\n");
+        return `### 🎯 個股多週期因果診斷（${baseDate}）\n\n${blocks}${footer}`;
+      }
+
+      // 情境 4（預設）：10 檔核心標的多週期排名與 SHAP 摘要
+      const by5d = [...preds].sort((a, b) => Number(b.predicted_return_pct) - Number(a.predicted_return_pct));
+      const by20d = [...preds].sort((a, b) =>
+        Number(getActiveHorizonPred(b, "20d").predicted_return_pct || 0) - Number(getActiveHorizonPred(a, "20d").predicted_return_pct || 0)
+      );
+      const byContra = [...preds].sort((a, b) =>
+        Number((b.llm_quantized_features || {}).contradiction_index || 0) - Number((a.llm_quantized_features || {}).contradiction_index || 0)
+      );
+      const top5d = by5d[0];
+      const low5d = by5d[by5d.length - 1];
+      const top20d = by20d[0];
+      const topC = byContra[0];
+      const tableLines = by5d.slice(0, 6).map(p => {
+        const s0 = (p.shap_top_features || [])[0];
+        return `- **[[${p.ticker}_${p.company_name}]]**：${fmtHorizonLine(p)}${s0 ? `（主因：${s0.label} \`${s0.shap_value >= 0 ? "+" : ""}${Number(s0.shap_value).toFixed(3)}\`）` : ""}`;
+      }).join("\n");
+      return `### 📊 10 檔核心標的多週期預測與 SHAP 比較（${baseDate}）\n- **5日動能最強**：[[${top5d.ticker}_${top5d.company_name}]]（\`${fmtPctSigned(top5d.predicted_return_pct)}\`，${top5d.predicted_direction}）\n- **一個月（20日）最強**：[[${top20d.ticker}_${top20d.company_name}]]（\`${fmtPctSigned(getActiveHorizonPred(top20d, "20d").predicted_return_pct)}\`）\n- **5日偏空風險**：[[${low5d.ticker}_${low5d.company_name}]]（\`${fmtPctSigned(low5d.predicted_return_pct)}\`）\n- **多空敘事矛盾度最高**：[[${topC.ticker}_${topC.company_name}]]（矛盾度 \`${Number((topC.llm_quantized_features || {}).contradiction_index || 0).toFixed(2)}\`）\n\n**前 6 檔多週期期限結構（依 5 日排序）**\n${tableLines}${footer}`;
+    }
+
     async function handleChatSubmit(e) {
       e.preventDefault();
       const inputEl = document.getElementById("chat-input");
@@ -1063,16 +1163,20 @@
       if (!question) return;
 
       const apiKey = document.getElementById("groq-key-input").value.trim() || localStorage.getItem("tw_wiki_groq_key");
-      if (!apiKey) {
-        appendChatBubble("ai", "⚠️ 請先貼上 **Groq API Key**（`gsk_` 開頭）並按儲存，才能啟動即時對話！");
-        return;
-      }
 
       inputEl.value = "";
       appendChatBubble("user", question);
       const sendBtn = document.getElementById("chat-send-btn");
       sendBtn.disabled = true;
       sendBtn.innerText = "思考中...";
+
+      if (!apiKey) {
+        await new Promise(resolve => setTimeout(resolve, 350));
+        appendChatBubble("ai", buildLocalRagAnswer(question));
+        sendBtn.disabled = false;
+        sendBtn.innerText = "送出";
+        return;
+      }
 
       const predSummary = (predictionsBundle.predictions || []).map(p => ({
         ticker: p.ticker,
@@ -1128,7 +1232,7 @@
         if (!resp.ok) throw new Error(data.error?.message || `HTTP ${resp.status}`);
         appendChatBubble("ai", data.choices[0].message.content);
       } catch (err) {
-        appendChatBubble("ai", `❌ 查詢失敗：${err.message}`);
+        appendChatBubble("ai", `⚠️ Groq 雲端呼叫失敗（\`${err.message}\`），已自動切換本地 2-Hop RAG 引擎回覆：\n\n${buildLocalRagAnswer(question)}`);
       } finally {
         sendBtn.disabled = false;
         sendBtn.innerText = "送出";
