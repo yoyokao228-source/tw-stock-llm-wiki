@@ -1,0 +1,112 @@
+{
+  "challenge_name": "三個月前瞻實盤模擬挑戰 (NT$1,000,000)",
+  "start_date": "2026-12-21",
+  "end_date": "2027-03-21",
+  "rebalance_interval_trading_days": 5,
+  "initial_capital_ntd": 1000000,
+  "cost_model": {
+    "broker_fee_rate": 0.001425,
+    "broker_discount": 0.6,
+    "min_broker_fee_ntd": 20,
+    "sell_tax_rate": 0.003
+  },
+  "status": "ACTIVE",
+  "initialized_at": "2026-12-20 17:16:23 CST",
+  "updated_at": "2026-12-20 17:16:33 CST",
+  "latest_market_date": "2026-12-18",
+  "last_rebalance_market_date": null,
+  "trading_days_completed": 0,
+  "trading_days_since_rebalance": 0,
+  "cash_ntd": 1000000,
+  "holdings": {},
+  "holdings_market_value_ntd": 0,
+  "total_nav_ntd": 1000000,
+  "net_profit_ntd": 0,
+  "net_profit_rate_pct": 0.0,
+  "est_exit_cost_ntd": 0,
+  "liquidation_nav_ntd": 1000000,
+  "liquidation_net_profit_rate_pct": 0.0,
+  "realized_pnl_ntd": 0,
+  "unrealized_pnl_ntd": 0,
+  "cumulative_fees_ntd": 0,
+  "cumulative_taxes_ntd": 0,
+  "benchmarks": {
+    "0050": {
+      "symbol": null,
+      "initialized": false,
+      "shares": 0.0,
+      "entry_date": null,
+      "entry_price": 0.0,
+      "nav_ntd": 1000000,
+      "return_pct": 0.0
+    },
+    "equal_weight_10": {
+      "initialized": false,
+      "entry_date": null,
+      "positions": {},
+      "nav_ntd": 1000000,
+      "return_pct": 0.0
+    }
+  },
+  "risk_state": {
+    "breadth_pct": 80.0,
+    "regime_label": "標準進攻 (廣度 ≥ 50%)",
+    "max_picks": 3,
+    "max_equity_exposure_pct": 90.0,
+    "target_cash_pct": 26.4
+  },
+  "pending_rebalance": {
+    "signal_base_date": "2026-12-20",
+    "signal_market_date": "2026-12-18",
+    "execute_on": "下一個台股交易日開盤價 (Open)",
+    "target_weights": {
+      "1519": 0.38,
+      "3017": 0.3564
+    },
+    "orders": [
+      {
+        "ticker": "1519",
+        "company_name": "華城",
+        "action": "BUY",
+        "est_shares": 615,
+        "ref_close_price": 617.0,
+        "est_gross_ntd": 379455,
+        "est_fee_ntd": 324,
+        "est_tax_ntd": 0,
+        "target_weight_pct": 38.0,
+        "ret_5d_pct": 1.06,
+        "ret_10d_pct": 2.91,
+        "reason": "5日 +1.06% / 兩週 +2.91% / 矛盾度 0.20 / 逆ATR權重 38.0%"
+      },
+      {
+        "ticker": "3017",
+        "company_name": "奇鋐",
+        "action": "BUY",
+        "est_shares": 142,
+        "ref_close_price": 2505.0,
+        "est_gross_ntd": 355710,
+        "est_fee_ntd": 304,
+        "est_tax_ntd": 0,
+        "target_weight_pct": 35.6,
+        "ret_5d_pct": 1.1,
+        "ret_10d_pct": 0.39,
+        "reason": "5日 +1.10% / 兩週 +0.39% / 矛盾度 0.35 / 逆ATR權重 35.6%"
+      }
+    ]
+  },
+  "trade_history": [],
+  "daily_equity_history": [
+    {
+      "date": "2026-12-20",
+      "label": "起始基準",
+      "nav_ntd": 1000000,
+      "net_profit_rate_pct": 0.0,
+      "cash_ntd": 1000000,
+      "holdings_mv_ntd": 0,
+      "bm_0050_nav_ntd": 1000000,
+      "bm_0050_return_pct": 0.0,
+      "bm_eqw_nav_ntd": 1000000,
+      "bm_eqw_return_pct": 0.0
+    }
+  ]
+}

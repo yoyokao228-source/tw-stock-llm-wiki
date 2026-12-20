@@ -29,6 +29,14 @@ from src.crawler_aligner import (
     parse_cutoff_datetime,
 )
 from src.hybrid_predictor import apply_time_decay
+from src.paper_trader import (
+    CHALLENGE_END_DATE,
+    CHALLENGE_START_DATE,
+    INITIAL_CAPITAL_NTD,
+    calc_tw_fee,
+    calc_tw_sell_tax,
+    update_paper_trading_ledger,
+)
 from src.wiki_graph import retrieve_2hop_context
 
 
@@ -191,6 +199,78 @@ class TestSystemIntegrity(unittest.TestCase):
             p = PROJECT_ROOT / rel
             self.assertTrue(p.exists(), f"Missing required static asset: {p}")
             self.assertGreater(len(p.read_text(encoding="utf-8").strip()), 20)
+
+    def test_paper_trading_costs_and_zero_lookahead_execution(self) -> None:
+        import pandas as pd
+
+        # 1) 台股手續費（6 折、最低 NT$20）與 0.3% 證交稅精確檢核
+        self.assertEqual(calc_tw_fee(0), 0)
+        self.assertEqual(calc_tw_fee(10_000), 20)  # 10000 * 0.001425 * 0.6 = 8.55 -> min 20
+        self.assertEqual(calc_tw_fee(200_000), 171)  # 200000 * 0.001425 * 0.6 = 171
+        self.assertEqual(calc_tw_sell_tax(0), 0)
+        self.assertEqual(calc_tw_sell_tax(200_000), 600)
+
+        # 2) 零未來函數：2026-12-18 收盤後產生委託，必須於 2026-12-21 開盤價 (Open) 成交並以 Close 估值
+        idx = pd.to_datetime(["2026-12-18", "2026-12-21"])
+        ohlcv = {
+            "1519": pd.DataFrame({"Open": [500.0, 505.0], "High": [502.0, 520.0], "Low": [495.0, 500.0], "Close": [500.0, 515.0], "Volume": [1000, 1200]}, index=idx),
+            "3017": pd.DataFrame({"Open": [1000.0, 1000.0], "High": [1010.0, 1050.0], "Low": [990.0, 995.0], "Close": [1000.0, 1040.0], "Volume": [1000, 1200]}, index=idx),
+        }
+        bm_df = pd.DataFrame({"Open": [100.0, 100.0], "High": [101.0, 102.0], "Low": [99.0, 99.0], "Close": [100.0, 101.0], "Volume": [1000, 1000]}, index=idx)
+        fake_preds = {
+            "base_date": "2026-12-20",
+            "predictions": [
+                {
+                    "ticker": "1519", "company_name": "華城", "latest_close": 500.0, "predicted_return_pct": 3.0, "confidence_score": 0.85,
+                    "horizon_predictions": {"5d": {"predicted_return_pct": 3.0, "confidence_score": 0.85}, "10d": {"predicted_return_pct": 4.2}},
+                    "llm_quantized_features": {"contradiction_index": 0.2},
+                    "financial_snapshot": {"tech_bias_20ma_pct": 2.0},
+                },
+                {
+                    "ticker": "3017", "company_name": "奇鋐", "latest_close": 1000.0, "predicted_return_pct": 2.0, "confidence_score": 0.80,
+                    "horizon_predictions": {"5d": {"predicted_return_pct": 2.0, "confidence_score": 0.80}, "10d": {"predicted_return_pct": 3.0}},
+                    "llm_quantized_features": {"contradiction_index": 0.25},
+                    "financial_snapshot": {"tech_bias_20ma_pct": 1.0},
+                },
+            ],
+        }
+        # First pass only sees up to 2026-12-18 -> queues pending orders without filling
+        sub1 = {k: v.iloc[:1] for k, v in ohlcv.items()}
+        l1 = update_paper_trading_ledger(predictions_bundle=fake_preds, ohlcv_override=sub1, bm_override=("0050.TW", bm_df.iloc[:1]), save_files=False)
+        self.assertEqual(len(l1["trade_history"]), 0)
+        self.assertIsNotNone(l1["pending_rebalance"])
+        self.assertEqual(l1["pending_rebalance"]["signal_market_date"], "2026-12-18")
+
+        # Simulate passing l1 into a temporary ledger file for day 2 (2026-12-21) execution check
+        import tempfile
+        from src import paper_trader as pt_mod
+        with tempfile.TemporaryDirectory() as tmpd:
+            tmp_json = Path(tmpd) / "ledger.json"
+            tmp_md = Path(tmpd) / "report.md"
+            tmp_json.write_text(json.dumps(l1, ensure_ascii=False), encoding="utf-8")
+            with patch.object(pt_mod, "LEDGER_JSON_PATH", tmp_json), patch.object(pt_mod, "LEDGER_REPORT_PATH", tmp_md):
+                # Re-run logic manually via ledger load (using patch on _new_empty_ledger isn't enough when ohlcv_override is set)
+                with patch.object(pt_mod, "_new_empty_ledger", return_value=l1):
+                    l2 = pt_mod.update_paper_trading_ledger(predictions_bundle=fake_preds, ohlcv_override=ohlcv, bm_override=("0050.TW", bm_df), save_files=False)
+        self.assertGreater(len(l2["trade_history"]), 0)
+        self.assertEqual(l2["trade_history"][0]["date"], "2026-12-21")
+        self.assertGreaterEqual(l2["cash_ntd"], 0)
+        self.assertEqual(l2["total_nav_ntd"], l2["cash_ntd"] + l2["holdings_market_value_ntd"])
+        # 1519 bought at Open=505 and marked at Close=515 -> positive unrealized profit!
+        self.assertGreater(l2["net_profit_ntd"], 0)
+        self.assertGreater(l2["cumulative_fees_ntd"], 0)
+
+    def test_paper_trading_ledger_artifact_schema(self) -> None:
+        ledger_path = PROJECT_ROOT / "outputs" / "paper_trading_ledger.json"
+        if not ledger_path.exists():
+            return
+        ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+        self.assertEqual(ledger["start_date"], CHALLENGE_START_DATE)
+        self.assertEqual(ledger["end_date"], CHALLENGE_END_DATE)
+        self.assertEqual(ledger["initial_capital_ntd"], INITIAL_CAPITAL_NTD)
+        self.assertIn(ledger["status"], {"ACTIVE", "COMPLETED"})
+        self.assertIn("pending_rebalance", ledger)
+        self.assertIn("daily_equity_history", ledger)
 
 
 if __name__ == "__main__":

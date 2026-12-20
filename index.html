@@ -44,6 +44,10 @@
                 class="px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-blue-700 shadow-sm transition">
           📊 AI 預測戰情室
         </button>
+        <button id="tab-btn-paper" onclick="switchView('paper')"
+                class="px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900 transition">
+          💼 三個月實盤模擬
+        </button>
         <button id="tab-btn-wiki" onclick="switchView('wiki')"
                 class="px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900 transition">
           📚 Wiki 知識圖譜
@@ -132,6 +136,15 @@
     </main>
   </div>
 
+  <!-- ==================== 視圖三：三個月前瞻實盤模擬挑戰 ==================== -->
+  <div id="view-paper" class="hidden flex-1 overflow-y-auto p-4 sm:p-7">
+    <div id="paper-root" class="max-w-5xl mx-auto space-y-5">
+      <div class="bg-white border border-slate-200 rounded-2xl p-8 text-center text-slate-400 text-sm">
+        正在讀取 outputs/paper_trading_ledger.json ...
+      </div>
+    </div>
+  </div>
+
   <!-- ==================== 右側滑出式 RAG 問答抽屜 ==================== -->
   <div id="chat-drawer" class="hidden fixed inset-y-0 right-0 w-full sm:w-96 bg-white border-l border-slate-200 shadow-2xl z-30 flex flex-col">
     <div class="px-4 py-3.5 bg-slate-900 text-white flex items-center justify-between shrink-0">
@@ -195,6 +208,7 @@
     let manifestData = { updated_at: "", entities: [], chains: [], events: [], sectors: {} };
     let predictionsBundle = { base_date: "", generated_at: "", predictions: [] };
     let ablationData = null;
+    let paperLedger = null;
     const notesCache = {};
     let activeView = "warroom";
     let selectedTicker = "2330";
@@ -270,21 +284,21 @@
     function switchView(viewName) {
       activeView = viewName;
       const wrEl = document.getElementById("view-warroom");
+      const ppEl = document.getElementById("view-paper");
       const wkEl = document.getElementById("view-wiki");
       const btnWr = document.getElementById("tab-btn-warroom");
+      const btnPp = document.getElementById("tab-btn-paper");
       const btnWk = document.getElementById("tab-btn-wiki");
+      const activeCls = "px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-blue-700 shadow-sm transition";
+      const idleCls = "px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900 transition";
 
-      if (viewName === "warroom") {
-        wrEl.classList.remove("hidden");
-        wkEl.classList.add("hidden");
-        btnWr.className = "px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-blue-700 shadow-sm transition";
-        btnWk.className = "px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900 transition";
-      } else {
-        wrEl.classList.add("hidden");
-        wkEl.classList.remove("hidden");
-        btnWk.className = "px-2.5 py-1 rounded-md text-xs font-semibold bg-white text-blue-700 shadow-sm transition";
-        btnWr.className = "px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600 hover:text-slate-900 transition";
-      }
+      wrEl.classList.toggle("hidden", viewName !== "warroom");
+      ppEl.classList.toggle("hidden", viewName !== "paper");
+      wkEl.classList.toggle("hidden", viewName !== "wiki");
+      btnWr.className = viewName === "warroom" ? activeCls : idleCls;
+      btnPp.className = viewName === "paper" ? activeCls : idleCls;
+      btnWk.className = viewName === "wiki" ? activeCls : idleCls;
+      if (viewName === "paper") renderPaperTradingView();
     }
 
     function renderWikiPills(htmlStr) {
@@ -310,10 +324,11 @@
       }
 
       const t = Date.now();
-      const [manifestRes, predRes, ablRes] = await Promise.allSettled([
+      const [manifestRes, predRes, ablRes, paperRes] = await Promise.allSettled([
         fetch(`wiki_knowledge/manifest.json?t=${t}`),
         fetch(`outputs/latest_predictions.json?t=${t}`),
         fetch(`outputs/ablation_metrics.json?t=${t}`),
+        fetch(`outputs/paper_trading_ledger.json?t=${t}`),
       ]);
 
       if (manifestRes.status === "fulfilled" && manifestRes.value.ok) {
@@ -328,6 +343,9 @@
       }
       if (ablRes.status === "fulfilled" && ablRes.value.ok) {
         ablationData = await ablRes.value.json();
+      }
+      if (paperRes.status === "fulfilled" && paperRes.value.ok) {
+        paperLedger = await paperRes.value.json();
       }
 
       // 預載 AGENTS.md、prompts SOP 與新三層 wiki_knowledge
@@ -346,6 +364,7 @@
       renderSidebarHorizonBar();
       renderWarRoomList();
       renderWarRoomDetail();
+      renderPaperTradingView();
       renderSidebar();
       const defaultWiki = (manifestData.entities && manifestData.entities.includes("2330_台積電.md"))
         ? "wiki_knowledge/entities/2330_台積電.md"
@@ -364,6 +383,228 @@
         }
       } catch (e) {}
       return "";
+    }
+
+    function renderPaperTradingView() {
+      const root = document.getElementById("paper-root");
+      if (!root) return;
+      if (!paperLedger) {
+        root.innerHTML = `<div class="bg-white border border-slate-200 rounded-2xl p-8 text-center text-slate-400 text-sm">尚無 outputs/paper_trading_ledger.json 資料。</div>`;
+        return;
+      }
+      const l = paperLedger;
+      const isDone = l.status === "COMPLETED";
+      const startMs = Date.parse(`${l.start_date}T00:00:00+08:00`);
+      const endMs = Date.parse(`${l.end_date}T23:59:59+08:00`);
+      const nowRef = l.latest_market_date ? Date.parse(`${l.latest_market_date}T13:30:00+08:00`) : Date.now();
+      const progPct = isDone ? 100 : Math.min(100, Math.max(0, ((nowRef - startMs) / Math.max(1, endMs - startMs)) * 100));
+
+      const bm50 = (l.benchmarks && l.benchmarks["0050"]) || { nav_ntd: l.initial_capital_ntd, return_pct: 0 };
+      const bmeq = (l.benchmarks && l.benchmarks["equal_weight_10"]) || { nav_ntd: l.initial_capital_ntd, return_pct: 0 };
+      const alpha50 = Number(l.net_profit_rate_pct || 0) - Number(bm50.return_pct || 0);
+      const totalCosts = Number(l.cumulative_fees_ntd || 0) + Number(l.cumulative_taxes_ntd || 0);
+      const risk = l.risk_state || {};
+
+      // 目前持股列
+      const holdEntries = Object.values(l.holdings || {}).filter(h => Number(h.shares) > 0);
+      const holdRows = holdEntries.length
+        ? holdEntries.map(h => {
+            const up = Number(h.unrealized_pnl_ntd || 0);
+            const upp = Number(h.unrealized_pnl_pct || 0);
+            return `<tr class="border-t border-slate-100 text-xs">
+              <td class="py-2.5 px-3 font-bold text-slate-900">${escapeHtml(h.ticker)} ${escapeHtml(h.company_name)}</td>
+              <td class="py-2.5 px-2 font-mono text-right">${Number(h.shares).toLocaleString()} 股</td>
+              <td class="py-2.5 px-2 font-mono text-right">${Number(h.avg_cost).toFixed(2)}</td>
+              <td class="py-2.5 px-2 font-mono text-right">${Number(h.last_price).toFixed(2)}</td>
+              <td class="py-2.5 px-2 font-mono text-right font-semibold">NT$${Number(h.market_value_ntd || 0).toLocaleString()}</td>
+              <td class="py-2.5 px-2 font-mono text-right font-bold ${up >= 0 ? 'text-emerald-600' : 'text-rose-600'}">NT$${up >= 0 ? '+' : ''}${up.toLocaleString()} (${upp >= 0 ? '+' : ''}${upp.toFixed(2)}%)</td>
+            </tr>`;
+          }).join("")
+        : `<tr><td colspan="6" class="py-6 text-center text-xs text-slate-400">目前尚無已成交持股（將於下一個真實台股交易日開盤價自動買進下方委託單）</td></tr>`;
+
+      // 待執行委託單
+      const pending = l.pending_rebalance;
+      const pendOrders = (pending && pending.orders) || [];
+      const pendRows = pendOrders.length
+        ? pendOrders.map(o => {
+            const actCls = o.action === "BUY"
+              ? "bg-emerald-50 text-emerald-700 border-emerald-200"
+              : o.action === "SELL"
+                ? "bg-rose-50 text-rose-700 border-rose-200"
+                : "bg-slate-100 text-slate-600 border-slate-200";
+            return `<tr class="border-t border-slate-100 text-xs">
+              <td class="py-2.5 px-2 text-center"><span class="px-2 py-0.5 rounded font-bold border text-[10px] ${actCls}">${escapeHtml(o.action)}</span></td>
+              <td class="py-2.5 px-2 font-bold text-slate-900">${escapeHtml(o.ticker)} ${escapeHtml(o.company_name)}</td>
+              <td class="py-2.5 px-2 font-mono text-right">${Number(o.est_shares).toLocaleString()} 股</td>
+              <td class="py-2.5 px-2 font-mono text-right">${Number(o.ref_close_price).toFixed(2)}</td>
+              <td class="py-2.5 px-2 font-mono text-right">NT$${Number(o.est_gross_ntd).toLocaleString()}</td>
+              <td class="py-2.5 px-2 font-mono text-right text-slate-500">NT$${Number(o.est_fee_ntd + o.est_tax_ntd).toLocaleString()}</td>
+              <td class="py-2.5 px-2 font-mono text-right font-semibold">${Number(o.target_weight_pct).toFixed(1)}%</td>
+              <td class="py-2.5 px-2 text-[11px] text-slate-600">${escapeHtml(o.reason)}</td>
+            </tr>`;
+          }).join("")
+        : `<tr><td colspan="8" class="py-6 text-center text-xs text-slate-400">目前無待執行委託單</td></tr>`;
+
+      // 每日淨值曲線 SVG
+      const hist = l.daily_equity_history || [];
+      let chartSvg = `<div class="py-10 text-center text-xs text-slate-400">待開盤產生首日淨值後自動繪製折線圖</div>`;
+      if (hist.length >= 1) {
+        const series = [
+          { key: "nav_ntd", label: "本策略實盤淨值", color: "#059669", dash: "", w: 2.8 },
+          { key: "bm_0050_nav_ntd", label: "0050.TW 基準", color: "#2563eb", dash: "5 3", w: 2.0 },
+          { key: "bm_eqw_nav_ntd", label: "10檔等權重", color: "#64748b", dash: "3 3", w: 1.7 },
+        ];
+        const ptsBase = hist.length === 1 ? [hist[0], hist[0]] : hist;
+        const allV = series.flatMap(s => ptsBase.map(d => Number(d[s.key] || l.initial_capital_ntd)));
+        const minV = Math.min(l.initial_capital_ntd * 0.96, ...allV) * 0.99;
+        const maxV = Math.max(l.initial_capital_ntd * 1.04, ...allV) * 1.01;
+        const W = 760, H = 220, pL = 58, pR = 20, pT = 18, pB = 28;
+        const xAt = i => pL + (i / Math.max(1, ptsBase.length - 1)) * (W - pL - pR);
+        const yAt = v => pT + ((maxV - v) / Math.max(1, maxV - minV)) * (H - pT - pB);
+        const grid = [minV, l.initial_capital_ntd, maxV].map(v => {
+          const yy = yAt(v);
+          const isB = Math.abs(v - l.initial_capital_ntd) < 5;
+          return `<line x1="${pL}" y1="${yy.toFixed(1)}" x2="${W - pR}" y2="${yy.toFixed(1)}" stroke="${isB ? '#94a3b8' : '#e2e8f0'}" stroke-dasharray="${isB ? '4 2' : ''}" stroke-width="1"/>
+                  <text x="${pL - 6}" y="${(yy + 3).toFixed(1)}" text-anchor="end" font-size="10" fill="#64748b" font-family="monospace">${(v / 10000).toFixed(1)}萬</text>`;
+        }).join("");
+        const lines = series.map(s => {
+          const pts = ptsBase.map((d, i) => `${xAt(i).toFixed(1)},${yAt(Number(d[s.key] || l.initial_capital_ntd)).toFixed(1)}`).join(" ");
+          return `<polyline fill="none" stroke="${s.color}" stroke-width="${s.w}" stroke-dasharray="${s.dash}" stroke-linejoin="round" points="${pts}"/>`;
+        }).join("");
+        const stepX = Math.max(1, Math.floor((ptsBase.length - 1) / 6));
+        const xLbls = ptsBase.map((d, i) => (i === 0 || i === ptsBase.length - 1 || i % stepX === 0)
+          ? `<text x="${xAt(i).toFixed(1)}" y="${H - 6}" text-anchor="middle" font-size="10" fill="#64748b" font-family="monospace">${escapeHtml(d.label || d.date)}</text>` : "").join("");
+        chartSvg = `<svg viewBox="0 0 ${W} ${H}" class="w-full h-auto max-h-60 bg-slate-50/40 rounded-xl border border-slate-100">${grid}${xLbls}${lines}</svg>`;
+      }
+
+      // 交易紀錄
+      const trades = [...(l.trade_history || [])].reverse();
+      const tradeRows = trades.length
+        ? trades.map(t => {
+            const actCls = t.action === "BUY" ? "text-emerald-700 bg-emerald-50 border-emerald-200" : "text-rose-700 bg-rose-50 border-rose-200";
+            return `<tr class="border-t border-slate-100 text-xs">
+              <td class="py-2 px-2 font-mono text-slate-600">${escapeHtml(t.date)}</td>
+              <td class="py-2 px-2 text-center"><span class="px-1.5 py-0.5 rounded border text-[10px] font-bold ${actCls}">${escapeHtml(t.action)}</span></td>
+              <td class="py-2 px-2 font-bold text-slate-900">${escapeHtml(t.ticker)} ${escapeHtml(t.company_name)}</td>
+              <td class="py-2 px-2 font-mono text-right">${Number(t.shares).toLocaleString()}</td>
+              <td class="py-2 px-2 font-mono text-right">${Number(t.price).toFixed(2)}</td>
+              <td class="py-2 px-2 font-mono text-right">NT$${Number(t.gross_ntd).toLocaleString()}</td>
+              <td class="py-2 px-2 font-mono text-right text-slate-500">NT$${Number(t.fee_ntd).toLocaleString()}</td>
+              <td class="py-2 px-2 font-mono text-right text-slate-500">NT$${Number(t.tax_ntd).toLocaleString()}</td>
+              <td class="py-2 px-2 font-mono text-right font-semibold ${t.realized_pnl_ntd > 0 ? 'text-emerald-600' : t.realized_pnl_ntd < 0 ? 'text-rose-600' : 'text-slate-400'}">${t.action === 'SELL' ? `NT$${t.realized_pnl_ntd >= 0 ? '+' : ''}${Number(t.realized_pnl_ntd).toLocaleString()}` : '-'}</td>
+            </tr>`;
+          }).join("")
+        : `<tr><td colspan="9" class="py-6 text-center text-xs text-slate-400">尚未有已成交交割紀錄（首筆買進將於 ${escapeHtml(l.start_date)} 開盤後自動寫入）</td></tr>`;
+
+      root.innerHTML = `
+        <section class="bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white rounded-2xl p-5 sm:p-6 shadow-sm space-y-3">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold ${isDone ? 'bg-emerald-500/20 text-emerald-300 border border-emerald-400/50' : 'bg-blue-500/25 text-blue-200 border border-blue-400/50'}">
+                ${isDone ? '✅ 已完成三個月結算 (COMPLETED)' : '🟢 雲端自動追蹤中 (ACTIVE)'}
+              </span>
+              <h2 class="text-xl font-extrabold mt-2">💼 三個月前瞻實盤模擬投資組合（${escapeHtml(l.start_date)} ~ ${escapeHtml(l.end_date)}）</h2>
+              <p class="text-xs text-slate-300 mt-1">嚴格無未來函數：收盤產生委託單 → 下個真實交易日<strong>開盤價 (Open)</strong>成交｜實計台股手續費 0.1425%×6折（最低NT$20）＋ 賣出證交稅 0.3%</p>
+            </div>
+            <div class="text-right text-xs font-mono text-slate-300">
+              <div>最新更新：${escapeHtml(l.updated_at || "")}</div>
+              <div>最新行情日：${escapeHtml(l.latest_market_date || "待開盤")}（已完成 ${Number(l.trading_days_completed || 0)} 交易日）</div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between text-[11px] text-slate-300 mb-1">
+              <span>挑戰進度 (${escapeHtml(l.start_date)})</span>
+              <span>${progPct.toFixed(1)}% (${escapeHtml(l.end_date)} 結算最終淨利率)</span>
+            </div>
+            <div class="w-full h-2 bg-slate-700 rounded-full overflow-hidden">
+              <div class="h-full bg-emerald-400 transition-all" style="width:${progPct.toFixed(1)}%"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+            <div class="text-[11px] text-slate-500 font-semibold">目前帳戶總淨值 (NAV)</div>
+            <div class="text-2xl font-black font-mono text-slate-900 mt-1">NT$${Number(l.total_nav_ntd).toLocaleString()}</div>
+            <div class="text-[11px] text-slate-400 font-mono mt-1">現金 NT$${Number(l.cash_ntd).toLocaleString()} ｜ 持股 NT$${Number(l.holdings_market_value_ntd).toLocaleString()}</div>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+            <div class="text-[11px] text-slate-500 font-semibold">累計稅後淨利率 (Net Profit Rate)</div>
+            <div class="text-2xl font-black font-mono mt-1 ${l.net_profit_rate_pct >= 0 ? 'text-emerald-600' : 'text-rose-600'}">${l.net_profit_rate_pct >= 0 ? '+' : ''}${Number(l.net_profit_rate_pct).toFixed(2)}%</div>
+            <div class="text-[11px] text-slate-500 font-mono mt-1">淨損益 NT$${l.net_profit_ntd >= 0 ? '+' : ''}${Number(l.net_profit_ntd).toLocaleString()} ｜ 全平倉實拿 ${l.liquidation_net_profit_rate_pct >= 0 ? '+' : ''}${Number(l.liquidation_net_profit_rate_pct).toFixed(2)}%</div>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+            <div class="text-[11px] text-slate-500 font-semibold">對照基準超額報酬 (Alpha vs 0050)</div>
+            <div class="text-2xl font-black font-mono mt-1 ${alpha50 >= 0 ? 'text-blue-700' : 'text-rose-600'}">${alpha50 >= 0 ? '+' : ''}${alpha50.toFixed(2)}%</div>
+            <div class="text-[11px] text-slate-400 font-mono mt-1">0050: ${bm50.return_pct >= 0 ? '+' : ''}${Number(bm50.return_pct).toFixed(2)}% ｜ 等權重: ${bmeq.return_pct >= 0 ? '+' : ''}${Number(bmeq.return_pct).toFixed(2)}%</div>
+          </div>
+          <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm">
+            <div class="text-[11px] text-slate-500 font-semibold">交易成本與風控狀態</div>
+            <div class="text-sm font-extrabold text-slate-900 mt-1.5">${escapeHtml(risk.regime_label || "初始化")}</div>
+            <div class="text-[11px] text-slate-500 font-mono mt-1">廣度 ${Number(risk.breadth_pct || 0).toFixed(0)}%・上限 ${Number(risk.max_picks || 0)} 檔・現金目標 ${Number(risk.target_cash_pct || 100).toFixed(0)}%</div>
+            <div class="text-[11px] text-slate-400 font-mono mt-0.5">已付稅費 NT$${totalCosts.toLocaleString()} ｜ 已成交 ${trades.length} 筆</div>
+          </div>
+        </section>
+
+        <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm space-y-3">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <div>
+              <h3 class="font-bold text-slate-900 text-sm">📈 三個月每日淨值走勢（vs. 0050.TW & 10 檔等權重）</h3>
+              <p class="text-[11px] text-slate-400">GitHub Actions 平日 14:20 CST 收盤後自動結算並更新</p>
+            </div>
+            <div class="flex gap-3 text-[11px]">
+              <span class="flex items-center gap-1"><span class="w-3 h-1 bg-emerald-600 rounded"></span>本策略實盤</span>
+              <span class="flex items-center gap-1"><span class="w-3 h-1 bg-blue-600 rounded"></span>0050.TW</span>
+              <span class="flex items-center gap-1"><span class="w-3 h-1 bg-slate-500 rounded"></span>10檔等權重</span>
+            </div>
+          </div>
+          <div class="w-full overflow-x-auto">${chartSvg}</div>
+        </section>
+
+        <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-sm mb-3">📋 目前具體持股部位（Current Holdings）</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead><tr class="text-[11px] text-slate-400 uppercase bg-slate-50">
+                <th class="py-2 px-3">標的</th><th class="py-2 px-2 text-right">持股數</th><th class="py-2 px-2 text-right">含費均價</th>
+                <th class="py-2 px-2 text-right">最新收盤</th><th class="py-2 px-2 text-right">市值</th><th class="py-2 px-2 text-right">未實現損益</th>
+              </tr></thead>
+              <tbody>${holdRows}</tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
+            <h3 class="font-bold text-slate-900 text-sm">⏳ 待開盤執行具體委託單（Pending Order Sheet）</h3>
+            <span class="text-[11px] font-mono text-slate-500">${pending ? `訊號日 ${escapeHtml(pending.signal_market_date)} → 預計以${escapeHtml(pending.execute_on)}撮合` : "目前無待執行單"}</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead><tr class="text-[11px] text-slate-400 uppercase bg-slate-50">
+                <th class="py-2 px-2 text-center">動作</th><th class="py-2 px-2">標的</th><th class="py-2 px-2 text-right">預估股數</th>
+                <th class="py-2 px-2 text-right">參考價</th><th class="py-2 px-2 text-right">預估金額</th><th class="py-2 px-2 text-right">預估稅費</th>
+                <th class="py-2 px-2 text-right">目標權重</th><th class="py-2 px-2">選股與風控依據</th>
+              </tr></thead>
+              <tbody>${pendRows}</tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+          <h3 class="font-bold text-slate-900 text-sm mb-3">🧾 歷史逐筆交割對帳單（Executed Trade History）</h3>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead><tr class="text-[11px] text-slate-400 uppercase bg-slate-50">
+                <th class="py-2 px-2">成交日</th><th class="py-2 px-2 text-center">動作</th><th class="py-2 px-2">標的</th>
+                <th class="py-2 px-2 text-right">股數</th><th class="py-2 px-2 text-right">開盤成交價</th><th class="py-2 px-2 text-right">成交金額</th>
+                <th class="py-2 px-2 text-right">手續費</th><th class="py-2 px-2 text-right">證交稅</th><th class="py-2 px-2 text-right">已實現損益</th>
+              </tr></thead>
+              <tbody>${tradeRows}</tbody>
+            </table>
+          </div>
+        </section>
+      `;
     }
 
     function renderWarRoomList() {

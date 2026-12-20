@@ -31,6 +31,7 @@ from src.config import (
 from src.crawler_aligner import parse_cutoff_datetime, run_cross_market_crawl_and_align
 from src.feature_extractor import FinancialFeatureExtractor, fetch_us_leaders_returns
 from src.hybrid_predictor import HybridStockPredictor, save_predictions_bundle
+from src.paper_trader import update_paper_trading_ledger
 from src.wiki_graph import compile_wiki_incrementally, retrieve_2hop_context
 
 
@@ -165,6 +166,17 @@ def node_export_outputs(state: PipelineState) -> PipelineState:
             pass
 
     latest_json = save_predictions_bundle(predictions, base_date)
+
+    # 同步更新三個月前瞻實盤模擬帳本（零未來函數：僅收盤/開盤後撮合與結算）
+    try:
+        pred_bundle = json.loads(latest_json.read_text(encoding="utf-8"))
+        ledger = update_paper_trading_ledger(predictions_bundle=pred_bundle)
+        print(
+            f"[Paper Trader] status={ledger['status']} | NAV=NT${ledger['total_nav_ntd']:,} "
+            f"({ledger['net_profit_rate_pct']:+.2f}%)"
+        )
+    except Exception as exc:
+        print(f"[Paper Trader] 警告：更新模擬帳本略過 ({exc})")
 
     # 彙整綜合 Markdown 日報至 outputs/latest_report.md (含多週期 1日/3日/5日/兩週/一個月 預測對照)
     def _fmt_h(pred_obj: Dict[str, Any], h_key: str) -> str:
