@@ -14,6 +14,21 @@
 
 
 
+
+## 2026-12-22
+
+### 跨市場供應鏈增量動態追蹤 (2026-12-22)
+- **時間戳記 (CST)**：2026-12-22 08:30 (<= 08:30 CST 已驗證)
+- **多空立場標記**：[BULLISH]
+- **供應鏈傳導方向**：[[Broadcom]] / [[Marvell]] / [[Coherent]] ──► [[矽光子與CPO]] ──► [[3450_聯鈞]] / [[3163_波若威]]
+- **矛盾資訊標記**：[低分歧] — 跨市場產業動態與營收擴張敘事大致同向。
+- **關鍵跨市場新聞摘要**：
+  - [TW] **11月營收連8月年增 法人看好聯鈞明年EPS年增率可達80%以上 - 蕃新聞**（蕃新聞, `2026-12-22 08:00`）
+  - [US] **Marvell Technology (NASDAQ:MRVL) Posts Record Sales And Lifts Its Forward View - Kalkine Media**（Kalkine Media, `2026-12-22 00:36`）
+  - [US] **Marvell Stock Price Surges 19% in a Week on AI Recovery and Lumentum Deal - CoinCodex**（CoinCodex, `2026-12-21 22:17`）
+  - [TW] **聖誕行情周三見真章！國安基金兆元銀彈何時注入？ - 鉅亨網**（鉅亨網, `2026-12-21 17:54`）
+  - [TW] **矽光子CPO 是什麼？量子金鑰QKD 點火？2026 矽光子概念股與光通訊產業鏈一次看｜豐雲學堂2026 年 12 月 - 永豐金證券**（永豐金證券, `2026-12-21 17:52`）
+
 ## 2026-12-21
 
 ### 輝達Rubin平台驅動CPO/NPO放量，波若威獲目標價上調與EPS預估看高
