@@ -12,11 +12,11 @@
   },
   "status": "ACTIVE",
   "initialized_at": "2026-12-20 17:16:23 CST",
-  "updated_at": "2026-12-22 22:23:34 CST",
-  "latest_market_date": "2026-12-22",
+  "updated_at": "2026-12-23 13:56:51 CST",
+  "latest_market_date": "2026-12-23",
   "last_rebalance_market_date": "2026-12-21",
-  "trading_days_completed": 2,
-  "trading_days_since_rebalance": 1,
+  "trading_days_completed": 3,
+  "trading_days_since_rebalance": 2,
   "cash_ntd": 265006,
   "holdings": {
     "1519": {
@@ -26,10 +26,10 @@
       "avg_cost": 604.52,
       "cost_basis_ntd": 380241.0,
       "entry_date": "2026-12-21",
-      "last_price": 603.0,
-      "market_value_ntd": 379287,
-      "unrealized_pnl_ntd": -954,
-      "unrealized_pnl_pct": -0.25
+      "last_price": 590.0,
+      "market_value_ntd": 371110,
+      "unrealized_pnl_ntd": -9131,
+      "unrealized_pnl_pct": -2.4
     },
     "3017": {
       "ticker": "3017",
@@ -38,21 +38,21 @@
       "avg_cost": 2552.18,
       "cost_basis_ntd": 354753.0,
       "entry_date": "2026-12-21",
-      "last_price": 2345.0,
-      "market_value_ntd": 325955,
-      "unrealized_pnl_ntd": -28798,
-      "unrealized_pnl_pct": -8.12
+      "last_price": 2115.0,
+      "market_value_ntd": 293985,
+      "unrealized_pnl_ntd": -60768,
+      "unrealized_pnl_pct": -17.13
     }
   },
-  "holdings_market_value_ntd": 705242,
-  "total_nav_ntd": 970248,
-  "net_profit_ntd": -29752,
-  "net_profit_rate_pct": -2.98,
-  "est_exit_cost_ntd": 2717,
-  "liquidation_nav_ntd": 967531,
-  "liquidation_net_profit_rate_pct": -3.25,
+  "holdings_market_value_ntd": 665095,
+  "total_nav_ntd": 930101,
+  "net_profit_ntd": -69899,
+  "net_profit_rate_pct": -6.99,
+  "est_exit_cost_ntd": 2562,
+  "liquidation_nav_ntd": 927539,
+  "liquidation_net_profit_rate_pct": -7.25,
   "realized_pnl_ntd": 0,
-  "unrealized_pnl_ntd": -29752,
+  "unrealized_pnl_ntd": -69899,
   "cumulative_fees_ntd": 628,
   "cumulative_taxes_ntd": 0,
   "benchmarks": {
@@ -62,8 +62,8 @@
       "shares": 10919.617486,
       "entry_date": "2026-12-21",
       "entry_price": 91.5,
-      "nav_ntd": 987679,
-      "return_pct": -1.23,
+      "nav_ntd": 950553,
+      "return_pct": -4.94,
       "entry_fee_ntd": 855
     },
     "equal_weight_10": {
@@ -111,8 +111,8 @@
           "entry_price": 138.5
         }
       },
-      "nav_ntd": 1004552,
-      "return_pct": 0.46
+      "nav_ntd": 948354,
+      "return_pct": -5.16
     }
   },
   "risk_state": {
@@ -189,6 +189,18 @@
       "bm_0050_return_pct": -1.23,
       "bm_eqw_nav_ntd": 1004552,
       "bm_eqw_return_pct": 0.46
+    },
+    {
+      "date": "2026-12-23",
+      "label": "12-23",
+      "nav_ntd": 930101,
+      "net_profit_rate_pct": -6.99,
+      "cash_ntd": 265006,
+      "holdings_mv_ntd": 665095,
+      "bm_0050_nav_ntd": 950553,
+      "bm_0050_return_pct": -4.94,
+      "bm_eqw_nav_ntd": 948354,
+      "bm_eqw_return_pct": -5.16
     }
   ]
 }
