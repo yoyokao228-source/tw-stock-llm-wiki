@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 13:56:51 CST",
-  "base_date": "2026-12-23",
+  "updated_at": "2026-12-24 14:02:02 CST",
+  "base_date": "2026-12-24",
   "tickers": {
     "2330": {
       "root": "2330_台積電",
@@ -342,8 +342,8 @@
       ],
       "hop2_nodes": [
         "3017_奇鋐",
-        "2382_廣達",
         "Broadcom",
+        "2382_廣達",
         "先進製程與CoWoS封裝",
         "邊緣AI與機器人",
         "2330_台積電"
@@ -417,15 +417,15 @@
         },
         {
           "source": "AI伺服器與散熱",
-          "target": "2382_廣達",
-          "hop": 2,
-          "label": "廣達"
-        },
-        {
-          "source": "AI伺服器與散熱",
           "target": "Broadcom",
           "hop": 2,
           "label": "Broadcom"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "2382_廣達",
+          "hop": 2,
+          "label": "廣達"
         },
         {
           "source": "NVIDIA",
@@ -506,8 +506,8 @@
       ],
       "hop2_nodes": [
         "2317_鴻海",
-        "2382_廣達",
         "Broadcom",
+        "2382_廣達",
         "先進製程與CoWoS封裝",
         "邊緣AI與機器人",
         "2330_台積電"
@@ -581,15 +581,15 @@
         },
         {
           "source": "AI伺服器與散熱",
-          "target": "2382_廣達",
-          "hop": 2,
-          "label": "廣達"
-        },
-        {
-          "source": "AI伺服器與散熱",
           "target": "Broadcom",
           "hop": 2,
           "label": "Broadcom"
+        },
+        {
+          "source": "AI伺服器與散熱",
+          "target": "2382_廣達",
+          "hop": 2,
+          "label": "廣達"
         },
         {
           "source": "NVIDIA",
