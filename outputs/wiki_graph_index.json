@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25 13:51:19 CST",
-  "base_date": "2026-12-25",
+  "updated_at": "2026-12-26 13:47:20 CST",
+  "base_date": "2026-12-26",
   "tickers": {
     "2330": {
       "root": "2330_台積電",
@@ -671,10 +671,10 @@
       "hop2_nodes": [
         "3163_波若威",
         "NVIDIA",
+        "TSMC",
         "先進製程與CoWoS封裝",
         "2330_台積電",
-        "3711_日月光投控",
-        "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        "3711_日月光投控"
       ],
       "edges": [
         {
@@ -750,6 +750,12 @@
           "label": "NVIDIA"
         },
         {
+          "source": "矽光子與CPO",
+          "target": "TSMC",
+          "hop": 2,
+          "label": "TSMC"
+        },
+        {
           "source": "Broadcom",
           "target": "先進製程與CoWoS封裝",
           "hop": 2,
@@ -814,12 +820,6 @@
           "target": "3450_聯鈞",
           "hop": 2,
           "label": "3450_聯鈞"
-        },
-        {
-          "source": "Marvell",
-          "target": "3163_波若威",
-          "hop": 2,
-          "label": "3163_波若威"
         }
       ]
     },
@@ -835,10 +835,10 @@
       "hop2_nodes": [
         "3450_聯鈞",
         "NVIDIA",
+        "TSMC",
         "先進製程與CoWoS封裝",
         "2330_台積電",
-        "3711_日月光投控",
-        "2026-12-12_台積電N2滿載與CoWoS外溢日月光"
+        "3711_日月光投控"
       ],
       "edges": [
         {
@@ -914,6 +914,12 @@
           "label": "NVIDIA"
         },
         {
+          "source": "矽光子與CPO",
+          "target": "TSMC",
+          "hop": 2,
+          "label": "TSMC"
+        },
+        {
           "source": "Broadcom",
           "target": "先進製程與CoWoS封裝",
           "hop": 2,
@@ -978,12 +984,6 @@
           "target": "3450_聯鈞",
           "hop": 2,
           "label": "3450_聯鈞"
-        },
-        {
-          "source": "Marvell",
-          "target": "3163_波若威",
-          "hop": 2,
-          "label": "3163_波若威"
         }
       ]
     },

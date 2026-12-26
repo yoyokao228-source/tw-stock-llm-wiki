@@ -1,0 +1,1299 @@
+{
+  "base_date": "2026-12-26",
+  "cutoff_cst": "2026-12-26 08:30:00 CST",
+  "total_aligned_articles": 94,
+  "sectors": {
+    "先進製程與CoWoS封裝": [
+      {
+        "title": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape - BigGo Finance",
+        "source": "BigGo Finance",
+        "published_at": "2026-12-26 07:35",
+        "published_at_iso": "2026-12-26T07:35:00+08:00",
+        "summary": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape &nbsp;&nbsp; BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkWHlldlk1RnVVWXhFZzk2QlplWGlBVnhRbDU1REY4T1YwV2J3cWFjdklOckF0U3NZUHlxY21RU285c3dJSVBnTko1dUd6MmVoVkpFWGd2Rm0ybmx4a3V2UFFYcnY0QVE2Q3Awb0cwQjhzZUFGMVE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "AI鬧錢荒》台股逾30檔AI股 越敢借越會賺 - 自由時報",
+        "source": "自由時報",
+        "published_at": "2026-12-26 07:35",
+        "published_at_iso": "2026-12-26T07:35:00+08:00",
+        "summary": "AI鬧錢荒》台股逾30檔AI股 越敢借越會賺 &nbsp;&nbsp; 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xazJHOXNQQkF1eThJVGZoNGdIZW5KMGFJNUJBbDZNMDM4VDNIS0FzY0pQeTFCTENWTWNtSUlkSkdOQzBWUHVjRHRuVUxuZFhIVExLNHlDZHA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Unpacking the chip packaging problem - SDxCentral",
+        "source": "SDxCentral",
+        "published_at": "2026-12-26 07:02",
+        "published_at_iso": "2026-12-26T07:02:17+08:00",
+        "summary": "Unpacking the chip packaging problem &nbsp;&nbsp; SDxCentral",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSdWtmajlwOFdDUjdXR3RyVEE1LWR2bEtDZGhsZlFrLWdSbDlyMHhUVWN4TUs3OWZWWW1Zd21VZ0VoZmZOZW1ENEowWEw5THEtUS1aZnpkTndnWW93OWhtVUhVLTh5MzBfeDhpQVktRDB1V2dpT2lOVmd5UUJsdw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "台積電2027年產能傳全被搶光！AI伺服器增速恐驟降至8％ 專家示警：2028年恐迎產能過剩考驗 - FTNN 新聞網",
+        "source": "FTNN 新聞網",
+        "published_at": "2026-12-26 06:50",
+        "published_at_iso": "2026-12-26T06:50:00+08:00",
+        "summary": "台積電2027年產能傳全被搶光！AI伺服器增速恐驟降至8％ 專家示警：2028年恐迎產能過剩考驗 &nbsp;&nbsp; FTNN 新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uUGFIQzlKVjZfUGZoV1RQQTl2RzVyakdHZUtCazV0T1RfczV5bEtlOWpScWdIdVNXTWRHNlM0cHdTS004bFhrdEdPNA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "日月光投控(3711) 個股概覽 | 個股 - 股市 - CMoney",
+        "source": "CMoney",
+        "published_at": "2026-12-26 05:55",
+        "published_at_iso": "2026-12-26T05:55:08+08:00",
+        "summary": "日月光投控(3711) 個股概覽 | 個股 - 股市 &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSdEl5ZzRfRlFXd0w4Zks2MmRNX0U5bEVQWEZycWhVLUc4VWRGOU1mX196ODh1Xy1HN2w3aFFxRWR4RjNNa2V2dzJyLTRhRnVMOFZz?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "晶片國安 美國當寶台灣當草 - 中時新聞網",
+        "source": "中時新聞網",
+        "published_at": "2026-12-26 04:10",
+        "published_at_iso": "2026-12-26T04:10:00+08:00",
+        "summary": "晶片國安 美國當寶台灣當草 &nbsp;&nbsp; 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJWEhUdlpqX0ZBSkhsU1U4ZzJobkFNOVpzYTZiWFVEcml1aUFOUUtEVGY5VDFyNmF6bE5PZklFaVRlenE4aEJ1RDRnT1p6YTBjSERLZmk5Qkg2aEhPNUNHck1qUFp2aUV2RGNj?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "SEMI：先進封裝未來十年主引擎- 財經要聞- 工商時報 - 中時新聞網",
+        "source": "中時新聞網",
+        "published_at": "2026-12-26 04:10",
+        "published_at_iso": "2026-12-26T04:10:00+08:00",
+        "summary": "SEMI：先進封裝未來十年主引擎- 財經要聞- 工商時報 &nbsp;&nbsp; 中時新聞網",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9nbTRkRVpUQ0RJV1ZVN2N5QTc0ZzJIbkpVVVU5UFhqY3d2aDdudGl0eVpMQ2hJQ3ktYzduSjd1WVdLMFhJRmJSbDFzLWY2WWV3QmE1cmh4bDdLQ0p2UlUtX2pWYTFqZzJNY3VZ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報 - 工商時報",
+        "source": "工商時報",
+        "published_at": "2026-12-26 03:00",
+        "published_at_iso": "2026-12-26T03:00:00+08:00",
+        "summary": "半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報 &nbsp;&nbsp; 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQnVfVzV3WHhmR1BSZmtYUHZRU19jZ2tsZlFyWEFTcjZXei1jTEFCd2FqbzBpcUFHQzJWUm9XWGJEb2RLSll3Ym4tZWRVYVNPb1B4LTNYNk5qOGpMMnYw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "AI功耗破3,500瓦台鏈迎升級- 日報 - 工商時報",
+        "source": "工商時報",
+        "published_at": "2026-12-26 03:00",
+        "published_at_iso": "2026-12-26T03:00:00+08:00",
+        "summary": "AI功耗破3,500瓦台鏈迎升級- 日報 &nbsp;&nbsp; 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XWGVIY1B2TVcyM3FNX2ZvYUVrbVVOT1BhenV6cTItak9PRU55Q0s2X0x3b3lPWlRrOTZNeWpwU2d6TlpEOUtJNTN4YU5hLUdVdy0xV3pwLTM4SVNoMnpj?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI - Wccftech",
+        "source": "Wccftech",
+        "published_at": "2026-12-26 02:20",
+        "published_at_iso": "2026-12-26T02:20:50+08:00",
+        "summary": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI &nbsp;&nbsp; Wccftech",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGhFR202dzBRRmRBdWY2ZU9rZ2E0MS0tdEJNZ2g5UTV4a29mYm4wOGZkaUU5UVpLR2RnZHowcEgyb2ZQWk5sVU9VVU5zb2pENzIxRXR3c1REUW1yNEtuZGJsODMwVTFCdWVHNGVKUWNMMkd4MVVPTm82TVd6ak1BV1llNUVkZVNlNEtn0gGQAUFVX3lxTE1heE1NUEpmdGFQUTZ1TE83bm52ODFPOFJPb2R4T3ZJUXZoUkdXZWl0aEUwdm9ZVnE0ZGRzcVpQQ1NLaXdTcHRTb2RtTDJhQkVKVUpseUJKNjMzd2w3b283NHJZMmx6Z2xBWDc5M0dqbUl2TFR4d3RMMjZERVREcWhDMFlDSURla1VPdDJQN1JTdw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "AI Inference Reshapes the Chip Landscape! Mizuho: ASIC Shipments to Surpass GPUs Next Year, with Broadcom as the Biggest Winner - 富途牛牛",
+        "source": "富途牛牛",
+        "published_at": "2026-12-26 01:50",
+        "published_at_iso": "2026-12-26T01:50:00+08:00",
+        "summary": "AI Inference Reshapes the Chip Landscape! Mizuho: ASIC Shipments to Surpass GPUs Next Year, with Broadcom as the Biggest Winner &nbsp;&nbsp; 富途牛牛",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNjhSQXNSNV9ELWlVZTl2Yndqa2U0dEVkYzRkSUdENEwxeUVNMGRMSDZfNHVFZEItVTVJaU9vUWtpU2N5UXlEb0cyT3l5WlMwMHJxRDVrLXIyYzhSaEgyWVFRblh6d2hIYTJEQm1IZUVhOFlkMW4wdGZGYjZkODRLb2E3LUEyRlluVzdndjV1dEFQV1BuYUJ0NE5MQkRDNFRzdjBuSXYwX25mQjNQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Why a $28 billion chip factory loses money every hour it sits idle - Martin Cid Magazine",
+        "source": "Martin Cid Magazine",
+        "published_at": "2026-12-25 22:15",
+        "published_at_iso": "2026-12-25T22:15:14+08:00",
+        "summary": "Why a $28 billion chip factory loses money every hour it sits idle &nbsp;&nbsp; Martin Cid Magazine",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWW5GMzY1VmV3dG4xYVJtZlVNWXdSZWkxVG5VMm05LW9IMnBmNnBYNVphSDFYZlJvaWtxLWtqWWpCOG9IRzc2a1BiY2p6ZmtGaEExcVFnWmhzODRQMTFIZ2NsMjM4eHY3aThzZHBtTU0xeHBESDBBaUdadmY2TzBhRGVqSVhrSVBWbFZ3WFRaVFpKNDNyeXc?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "全球Edge AI釋279億鎂商機 台28廠受惠 - 鏡週刊Mirror Media",
+        "source": "鏡週刊Mirror Media",
+        "published_at": "2026-12-25 22:00",
+        "published_at_iso": "2026-12-25T22:00:00+08:00",
+        "summary": "全球Edge AI釋279億鎂商機 台28廠受惠 &nbsp;&nbsp; 鏡週刊Mirror Media",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOdkR5Ums3VEZ5RE42QWdBV19PeFpOTzREblVDcHJXSWhtNDRHaWYzQk5OMV9ITjltSFlLaTJaRXpUTndsbWxUdlFobWgtTEZHVGMxMVZwYUtuMzhK?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs - Tom's Hardware",
+        "source": "Tom's Hardware",
+        "published_at": "2026-12-25 20:30",
+        "published_at_iso": "2026-12-25T20:30:00+08:00",
+        "summary": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs &nbsp;&nbsp; Tom's Hardware",
+        "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWVdaMUVfVnJlelFoaVVWdy1KaXhrMEFfRERmVWtzLTBDN0lDXy1WbDZ3eHdYSVUyMkhqQ1Y0ZHVhd2cyQUktWVlDcEE1eFMyQWdZWGs3d3haODVxSVNEYlB5NGlPNVR2c1Yyb3ppUzZqQlR2QQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "鉅亨速報 - Factset 最新調查：安可AMKR-US的目標價調降至59.5元，幅度約5.56% - TradingView",
+        "source": "TradingView",
+        "published_at": "2026-12-25 20:15",
+        "published_at_iso": "2026-12-25T20:15:25+08:00",
+        "summary": "鉅亨速報 - Factset 最新調查：安可AMKR-US的目標價調降至59.5元，幅度約5.56% &nbsp;&nbsp; TradingView",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kaXJNY2hWVXVZcE1JTndFTUtZX0l6LUNZc3lPUTF3RUVrN2YydTdzdGFfNnRQNkdSODJ1a1NLTXFEOEZEUm9pZ2RPVlFOeVpmdllINXZ6aW1PbmJHRTdBWTY5VnE?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "從用電改用光！台積電COUPE矽光子白話拆解：2027真能接棒CoWoS嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2026-12-25 20:03",
+        "published_at_iso": "2026-12-25T20:03:05+08:00",
+        "summary": "從用電改用光！台積電COUPE矽光子白話拆解：2027真能接棒CoWoS嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rZEVZZTlaVnY2QzgzVTBLWGwyWjNDTW11U19QdG1qUDdhdktIaGxibFpwVEg2YkI4MlV2ODk0UVN5MERJM2R5WllocXpYVlpmMTIyQlBVQnNjaTIxcXfSAWNBVV95cUxPbWFXVDA4Y2lxcWNtNFMtWFZKNVBUNDhfcVFsNWROc1JzQVhMQzF0TDVMM0FVeHlfYjlsOFVuWUVwdnRiblpjekdqOE1SMUZoVG80M1h2eTlpMG5pcWtuWWxIMDA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2026-12-25 20:00",
+        "published_at_iso": "2026-12-25T20:00:07+08:00",
+        "summary": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQNXFRZFRGRDhPUnI2ZnFiZFhNU3lfU1Rfc3czLVNMZlJvZC1ZUTlhWnhKT09qcDFfVGtGZ3ZjeFFlVWx1VExRQnRydFNNTzNrRGhKSUMwM3dKMzZYMUdhUGJ3MUVBak5VN3U1RXdsMmZ6TlpRSm0tWHY4czNEb2tVdWgyX003cnB4dnNYNmFZaHZQSnpXcFU2cEY5eE9tTV9HbnhEQkttYXFiZzM1SFU2RFNiTjVSUHdiMk8xbGFnMTJyVTY0cVVzZUV5cWloUk9wRDZEWlJHX0xiU0RaTGpjWXBvY1JmQ29NcU9sVlRjRURHMVViRk5paFIxa0FRblNwMmNzYmJ2MlJVZnQ2OVNhVWN6SGhPVXhF?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大 - TechNews 科技新報",
+        "source": "TechNews 科技新報",
+        "published_at": "2026-12-25 19:43",
+        "published_at_iso": "2026-12-25T19:43:29+08:00",
+        "summary": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大 &nbsp;&nbsp; TechNews 科技新報",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWVpck5pcG5NeHlpSTIwUVVoRjJtaXhscDhXTFVlNGZnQmtMUEd3MFVGN3pyZ0Z1dnFtRHI1X05YQmJKdHpQcURlZkVMUWVmQkJWWHdxMTdmdkZrVDBzdHA2VWF2RnVmY0dRTEprcTU3b0NFVzY3REpTVjlXc1BCWEM5MG1YVnJCLUhfdzJXR2VuZw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "台積電、ASML都上榜！外媒點名「買這5檔」未來5年讓你致富 避險基金狂掃貨 - 自由時報",
+        "source": "自由時報",
+        "published_at": "2026-12-25 18:11",
+        "published_at_iso": "2026-12-25T18:11:29+08:00",
+        "summary": "台積電、ASML都上榜！外媒點名「買這5檔」未來5年讓你致富 避險基金狂掃貨 &nbsp;&nbsp; 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90dXExQVFUYUl0N1NlSVk2bkEyemRoQ1U1Mk05eHE3R0tYekxDNkdGVmpaeExMbEZGWGJUVDVmT19MYnhfYldIdDVCZHhuYXUxMUs3SDRRMGg?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "女股神12月兩度加碼＋外資調高目標價台積電後市看俏- 國際 - 工商時報",
+        "source": "工商時報",
+        "published_at": "2026-12-25 18:10",
+        "published_at_iso": "2026-12-25T18:10:00+08:00",
+        "summary": "女股神12月兩度加碼＋外資調高目標價台積電後市看俏- 國際 &nbsp;&nbsp; 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14c2xFZ0dTTGdnYW50cXowQjNMbS1fYlg3TFdUcjlmeFlNNzAySVNuSFpQWkhLTERIQ3FnbTJIQkZnNGU5YnR1akkwTVZlcGNXeUl2NE9kUnJaUlIySjI0?oc=5",
+        "region": "TW"
+      }
+    ],
+    "AI伺服器與散熱": [
+      {
+        "title": "鴻海股價225元今年還跌2.39%！營收破10兆封關剩4天，231元翻正嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2026-12-26 08:20",
+        "published_at_iso": "2026-12-26T08:20:04+08:00",
+        "summary": "鴻海股價225元今年還跌2.39%！營收破10兆封關剩4天，231元翻正嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yay1hSU9XVjNVQ011aHJ5WmZSVzQ5bFRZNkFONjEtMWdSSVF4cXZjUzhJbVIyejUtYk9RREY1RGxqUXFTUWxmaUJjNGExdmJ5MHhrVmpNSTlNQzN1RnfSAWNBVV95cUxPSEhsTnpKcFlWcVh1Y3hENDFxdExjSVVsVVlSWmxFb2NfVTExeVNkRTZ1MTVJTEx4cjg3b2ZaWS1tM2dLbGlZYU9MeGRfS2YybVB5WFVVLU01anRucVNpalU5U0E?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Dell Is Up 25% in a Month and Super Micro Is Up 22%: Take Profits, or Hold On? - TIKR.com",
+        "source": "TIKR.com",
+        "published_at": "2026-12-26 05:56",
+        "published_at_iso": "2026-12-26T05:56:15+08:00",
+        "summary": "Dell Is Up 25% in a Month and Super Micro Is Up 22%: Take Profits, or Hold On? &nbsp;&nbsp; TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkVJT3BUeG1paHpianBzWFJsdEFncUd6SzFDb2p5bzFsdkJrZVcwX0cwdlVXZURHOFFKX2dzZDI0VEs3NzlOVGRoUDhuSExSS2ZlazBIRGFHUjV0TlhBSUw3Z01KT2lLWURZVU42bG9CUHZpYkowQmNHeVYzWmNWcmx6LV9lWDczTWx1OHkyaDhwNkJ0dzhURzlnUnp3ZDVz?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order - TIKR.com",
+        "source": "TIKR.com",
+        "published_at": "2026-12-26 02:48",
+        "published_at_iso": "2026-12-26T02:48:29+08:00",
+        "summary": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order &nbsp;&nbsp; TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdk1oN1pxX0ZOX0o5WHJieGZKUTZHWl9weHRDQmVEZnFVcVpNVG02eFFrNlNJS244azNOS3lNc1YtelhkNF9iMy1PSl9PYVNCdEJNQjVKcUxLdTRBaVQyRjJIV1RsS21kLUdFaFhCS1lqck5zaDRfSEFNbTJlQm84akJkSGtCMzZSTWNhUzBCeWhJLTdCU3hXVkt4aw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-26 02:17",
+        "published_at_iso": "2026-12-26T02:17:00+08:00",
+        "summary": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVEhnNUdRcXFPTW5uMTZ5VTJBTzJXYW41S0Y2VWJuYzJraUFNbS0yVTdoZldJX3pxa1NORjVqYl9EY3J0ZW0wUEFMWDVmUGRXa0haS0RrNUJVUnBLZUYxLXQ1dE0taEx1WTR1YklLbTZjMmxEVVdDRl8yV1RQZ2pGSnVWLVpiRUlPNmdpU2hrRjRzUjFrSnU1clV6a3o4em5TbnFCQ184TXRNYURRWE9NcjJsdWxIVnFxaWphcTcyb00?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Harbor Emerging Markets Select ETF Q3 2026 Commentary (EMES) - Seeking Alpha",
+        "source": "Seeking Alpha",
+        "published_at": "2026-12-25 23:50",
+        "published_at_iso": "2026-12-25T23:50:00+08:00",
+        "summary": "Harbor Emerging Markets Select ETF Q3 2026 Commentary (EMES) &nbsp;&nbsp; Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQemp1d1hKanA4QUVsZWd2dzRTd016UUtiUjFrNWRjNF8zN3RMYjJJYXBqVU5tLXp0VU16SW42QVpmNVp0QzdEY0RQd1NVMlB1MmlYc0FNbzd3VkljNjR5YkhDbmpTUjJPVlQzUS1yU0xHY25uMWMxZW1QYllZZnY4VU9IUzNSZWg5NExfazdySjBNclFFZWtxdlJxTUxRR2xqUFdBU3V1TU4yMmJBcEpad1BJdUNJSnJvbUFWSl9TbHc?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "【本週復盤】智易先轉強，鴻海、緯創AI交換器股12/28看點-起漲K線 - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2026-12-25 23:26",
+        "published_at_iso": "2026-12-25T23:26:36+08:00",
+        "summary": "【本週復盤】智易先轉強，鴻海、緯創AI交換器股12/28看點-起漲K線 &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOEhxRGxFSHc2WVVPWDd6RFRfOXhhSW5xVXFIMzB0M1NIQS1DbnVPVjNSLUpqTTdyZW5CajJRUEJsOXJxa2w4NmI4elYwaTRpV0EySmR6SWxZYWN2VmlFOTdxNUwzd3FFa0JNNXF3cExCYjEyTGViaTJvRVR1emcxdGd0Q2E?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "OpenAI建轉型學院 鴻海受惠 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-25 23:14",
+        "published_at_iso": "2026-12-25T23:14:29+08:00",
+        "summary": "OpenAI建轉型學院 鴻海受惠 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyZWg3UWp3dElDTFMzNmZSd0M3enAtc2N5cXpMREhQcGRISXRPM19PTC1mRkktZm9VNmduTjJnRDhvdjMtVElCUWw4S1A5bE1wVDZfcGZ4V0xSUdIBX0FVX3lxTFBjVG53STlOcjRqR25DMXFoM0VhaHhzckdlc3VkUnBxZ1hNQ2JhNG9hVTlvVGU0MWtCRVhQOEZYeFR2N1pXNUxhODhNam5XS0hsU3RMRWU1RnRHUVhjeUhn?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow? - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-25 23:03",
+        "published_at_iso": "2026-12-25T23:03:00+08:00",
+        "summary": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow? &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGwtc09PMDNoWWd5WDVoWmlTZExrZmFPbWI3NjFLYlc3NE9pakVSREdJckZreGV4Wk03YVFjeUloNHJvNWgtamJQU1pGSnc2b1FjNmhuZHp6Y09nMDNzMkVieTM1aGlna2NJUHhpUWRzblR1MG1GamFqZmYtc0VNeWRkNEVMM2xvZC1vbzZNNDVxcXNnbTlwaDRfZHdkR3pQRTlROWl2VXIyTXFMcWtJcnNRS2NGZw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "高盛揭量子運算四大共識 看好鴻海、信驊 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-25 21:00",
+        "published_at_iso": "2026-12-25T21:00:00+08:00",
+        "summary": "高盛揭量子運算四大共識 看好鴻海、信驊 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBza1Fkcm04R1ZkTVo1RTZraktkbEVDS3ZObkxDaGtvUWxjZzdMWjRNeDNDQmJDWjV4Wjk1VmR1OEtDeXFUaERXQXZVZ0N4UFJZQlhvRXlHVG9RZ9IBX0FVX3lxTE4yNVFTcVVCMWN6dGhoQ2hKX0VyVDV0LWxta2tsaHp0TE1LUnF1cVlNNmcxSGZmenluUUhWZ2JPcmEtYkNHbTI3UWluODZsbkZ4WlZkWVhGQTJoNUU4VW53?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海股價225元拚量子運算！高盛目標400元1月6日開講，AI外下一個風口嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2026-12-25 20:22",
+        "published_at_iso": "2026-12-25T20:22:05+08:00",
+        "summary": "鴻海股價225元拚量子運算！高盛目標400元1月6日開講，AI外下一個風口嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yTHdnb0JEZEpkNE5iZUxGeUZSMnhHTllmVmJ5dGp0Q0c3SDVJTkR0UVl4UkxwUW12ZmFib2EyRFIxcEFCb1pyTFd6OHFfaWlTc2NEZGxydE1xRzFNQ3fSAWNBVV95cUxNb1gxeWY5eGhKYl9nUms3RlcwQ0dJS1NSSXo4ZW40clVVbmtVYVVXSFRyTWUtdXNtSHBmZXdSbkZrSWRlN2phUDh6X1pvd3lsbU5VellYV2otYTZnLVVid1BOOWc?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "川普表態將簽署晶片限令！AI 股將迎來大跌，還是下一次布局機會？解析台股三大情境 - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2026-12-25 19:21",
+        "published_at_iso": "2026-12-25T19:21:24+08:00",
+        "summary": "川普表態將簽署晶片限令！AI 股將迎來大跌，還是下一次布局機會？解析台股三大情境 &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JTDRXaGJnVWZVMUxqd0dlb2QyYVVORXlfdW9FdkkxMEoxWVdIWXRDeVhoaXlBU1hKYlN4SE54cjJaT05hLVdCaHVYYXNSS25xNDlCVGp4cjhPQzdCa2fSAWNBVV95cUxPOWUwbE15T3JZUVNXQlJfczF3S0NNVnNyMElXaDNYVVZiZ2xpVUljVUdxSEdaOWcyQzZBZmV6N1l2LXFCNE8zRXRmR3B6VjdKcmItcmxMT2xhaF9PU3p4MmJoNG8?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "AI 伺服器需求若修正，鴻海美國營收風險在哪？ - CMoney",
+        "source": "CMoney",
+        "published_at": "2026-12-25 18:47",
+        "published_at_iso": "2026-12-25T18:47:23+08:00",
+        "summary": "AI 伺服器需求若修正，鴻海美國營收風險在哪？ &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tUGpseVFyb2xUZGZSSi1FeVREQVpOUWVLUTNkWnRBZTRzZUhGbm9EeTBPNkd4Qk1aNjdQeTZEbjZKRXBHY1dQa2xYbDBaWm9XcXpuUjVXSjFxWDBLQ2M4akdlckxIUkFhS200bEpDX3htMjY3TDh0cVlrdw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "美嚴查伺服器出貨軌跡 代工廠成本間接拉高 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-25 16:00",
+        "published_at_iso": "2026-12-25T16:00:00+08:00",
+        "summary": "美嚴查伺服器出貨軌跡 代工廠成本間接拉高 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tQ3pCeDMxeFl5UzExUk8zR2NaSjFPcHpsRmwxOXhYdXhySU9zTGlqUUdGR0VFdlNWeEpkdlNSVkJ6SDJzMjgtNUc5c21BbjhnTXdFRWc1MFlpQdIBX0FVX3lxTE9XTHZXcFJmR1NMWktRd241QXF0QVJIWk1hLU10Z1JTMDdOTl9MZnl0MHduT2FLeXU0VGdmRi1Ic05wMTlyelgyVUt2MjZyZTlYWUVZOEEyLUVxUVBwQy1n?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "美最大電網公司 PJM 示警缺電 拖累 AI 基建牽動台鏈出貨 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-25 16:00",
+        "published_at_iso": "2026-12-25T16:00:00+08:00",
+        "summary": "美最大電網公司 PJM 示警缺電 拖累 AI 基建牽動台鏈出貨 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mQm84dWktMnEwRF9uWkV5QTJ0MWJvZWstUHZ6TFlRd0lNU1RCRDNRdHdPTE9aR2VPdFdKVHNLWnhRT2xDd1Y0c1B6bF9PQTlhQ3RwUHRZNzNwUdIBX0FVX3lxTE5VOHJVZEVDTnBBd3pWZVlOcTJ5dnVNbDNtblRIR1hKRXdoeDJKSzlZSm0tRVVYZ1oybVpLRWV1MXQ3eUlEMzh3dWNNY05KUWRLdU9VRzg4Wk15UEV6VlBz?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "電腦周邊、電機機械股點火 奇鋐領軍5檔亮燈漲停 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-25 16:00",
+        "published_at_iso": "2026-12-25T16:00:00+08:00",
+        "summary": "電腦周邊、電機機械股點火 奇鋐領軍5檔亮燈漲停 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xYWo0Z1JnaWVwWU9CUEpsN09SNENmb3k2bFNPQ254OVoyaWNGZ0R1QzVDVHdCNVJkTFdXZjRUMXJzMVU3aTFCTjBoemloTndTM1BZQTM3SGwxQdIBX0FVX3lxTE5xTnIxWXJfRl9aRmQ3ZmUwNXN1OWZDSFlPd21YNWRVY1lFOGZzbFpWNFg4R1NKRG8zSUJRTjBuVG9KcVlYLUxsUzJlMm1ieGpNNEtzSkV3ZUNILUpwczdv?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海股價225元休市拚機器人！3天2筆合作2027年量產，AI伺服器外新引擎嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2026-12-25 13:18",
+        "published_at_iso": "2026-12-25T13:18:17+08:00",
+        "summary": "鴻海股價225元休市拚機器人！3天2筆合作2027年量產，AI伺服器外新引擎嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mN1p6X1I1T29ETS1uNFZEbnlEUXByOTVCNzU4SUVKMktLYlpYZFZuWVVpT2xFWG9MRnNUR2ZfWXh3VlE1SUN1blJUMl9XLXhLR2pfWEU0Q2pMaUgyT3fSAWNBVV95cUxPWGt4R243ZFdmbDVGaWlwZXY5MkF5dVpPcGI5emV5eVJZLWtkYnN5dDNpeWJXaGtscDNxei1uc2JUVHU4ZTlCc09tYjJ0a3FyNGJab3hYeXVEWEtUTktYNHpKZms?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "【即時新聞】奇鋐(3017)強彈亮燈攻漲停，這「3 檔散熱概念股」買氣同步引爆！ - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2026-12-25 11:10",
+        "published_at_iso": "2026-12-25T11:10:45+08:00",
+        "summary": "【即時新聞】奇鋐(3017)強彈亮燈攻漲停，這「3 檔散熱概念股」買氣同步引爆！ &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOXdDekhlRmRwaFBkWWdzWUQwUUJObnRTRWwxZ2h6a3Zta0JhclVQUjQ0SGlqV2NaelFxZ0cyQWVNQ21KalRpRTV4cE44dWZxRHNsMzJvWTl6d19XRk9mbVhIck5rTGRGSWNoV3hyaEV0cDA3WDN6bDBlaUl0MG9STDBweGVFSGhOdlZCcHJ1S0g?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Supermicro May Land Large SpaceX Order, While Customer Concentration Risk and Thin-Margin Challenges Come to the Fore - NAI500",
+        "source": "NAI500",
+        "published_at": "2026-12-25 10:51",
+        "published_at_iso": "2026-12-25T10:51:36+08:00",
+        "summary": "Supermicro May Land Large SpaceX Order, While Customer Concentration Risk and Thin-Margin Challenges Come to the Fore &nbsp;&nbsp; NAI500",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWE5jX3dpR0x6RmJ4X0QxTi1aR0FVNFViaEJYd0lBVk9BMG91U3F1YW80djdzQVRuX21WSlplcGptTkZPSkJNT3lya1UyUG12Yk1tNFJLdEtaSXIwRjlNcmpSTi11ZDRnSUFVUjhEZi1QN0pNNzF5bFB6M0Fic2gyNW55S05jNmx3MFNWU0pycHRETHlHT0syNnl3WGpqamZwMFRQWkpmNVNmZGdLUTJHRlZrcnNwWmRSeVJMaTRMdmI3d0Y3ZHF5Sk42dG1nbzRWRnhScmhqeldrOUIwbHc1S3NGbw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "【即時新聞】3017奇鋐最新營收連5月創高，重挫後強拉漲停還能追？ - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2026-12-25 10:27",
+        "published_at_iso": "2026-12-25T10:27:19+08:00",
+        "summary": "【即時新聞】3017奇鋐最新營收連5月創高，重挫後強拉漲停還能追？ &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVJ4QUwyTEpiQ09rSGpyc04zZXgtRGRyZFJ3ZE9qTGIyc1V5VlMzaTlRc3RYMG1PYVh3cS1NemtqS3J4UTlkOXN1MnFWYWRUOFVjWGlrU0U0ZE1SVm4wMUxUN0Jfc3dDRzlZV0Q4alE4WjVhSS14NFMwakwxaXVvdTFLSlM1SzJUR0s4eXJ6clA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Super Micro's Margin Problem Behind SpaceX's $250 Billion Chip Order - Longbridge",
+        "source": "Longbridge",
+        "published_at": "2026-12-25 10:11",
+        "published_at_iso": "2026-12-25T10:11:00+08:00",
+        "summary": "Super Micro's Margin Problem Behind SpaceX's $250 Billion Chip Order &nbsp;&nbsp; Longbridge",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FQ2tOX20ydnhYNk1idkVKWlUwWU5seF84b3FkeFdkUmNQWkdDR1k4VVVLc2ZXSGt6LS1HeURuOXFIenFZV3BlMDhvWlpCSEZXa1E?oc=5",
+        "region": "US"
+      }
+    ],
+    "矽光子與CPO": [
+      {
+        "title": "美中AI角力台廠挨打？外資示警中國擬限制「光通訊關鍵材料」 聯亞、波若威、華星光恐遭波及 - Yahoo股市",
+        "source": "Yahoo股市",
+        "published_at": "2026-12-25 22:40",
+        "published_at_iso": "2026-12-25T22:40:00+08:00",
+        "summary": "美中AI角力台廠挨打？外資示警中國擬限制「光通訊關鍵材料」 聯亞、波若威、華星光恐遭波及 &nbsp;&nbsp; Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQSEU3UjhQZjhDajZ5em5qUmNObDUyZFFrSHk5UVVINHRzcDVtWVBGR3BHVnBFMV9NZVlvcFRMWWhoaWNXS1JScWs5U1dzUHFmek11dTJoVFo4OWZMc0ZMNkVCenFGTjhrSFBZa2ZKTTdFb19McDJJcUgxWnVRWE9zcTlpNU16RlFjSnpfQXh1YjZ0ZE5ydWxady1WblVab19MM19BVVBpOFNSZEY4RU5GZWNaZDlUUFo1Sm91VDN0cVAteFVoY2Q5YlNBdEZJMERGYWpvQWZWZ1ctbDBETDRHMFFScVhYeHFYNWtRVC1tYzdGQmVJaHVsd21LSC03ZWNuaHBHMGZYMDd0alpUdXo1c3BvZ0JxZ2l0Uk5BUmtvQmlfY3J2S2ZOc01JcnNqWXF4Um9FOXZYajFOV3hyTEw1MmNRTHFOZnkyZjJVMG9BX2theTN3OElJUDlQajg5U2I0ZmthYmhXY1JETC1lWi1vWHNKaUtFOElPWk1JbVpxb1NmYm1iOUdhdlZXa3hYSzdQS2Mwenc5UUVvbDdDcGxNZ0FqdWRHeHdnaXFocmU0b2pHY0E2VHdLTFJnUmZhS1E?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "從用電改用光！台積電COUPE矽光子白話拆解：2027真能接棒CoWoS嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2026-12-25 20:03",
+        "published_at_iso": "2026-12-25T20:03:05+08:00",
+        "summary": "從用電改用光！台積電COUPE矽光子白話拆解：2027真能接棒CoWoS嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rZEVZZTlaVnY2QzgzVTBLWGwyWjNDTW11U19QdG1qUDdhdktIaGxibFpwVEg2YkI4MlV2ODk0UVN5MERJM2R5WllocXpYVlpmMTIyQlBVQnNjaTIxcXfSAWNBVV95cUxPbWFXVDA4Y2lxcWNtNFMtWFZKNVBUNDhfcVFsNWROc1JzQVhMQzF0TDVMM0FVeHlfYjlsOFVuWUVwdnRiblpjekdqOE1SMUZoVG80M1h2eTlpMG5pcWtuWWxIMDA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it? - The Globe and Mail",
+        "source": "The Globe and Mail",
+        "published_at": "2026-12-25 02:49",
+        "published_at_iso": "2026-12-25T02:49:03+08:00",
+        "summary": "Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it? &nbsp;&nbsp; The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMTRYLWFhYzlfMFBTYjNVa2d4NWNlN3haMkhFTDQtRk5KaFBpOFdWa2xhd3ZOWVp0T1BFWjlRZmNvUTlwbjJfU0gwOTNHRG1WWk5aS0hvVEdaUjhuXzBnZEJ1RmcweDFoRUZ1djQ3MFRpcHd3R24ycGZzbEd4b3hFdHBoVm1DcTJtbUR4QzNGN3liUTVDOTUxU29qLWNEbmplMHpIeWpaQzdOY19qdFhaZmQ5N200b3dLbXh5TUt0SXBteTB2cW40cHRkOUh5TkhhR21Ycm1jYkxOQQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "明年EPS衝22.1元！「這大廠」挾CPO放量升溫 法人目標價升至730元 - 三立新聞",
+        "source": "三立新聞",
+        "published_at": "2026-12-25 02:26",
+        "published_at_iso": "2026-12-25T02:26:13+08:00",
+        "summary": "明年EPS衝22.1元！「這大廠」挾CPO放量升溫 法人目標價升至730元 &nbsp;&nbsp; 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tb0c2clhPUG0zMUd5ekVVQjBPbjBCaktoTWFHZkRQREJfQ3ZRcGxqTmNQMGdjeUhCdWptQkxrdHZVbHNoS1kwWm5iSQ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Ciena vs. Lumentum: Which Optical Networking Stock Is the Better Buy? - Nasdaq",
+        "source": "Nasdaq",
+        "published_at": "2026-12-24 21:14",
+        "published_at_iso": "2026-12-24T21:14:00+08:00",
+        "summary": "Ciena vs. Lumentum: Which Optical Networking Stock Is the Better Buy? &nbsp;&nbsp; Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFFiSF8yeG9LRGd0b29iMGV3b0ZKdVhWQjdxTVNPU2lwZTVSRGExYzUzX1lNQ0hHaFdRcGZtTXQ3UzY1WnMxb2t6MXBwbGxEekdWdWF4Z3JJcVR5RDYxRFJfUlRWckp6UjRDb0xTUERNRTYtalRBejA5WTVlSlBTUGhnd0VkOGNsRlZwQ0h5amNRLVBPdUE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "8046 南電- 成交100.3億、法人買超2190張！反彈能過均線關？ - 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "published_at": "2026-12-24 18:31",
+        "published_at_iso": "2026-12-24T18:31:51+08:00",
+        "summary": "8046 南電- 成交100.3億、法人買超2190張！反彈能過均線關？ - 股市爆料同學會 &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqdElRYlFvRzVMX0F6eVJrNUt1SWZzUS14Q1p4bnNsMGk5MlFzSVZSNHFTWWltRkVFQmVFdU5wdGthbDdPWnVEM3ZlYzItYTJOSl9SWmViLXI?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now - Longbridge",
+        "source": "Longbridge",
+        "published_at": "2026-12-24 18:06",
+        "published_at_iso": "2026-12-24T18:06:18+08:00",
+        "summary": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now &nbsp;&nbsp; Longbridge",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50clJkdHp0X3dmbXk2SmJpa1pyZy1TV0R2anVxZ2ZCb21GQUdZOG1YOENIR255R3d6WDFyX2lXazNVeEpWS2swLVVTQm5nNjllQlE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "光進銅退趨勢加速！台美日矽光子供應鏈大點名 輝達CPO交換器出貨量美銀看好 - 財訊",
+        "source": "財訊",
+        "published_at": "2026-12-24 16:04",
+        "published_at_iso": "2026-12-24T16:04:48+08:00",
+        "summary": "光進銅退趨勢加速！台美日矽光子供應鏈大點名 輝達CPO交換器出貨量美銀看好 &nbsp;&nbsp; 財訊",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ScXlPMUpuQkNuRzAwMDNVNXVEa0pyaElBbHhydDZlWE1DT2NIc3NKWmZHRE1HMThwYXFyMHhHSGc3QnZacUZ4b1pIN1EwTWJfS0EzYlI0RFEwOU95YUZCdjh2Z0pkRDM2S3NNdlU5WDNZLWhFTnBlZ0h6aw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "黃仁勳高喊CPO已出貨 點火台美日供應鏈 - 財訊",
+        "source": "財訊",
+        "published_at": "2026-12-24 16:01",
+        "published_at_iso": "2026-12-24T16:01:03+08:00",
+        "summary": "黃仁勳高喊CPO已出貨 點火台美日供應鏈 &nbsp;&nbsp; 財訊",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1qZXc3Q29uRURrQWJabmlMZnFHQi13VVZ4SWhweFNzd0dDdk5NRThFQlBRaGltbk1oVmxXM2hySkI2c0VHbmZjd0UxYlJXSXdkR0wzNGVHemxzU2owWlNQNVJfajNyVWlucVJVTHg3MFRhYVVvcmxPbzY0bw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-24 16:00",
+        "published_at_iso": "2026-12-24T16:00:00+08:00",
+        "summary": "整理包／黃仁勳概念股笑了！輝達季度財報超預期 完整台廠供應鏈名單、潛在受惠股一次看 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQUlViSHpPeDVlY29yaHFNNE5NcVlUQnE3ZThTcXRGNHgxYTVPOVVTRDlaTDV6Zml5WEwxVHNSeGFDcnVHUHhRSW15SzNpU0dYVDU3dThWNEVCbkZI?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "台股大漲1,083點連四紅 台積電漲70元、光通訊股亮燈 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-24 16:00",
+        "published_at_iso": "2026-12-24T16:00:00+08:00",
+        "summary": "台股大漲1,083點連四紅 台積電漲70元、光通訊股亮燈 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNd2xzd0JXaXk2b0dBVzFuT1BZenVEWVk5NHAxWDZXR0FvdE1USjJ3dk5Zc0thMkpjbzJJQnpOSHdFWC1ETkRhcEV3U2tFV1hmb1pRZlpTZ1RaQdIBX0FVX3lxTE00QXE0WlNFeTdzZEZ6bXFpRlVrQi1WMVhQRm9kTjU0WlRHbnk4bF9ZS2ZIbk5hYU1oNjB5YTlKWVo4ejI3UDZzVDE0TGUzdHJUdHdvWHlkSXJ5Z1JXY0Fj?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "台股連三漲、再飆千點 三大法人買超602億元 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-24 16:00",
+        "published_at_iso": "2026-12-24T16:00:00+08:00",
+        "summary": "台股連三漲、再飆千點 三大法人買超602億元 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZNTl2NzlONkZWUlF6TFZvYXFsQVE5ZHB6X1BwX1BIYVJSU21EREh1NXRGTkRNaGdlN3lnY1pMWHVFZ3hjYnVkRWJTdFJjblBiWEFHSmQyWnBHUdIBX0FVX3lxTE9OUmEyOFo3dG1oR2xrY0JweVpublN3bm5ERThxZjRBMWR5RnBaa29CbUl0Z3Jic1FGUHR4NTUzSHJ5S2M3SFl6OGI2aHpLN0Q5RjFIalNuYVBVNTk1LUlJ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "東典光電3天狂飆31%！光聖2027年EPS估75元、本益比僅11倍 QKD量子通訊雙雄搶攻下世代AI商機 - LIFE 生活網",
+        "source": "LIFE 生活網",
+        "published_at": "2026-12-24 14:56",
+        "published_at_iso": "2026-12-24T14:56:04+08:00",
+        "summary": "東典光電3天狂飆31%！光聖2027年EPS估75元、本益比僅11倍 QKD量子通訊雙雄搶攻下世代AI商機 &nbsp;&nbsp; LIFE 生活網",
+        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQT2tvcW83MTVjbjVsQmMtT1dpY0picHcyQVNWOHB0a0ZmSDVNZTR0OVU2a1dvdzBIWXdRSnhSdkpNd2lVa0xaVS00N3IxOGZNcHZNOElwYWF0Ti10WUotUDUxbTRuZWYyUmIwSFBlQk9yLVRGUFRQVlZHZkdPZmI5NXNaWHUtajVLM19pMDR0UE5PWHBhRU9lQldHQ2IxRGtIY1YwdU5STktRWFZyaVB6cHpTRV93V3BfMlRtbjZrUTZfX0dIdTBQamh6dXBTNWVEVW1tMUhxQ1VSVm1INzhvWmpQejNwUlFHSkNyeDlnUXZiZF9kUWlJNFJSLUpoXzNRMUNLNFRVdUlUMzY1Rk1WWUVfMXN0MnJ0Ync?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "川普傾向否決晶片管制法，指數重回3萬8，台積領軍，PCB、散熱股火熱 - 財訊快報",
+        "source": "財訊快報",
+        "published_at": "2026-12-24 14:56",
+        "published_at_iso": "2026-12-24T14:56:04+08:00",
+        "summary": "川普傾向否決晶片管制法，指數重回3萬8，台積領軍，PCB、散熱股火熱 &nbsp;&nbsp; 財訊快報",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMklkc0VQSFQwSko5bkhLTFU5U2dsTnl2dS1YU1FQLXc5RU5iU0xtY2JHeHRCSTVXU2dsQTJrLXFOeTdYb0ozSTlBSmNZSFN5MGVpVW9wUlZEeXYzVHdwdlRNRkpzdjNPN2ZnZUw2VE1oM2Z3M2hDUkZEcUp3RmRtYQ?oc=5",
+        "region": "TW"
+      }
+    ],
+    "邊緣AI與機器人": [
+      {
+        "title": "Running 16 Hours a Day: UK's Humanoid Robots to Start \"Working\" at Schaeffler's German Plants - BigGo Finance",
+        "source": "BigGo Finance",
+        "published_at": "2026-12-26 07:55",
+        "published_at_iso": "2026-12-26T07:55:00+08:00",
+        "summary": "Running 16 Hours a Day: UK's Humanoid Robots to Start \"Working\" at Schaeffler's German Plants &nbsp;&nbsp; BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTcEwycnl6dGhXVnhrQl9PaDBoQ3I4d2I0QWhYdFBOZVVlTXVNWjhTZ1NocGhDV1RUQ1JLeVB1VWp1dzcxZ014Z3ZxOFdlRXM3ZmlYWFZiNmhQZ19FU1MzY2dqa29aZXd6VV9tUHJUdFhqWGdPLUE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Axiomtek previews NVIDIA Jetson Thor edge AI system with quad 25GbE - LinuxGizmos.com",
+        "source": "LinuxGizmos.com",
+        "published_at": "2026-12-26 03:43",
+        "published_at_iso": "2026-12-26T03:43:10+08:00",
+        "summary": "Axiomtek previews NVIDIA Jetson Thor edge AI system with quad 25GbE &nbsp;&nbsp; LinuxGizmos.com",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFhGQzVXd2ZheXUzY3R0UGNvd2p5ZEU3UlZRSHM2U3BONC1zUG5rbE1TUFdyRERWRlZTaU1kN1RjSTVyU1hOMlVwZmNqS0RCVlBJZ0tJZmctb2ZlUzMyNFZuREVhaFhWUTRtWHZrV2ltd1VtVGctdHRhaEVnQklLX2lNRm9VRk5tRlRiazYybTlGOWdFLXVF?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "American chips, Iranian weapons - Daily Tribune",
+        "source": "Daily Tribune",
+        "published_at": "2026-12-26 03:23",
+        "published_at_iso": "2026-12-26T03:23:19+08:00",
+        "summary": "American chips, Iranian weapons &nbsp;&nbsp; Daily Tribune",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BQXl1c2xTOThUT1lOc0VQVldnb2l3ZXBNdENhRUNpQ1YtVlBPZnUwdHRwZk5JRC1UVmJxcXF3US1ZMF9ZOHlWYkx3aE01VDlzakRYd0c3SVRkUTRsQTFUMnZ6Zmw1T3AyUVdtR05VT0lKQQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "20261226為下一波中期反彈做準備！四個月前就看見的邊緣 AI 趨勢，還有一匹黑馬 - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2026-12-26 02:00",
+        "published_at_iso": "2026-12-26T02:00:00+08:00",
+        "summary": "20261226為下一波中期反彈做準備！四個月前就看見的邊緣 AI 趨勢，還有一匹黑馬 &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01bGxMUFVMaWd3YXU2aC1hVW00Z1NpaF9NS1ZPTDdra2hDdmNrVlhsQk1qTHZqb2tDQXhyay13UVZDTkY0dzUxNHduNktjUnBBal9xSUkxU25YamxobWfSAWNBVV95cUxNVG40WFJGZ2k5NWJ0ZmZHT2FTVzVzSHozVHJWRE1zYWlMdDhudGFYTURUdFJwU1RkZmt6aGF2bW5XSGRWRG1OOEMtZmJQZkhONmc1RVNobkMyZzhKSlNOMHZTSFU?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-25 22:07",
+        "published_at_iso": "2026-12-25T22:07:00+08:00",
+        "summary": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXRsQ19pOThOUDl6blNnYUdNUGtWMGstUWQ0eTFCZXhoQnY2R0hUbE8yS1Etc1d0c0pYUTlFSGwzTnE3NERZYWY1YjhBejh0bmZPRUlpcXFVQmNRVDA0ak42UHdxOE5SbllWUGFTTEhlRkJYaUY1bzhDWjlXX25QWmdkX05kWVppR1RYZU1qaUJ3ZjkzSUNPS3NqVlBVZ25M?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "全球Edge AI市場釋279億鎂商機 台28廠受惠 - 三立新聞",
+        "source": "三立新聞",
+        "published_at": "2026-12-25 22:03",
+        "published_at_iso": "2026-12-25T22:03:55+08:00",
+        "summary": "全球Edge AI市場釋279億鎂商機 台28廠受惠 &nbsp;&nbsp; 三立新聞",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxNUpVU0dyNkM1SDA3SHo1MDc5aDR3Q05xMU9XZnpEeWtQRUpma2w0bXFFdXBvODVNY285R05yNFBVeFNtVGczc2x5NA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "How is AI reshaping the Chinese economy? - Vietnam.vn",
+        "source": "Vietnam.vn",
+        "published_at": "2026-12-25 21:54",
+        "published_at_iso": "2026-12-25T21:54:55+08:00",
+        "summary": "How is AI reshaping the Chinese economy? &nbsp;&nbsp; Vietnam.vn",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQalF0clZ2VG5DRGtiQ0tvUHZqSHlOcW1pZTRuRk9WdGNZVGJMbkk4MTZpOWxqTkVEN05PclgzNlJlVGV6eGtvWjNNUzBJNVE3clhDZU45cnhDWTZuS3pabDFCdmZ0MDVYbUlHR1ZsNnA4aVVHY1dnTFVLNlM1b2Z3N09qb3M?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Physical AI Fellowship 2027 Offers Robotics Startups Up To $200,000 In AWS Credits - Tech Build Africa",
+        "source": "Tech Build Africa",
+        "published_at": "2026-12-25 20:26",
+        "published_at_iso": "2026-12-25T20:26:30+08:00",
+        "summary": "Physical AI Fellowship 2027 Offers Robotics Startups Up To $200,000 In AWS Credits &nbsp;&nbsp; Tech Build Africa",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94azhrNWdQVm9PSndrY3liV3VIZlVZaTkzRWlDVnY2Rnk0U3liWDRWTDB4SXphbHNlcnM2NUs0MGM5TGlMaEFBVmp2d3Q5MnlrUXBGNnBxMG5fODlIZjUybVI3MUdzZzVXRkJIdXVscEtTM3hlaW5obg?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Paper: GPU Sharing Cuts Simulated Humanoid Landing Success - Emergent",
+        "source": "Emergent",
+        "published_at": "2026-12-25 19:52",
+        "published_at_iso": "2026-12-25T19:52:55+08:00",
+        "summary": "Paper: GPU Sharing Cuts Simulated Humanoid Landing Success &nbsp;&nbsp; Emergent",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOHoyWE1GOUlaWEVxOHEzV2RLWk03TVNDSkVnRW15b1g2d1JhX0NkVlJQTGdrMWFIUVh0LTBGV0sxZjB4WERSNVAtNEhabWJYNnJuMWg2R1BxdnRyUG1MVXZfLVRsWFVRbTM1VjMyTkpmNGw2dEJ5dWZKb2dEd2wtcWQ3X3hEdks1R1E?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Trump Was Asked About Nvidia Chips in Iranian Drones and His Brutal One-Line Answer Is Raising a Bigger Export Question - The Union Star",
+        "source": "The Union Star",
+        "published_at": "2026-12-25 19:36",
+        "published_at_iso": "2026-12-25T19:36:19+08:00",
+        "summary": "Trump Was Asked About Nvidia Chips in Iranian Drones and His Brutal One-Line Answer Is Raising a Bigger Export Question &nbsp;&nbsp; The Union Star",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQzg1NUp5U1VUNW5RZVhjNG1vNm5zUFJBYk80NG5uUDBrR2k4cUFfQlVhRGZXY1JkZWFiSjZ2N2hJRUk0N3JnakwwMnlGcUxOZTVuSEUyVGZoS1lyVGZZd2pZQmJzS0JGYW9ad3pSTzRfbW5FVFhrMHJVN2FIZnNJc3U0dlFYWC0waDN3R1N1STU2dlhOYlVDSk5VbnpLR2NzMWh0TVhtdkFCU04xZm8wd3VLekJTbzRvRXZPQzZvR21zVS1CblJfdnBhcTJndmFtR2FZSktud3lqN2hxVTBGSWNpQQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Primax, Foxconn Technology plan Taiwan-made robots for Japanese restaurants - Taiwan News",
+        "source": "Taiwan News",
+        "published_at": "2026-12-25 18:56",
+        "published_at_iso": "2026-12-25T18:56:00+08:00",
+        "summary": "Primax, Foxconn Technology plan Taiwan-made robots for Japanese restaurants &nbsp;&nbsp; Taiwan News",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1saTVRMElhaVltR21yLXJlTlBEeXQ4dGlwSERuVFg1UDJ1dnJqcUhKNHVxVThiN29CYnlaY3I2T3B4VVh1aDFiRVdrTzlSUWotWGZCcUZDUXM?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "China warns it will \"firmly counter\" U.S. semiconductor controls - 재경일보",
+        "source": "재경일보",
+        "published_at": "2026-12-25 17:05",
+        "published_at_iso": "2026-12-25T17:05:04+08:00",
+        "summary": "China warns it will \"firmly counter\" U.S. semiconductor controls &nbsp;&nbsp; 재경일보",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYZy0zTzFLRU9CeDlRY1JGZXZHbmItQUJLRmxCYWNnMzBEVUZxR083RGR5Ql9hMlhQblFSTFYxMVNSY1JNeWRMTlozcnRlZnJQVlpHb0QzOG9pWDdJT1VwUjZn?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Five new challenges for the AI industry in 2027 | Takeaways from the WAIC Hong Kong Global AI Conference - China Daily",
+        "source": "China Daily",
+        "published_at": "2026-12-25 17:05",
+        "published_at_iso": "2026-12-25T17:05:36+08:00",
+        "summary": "Five new challenges for the AI industry in 2027 | Takeaways from the WAIC Hong Kong Global AI Conference &nbsp;&nbsp; China Daily",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9GTzVLYnY4bzNqZnhsU1djS2xQdFdkTmh3amlTaXpTNEo2b0swdWQ1Tm14djIxQ0lQVGJaQzI0SXZwUzdmWVFFdHB1QURIX0ZmM2pzZEE1cDQ4ekNWU0NKaVdWOENpNWpxWHdRZHAzTTd3MEw0V280ZGpMMnUzZw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Colossal-AI Brings Cosmos3-Edge Training to Huawei Ascend; 1.48× Efficiency Claim Lacks Baseline Details - Windows Forum",
+        "source": "Windows Forum",
+        "published_at": "2026-12-25 16:13",
+        "published_at_iso": "2026-12-25T16:13:33+08:00",
+        "summary": "Colossal-AI Brings Cosmos3-Edge Training to Huawei Ascend; 1.48× Efficiency Claim Lacks Baseline Details &nbsp;&nbsp; Windows Forum",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbEdudllQa0JoQ3g2U3o5MW5kVVpkcmNQcVl5czdSa1JKTlRpMXdpQW9xQm1ZSmR4aUpOaUFJWXBOREg5elp2ZG01dXUyZnhLQVJrUm9yN2RIRFNMUlA4eVRRRXZJVFZaREtPWUN2aE1XUTBUS0NKa1d1SjlJTUhSY2dXNVlvNWR3YzRmZ2xfU09zT3FfQ0JRUGRPUTEtdHRJMFcxZzk5blZPVFp0WG9fN18yMTdoYThudUhKZlBBb3BKZGxXRlpBT01qclBQbXdlOE9fUm4xQQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "What Analog Devices (ADI) Bulls Got Right - Simply Wall St",
+        "source": "Simply Wall St",
+        "published_at": "2026-12-25 16:10",
+        "published_at_iso": "2026-12-25T16:10:03+08:00",
+        "summary": "What Analog Devices (ADI) Bulls Got Right &nbsp;&nbsp; Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaktlN2twRUNndjZZNUVoOGJLT2s4dXFrb3FabXJwdHlXUmFNaFBSTHV5aElDWVhkSzdNa09TSnZIdHNUWVZ5ZDJQaFNla282YUVtT183UWxBYm5GS0g1WEt4clk0dy1TX1Y3dGlGOFZ6YWFLQ3cxNmNMQlpDQ1l1LV83dWVDbUpQR2NETkJWZEk2bFV5eF8zcEJLeXlrRkYwUmhfbXA2SXN3UnZadnQxbWNFOFlrc2F20gG-AUFVX3lxTFBzdXNsZTJqZTdlT2w3YlVTUWdhdUZXd2VrdFplRTV0UVBFZUNiaG44c0VWTnpKRWhKZDF0QjVWXzRFUFNYZmxBeEJVUGg2b1FEaVZXemtQWkdzam52LXVwc3FBS3dUejNfNXRXZXJwSmEzQzFOV2c2NkhZR0FHX3I3TlRsRU9CVGctUDFrUmNpWTRZSkpaSzk2ZnNTamdDa3pTN1loX3JUVDhfbWZxd0FFRXpLX3M1ZjB1RHVzMGc?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Hack VC 2027 Outlook: Data Centers Building In-House Power Generation, Most Advanced AI Models No Longer Sold Externall… - 深潮TechFlow",
+        "source": "深潮TechFlow",
+        "published_at": "2026-12-25 14:44",
+        "published_at_iso": "2026-12-25T14:44:03+08:00",
+        "summary": "Hack VC 2027 Outlook: Data Centers Building In-House Power Generation, Most Advanced AI Models No Longer Sold Externall… &nbsp;&nbsp; 深潮TechFlow",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TejliQlFhd2ZIVVNuOU9Xek9QVG9wbzl0MmVwRTgwRmVTSEw2a01JQS1uRlNCbWNKWkpVM0l2SjlnRWxuRy00UFFlM1lWNm1EbGpFWHZTVDRuTjlsVkxwZGJqeGxJaEFRUTdPdlRweUxNLUZnQXRPcjVNWmE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Ti5 Robot Is Advancing Robotic Dexterity, One Joint at a Time - Renesas",
+        "source": "Renesas",
+        "published_at": "2026-12-25 14:31",
+        "published_at_iso": "2026-12-25T14:31:20+08:00",
+        "summary": "Ti5 Robot Is Advancing Robotic Dexterity, One Joint at a Time &nbsp;&nbsp; Renesas",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FLWNSbTl3eWtkQkVoa3EzMVdpdnc3VEh5OURSV1RYRHdQR2libTdEZ0lycG5NYV9aV2dUVHhBR1A5elp3WGpnc2gyTUw1ZkZpdHpqbkZXaWJ2NDRCQ2NzTFM1aWJDRnpkLTQwd2Jn?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "KNEWBOTS and EP Equipment Reach Strategic Cooperation Agreement - Gasgoo",
+        "source": "Gasgoo",
+        "published_at": "2026-12-25 14:25",
+        "published_at_iso": "2026-12-25T14:25:47+08:00",
+        "summary": "KNEWBOTS and EP Equipment Reach Strategic Cooperation Agreement &nbsp;&nbsp; Gasgoo",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1BRa0hibFFiN3RzTE9pZHJKTEtlOEdSNWhXT09MTUc3OVkyV3pzMlpDV0hkRnJ3UENYaVdYOUFyQnRxaGNUSV8xaVFZTFlWNWJwWFoyODFYNmtNZDNZejZzbE10QlZUOF9uNmtGcUtoS010WHdldjZmc2RQcWt2UFZLazRzR2xobmxtU3lEUTVCOHNwT3d4UnVDckhYRDBUaEV2OFlTLUpPa0tTS29XZDBhUzRCbUZ3bU1WSHc1OGhzZw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Vietnamese businesses seek a place in the robotics industry value chain. - Vietnam.vn",
+        "source": "Vietnam.vn",
+        "published_at": "2026-12-25 14:17",
+        "published_at_iso": "2026-12-25T14:17:06+08:00",
+        "summary": "Vietnamese businesses seek a place in the robotics industry value chain. &nbsp;&nbsp; Vietnam.vn",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTDJNUFR4dm9uWlNHbjFrUlY3WF9lWmhYbi0wTzNLd3ZXdVZtWFpraHBya0VZQ0JQRnZyYWhfUUJQcmJnYWJpNzcxWlo2cFlCY3JPZGFWYndsQ3hjV1piRDhMSDhTMXZtbkp1WTdrM1pFQzh4VGtkM2o0b0k0X21RaWhaVWZDOGRzYlRmeFo1Mmdkdw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Japan's draft budget puts ¥857.7 billion into physical AI models - MLQ.ai",
+        "source": "MLQ.ai",
+        "published_at": "2026-12-25 13:19",
+        "published_at_iso": "2026-12-25T13:19:22+08:00",
+        "summary": "Japan's draft budget puts ¥857.7 billion into physical AI models &nbsp;&nbsp; MLQ.ai",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOamRvUmY2N3VWRXRBajJZSEZRejRfNGNveHk0ZTdhQWVkZlZDSk9LbDBaaDFCLVdlemhXQUFqRVZ1Z0t5bXRYWmlDNldYZWVhRjh4MHNLN3RHeUhyZEt5aUg1TkwzZHk2RWtUQnE5d1VFc25WUDVUN1lvS1lnQy1meTFNb3lmMTlLb2c?oc=5",
+        "region": "US"
+      }
+    ],
+    "重電與綠能儲能": [
+      {
+        "title": "Elizabeth Warren's AI Data Center Tax Has a 500-Megawatt Cliff - GitHub",
+        "source": "GitHub",
+        "published_at": "2026-12-26 06:14",
+        "published_at_iso": "2026-12-26T06:14:30+08:00",
+        "summary": "Elizabeth Warren's AI Data Center Tax Has a 500-Megawatt Cliff &nbsp;&nbsp; GitHub",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWkRwclpFQ0xRcThsNkx0dTdibmVLVmttZWlhTHNyWHZXdmlKVkpFbXFvaHdJNFRGVFJkWlpDX1hrUTdWa1hqWXVPWExGYnR4S0p5RjUyVHpTTlBuUkNvdXk3N1dMSmpnNDltdEw3aHFaVDB3a1plNHIxa1VRMkpPVldJay1veUg4LW9NMlZB?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "台電釋單決標機電四雄豐收- 日報 - 工商時報",
+        "source": "工商時報",
+        "published_at": "2026-12-26 03:00",
+        "published_at_iso": "2026-12-26T03:00:00+08:00",
+        "summary": "台電釋單決標機電四雄豐收- 日報 &nbsp;&nbsp; 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93RW1SdlZJTTlLQXFsSGNzVmJZcVh1YmRRVC1PNkRVVWM1Y25fU0IxLUg4UUJzaE9zOUdfM1c5cmpqWkNRZEM2TTljUE0wZWF3OUFaUzI5Q1pDajhWbUlF?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "NY Gov. Hochul cuts deal to sign data center moratorium bill - Gothamist",
+        "source": "Gothamist",
+        "published_at": "2026-12-26 02:28",
+        "published_at_iso": "2026-12-26T02:28:00+08:00",
+        "summary": "NY Gov. Hochul cuts deal to sign data center moratorium bill &nbsp;&nbsp; Gothamist",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMkU0V0xGQkRWZmVCcDY1a2F2X0hrTkF2TWlPR24zbTJRb0VmU2UtdE1KeHRxM2ZLLVRkMmI0Tk1Hbzh3d2V2QVFXUnJGclFFTzJBMVliaHNINTFSdVlTQTZzVzFCRzlwSG9BdnZFT2FDVFUzRnI1WENwUXZQR3dTSlRNUl8wNWNLTjY2YTdFSQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Opinion: There’s “160 Gigawatts of Demand” and Only 43 of Supply, per Dan Ives. Nvidia’s Ceiling Is Power - TIKR.com",
+        "source": "TIKR.com",
+        "published_at": "2026-12-26 02:25",
+        "published_at_iso": "2026-12-26T02:25:47+08:00",
+        "summary": "Opinion: There’s “160 Gigawatts of Demand” and Only 43 of Supply, per Dan Ives. Nvidia’s Ceiling Is Power &nbsp;&nbsp; TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdnJVYzc1V1hLd1NCMFdkWXF5bTFnWmdMbnFBemgxLUpuUVRWcjVZOWQwQ3hCUG9yMGdzN2FTeHlESDZTYXdpMnZrUzdfcXdtSFN4TW1obVd5MDk3QVJvOVp2Rk5zWVV2RGctSEJha2JESWNuWVM5Qk5OVjN4ZEJQRzN1dHM3bXF4aldRSzZ3VzZJd3g5enlJN1ZvQkFNa2pHQjV1bTZydVRUOWlybFFxWmhGRTBveVhOYi1VRDUyNE95UQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "\"The Bulk Power Overhang Is Over\": Why Generac Stock Keeps Surging - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-26 02:02",
+        "published_at_iso": "2026-12-26T02:02:00+08:00",
+        "summary": "\"The Bulk Power Overhang Is Over\": Why Generac Stock Keeps Surging &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaVkwUVY2SW1jQmFIOXM3eEx4ZnlHSVREV1kxSXpDOS1qTVVDWG1MMkJVNzYyWkd0b1UybnlNVFkyVkJLQnpNekx6VWw1UjY4NWdMUXRHOXNfQUIxenlOZEk3aEcwVlhDNVU4aDloaVNIQ2pla29LcVlTdHJXMjRJbVppSWVsTWdLYkFhdkdabWJsbkFIcXlLbkp1bzc1SjkzMFpCUEM3eUxEVUU?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "SK Horizon Spin-Off Cleared: 318 MW, 3 Cables, 4.2T Won - shattered.io",
+        "source": "shattered.io",
+        "published_at": "2026-12-26 01:38",
+        "published_at_iso": "2026-12-26T01:38:35+08:00",
+        "summary": "SK Horizon Spin-Off Cleared: 318 MW, 3 Cables, 4.2T Won &nbsp;&nbsp; shattered.io",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPemx1V2g3Si03S3lpbFNBMU5kSEhWN2FocXhTTkZLQ3RzZGpoeUdKaDVWQlRTQWdBMXVESVdaSGlnQUgtVzlBRm1EbVFpT0FyNU9BRC16N0JNTEd0eFBaZUtXdjduYzFhdWZKMDlpS2VPSTBGdUtsVzl1U3JzN3paUzFzMmlxV2l4bC04TVBkTmttc3A3N1lldkxqNUllTzFLZ0ZQSE93WWI0dw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg - TradingView",
+        "source": "TradingView",
+        "published_at": "2026-12-26 01:22",
+        "published_at_iso": "2026-12-26T01:22:38+08:00",
+        "summary": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg &nbsp;&nbsp; TradingView",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ2RyX1J6NzRaYjk5SWZkV2Z3NXZ1SUdFcVI3Y2ZVZ0wzWDBBQ2lNa0J3UUJXZDRzWDB2ZmxIZEZXUFpoVFItWnBnLUpNLWlSeXprVi1FcWdVcDhiZ2o2MmswUnJGRzAtc2puSDI4azNTMlFMUHk5bnJhdDFkaXdjYzBidmZVTWQyRUR1UFNkOTZRYzB0TVpiSk42dHRGOUF6UDRMVEkyem9XOTA4czE3d0lDdklvc1NfOWpJVE41RnlWRlBtUWlmTWUyMFhkem8?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Bitcoin miners reach 1.5 GW of AI capacity as one customer dominates - Crypto News",
+        "source": "Crypto News",
+        "published_at": "2026-12-26 00:59",
+        "published_at_iso": "2026-12-26T00:59:39+08:00",
+        "summary": "Bitcoin miners reach 1.5 GW of AI capacity as one customer dominates &nbsp;&nbsp; Crypto News",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhcXFRT0Q3T1NodWZuVW5XQXdmTWhzQklHY2dzMWFTUW82ZkRDbE1MX0M0TmtLaFVsLVZQeGpwTmRuNloxX19IN0I0eTBPMVUwemhqRVpXZ2QxeThxTVQ3UHoxdEIwNURQZkVuSzJlWDE5dw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Ericsson Cloud and AI Infrastructure: 0 Hyperscalers Named - shattered.io",
+        "source": "shattered.io",
+        "published_at": "2026-12-25 23:28",
+        "published_at_iso": "2026-12-25T23:28:35+08:00",
+        "summary": "Ericsson Cloud and AI Infrastructure: 0 Hyperscalers Named &nbsp;&nbsp; shattered.io",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFdQNFNqblJtSGZHaUZHQjJ4OWhIWUJxRzVZWGhhZ180UEx0WS1tSEJweEt0SFl0ZTZubm9ZTTVKQ1VxR19TZWRiSWNFQlFFck5Rei1Kc3pGUXBtWC16Wi1SZ0phd2wydnhDQXJGY1c4OXJZdjZBeF8tLWtsRWRVMi10SjJHVVBjRG5DWE9WYl8xMF9ITkhnTzc2WmU0T2p1cmlLVlo3dTU?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Meralco, NNIC strengthen power infrastructure to support NAIA modernization - Metro News Central",
+        "source": "Metro News Central",
+        "published_at": "2026-12-25 22:52",
+        "published_at_iso": "2026-12-25T22:52:46+08:00",
+        "summary": "Meralco, NNIC strengthen power infrastructure to support NAIA modernization &nbsp;&nbsp; Metro News Central",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcXRCcllxdEtQeUw4akl2Q1BFLVBBMk40Qml1UnVzdkRzZjVCa291UF9Cc29ESUsteERnanR3NFRwcndWVWxFMm9PcW9YRlFxeWNYLS1uX0NTVldleWZ5LUZmNU9GX2RRRndLYjlsa2NVTEVxdzJpTHVXdEVHckJoanpCSW42WnZqamVPZHEzRnZqRTM0ZVBKZ2ZJYl9WQ2VOalExQzRpdE9YWVY5cjV1TS02eE90Y2pFbWc?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Bitcoin Miners Reach 1.5 GW of Revenue-Generating AI Capacity - TheEnergyMag",
+        "source": "TheEnergyMag",
+        "published_at": "2026-12-25 22:05",
+        "published_at_iso": "2026-12-25T22:05:14+08:00",
+        "summary": "Bitcoin Miners Reach 1.5 GW of Revenue-Generating AI Capacity &nbsp;&nbsp; TheEnergyMag",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVIwTldyYVdlUHNSWDVoLVBkVDYyQTNoSl9DcU5NbVRyQTNoVldxeE5vVVhTLVdWSll2UnRCZVlfajFpTnpFa2QtbklBZ1F0bUF2SXgtRXlvdmFZcUhWZ3UtR3dESG1uWHExcjEydG43Vl9OUm1RSlNrajNIRGhWOUNreWk3M2pXTGFZR3gzaE1kdW1rRklRSW80WXB6Vlk?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "AI搶電帶旺台廠！台達電、士電、華城等6檔超前布局誰更有戲？ 營收、訂單全方面解析 - FTNN 新聞網",
+        "source": "FTNN 新聞網",
+        "published_at": "2026-12-25 21:45",
+        "published_at_iso": "2026-12-25T21:45:00+08:00",
+        "summary": "AI搶電帶旺台廠！台達電、士電、華城等6檔超前布局誰更有戲？ 營收、訂單全方面解析 &nbsp;&nbsp; FTNN 新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LNjA2ZzVTOXlzSVJ6QkFvQ2Y1Nm5pdHE4NmNzQ08wUEpKZFFYd09Yc2FrOGNaYmxlYVJPS3pOcmhhUkhSU0ItOVNvMA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "北美在手訂單突破200億元、能見度直達2030年！「重電大廠」明年變壓器年產能拚增8成法人估EPS衝22.9元 - Yahoo股市",
+        "source": "Yahoo股市",
+        "published_at": "2026-12-25 20:30",
+        "published_at_iso": "2026-12-25T20:30:00+08:00",
+        "summary": "北美在手訂單突破200億元、能見度直達2030年！「重電大廠」明年變壓器年產能拚增8成法人估EPS衝22.9元 &nbsp;&nbsp; Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMilgRBVV95cUxPQmNFdW9NRzhYUXJUZ0FObXAyakc5cDFvUnpsOUZZV0JLZ01LQmFhNy1mWGpOMG9fYnJWUFZ4b29ZaXBRMWpKZUE0TzhYUDdocUV5RGtOdkdROUlTNElySVp2b2dYOXFZVzFhWExOY1YtVlZnTWlydk9OZFJlaUpaNTV5X2xWYVFmWjFtNld0MnpQZURxNWJ3RklHNTlrTDF2NktKVi1MdDFnb3VLSjgyc3FIV2NKRmFfbWJ5dU9peXVnRF96VXprQ05TbXZLR1gwbk5adWdfajFiU05pcERfR0h0TVRjUmo4eW9HSlVKN0tnMG1XRTBTbGRXTVo1MDUtaHBZbmlwTUdDbXJkQ1RtVGFDWlZfUGhqdHRZaGFTTDlwTEJkVlJGcEhaWnJRS3pZWjkzdnBsYWVjRW9QV2ExQXlvSFE5LUNBTzlKZTFxRWY5XzNZbXVna3VfZTZVRDJUQkdnYlhpN0FaZU51aGxKUWlpOFhyOW4td204T0ZINUs0M0VVbGJoVExta0xVT0FhVTRGelVTWVByT0FQQmtNNFp5Y2RFVDUydkc0czU3SWQxTGppaXFXWVlqclE5RjEwZk1ORGZWVF9TdTJuY2dabHBwN0JYbUJESGl6LXg4Q2JEdjRXbVBQV0xHZ0JmZ21kZkc5WmFTcml6dkJvZlZGOWo3WmFVb2pReF9LN3Q2ZGVQSUNETWc?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Toronto sets Jan. 29 appeal deadline for large data center restrictions - ts2.tech",
+        "source": "ts2.tech",
+        "published_at": "2026-12-25 19:10",
+        "published_at_iso": "2026-12-25T19:10:03+08:00",
+        "summary": "Toronto sets Jan. 29 appeal deadline for large data center restrictions &nbsp;&nbsp; ts2.tech",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbmJRY180Q3FxaUNtWmFOeU90eU4wQmdnVDA3Vmw1UWVSa3VySjdtMWhEYlNUS0xJSEhWcUliTnVOY0xFbkx3eUdsdUZMNmxyVHJ3QXJnRGFXeDVHX21fcEdwcXQxbDh5T2VRN3FQaFRRalJDc2dxTkxoUXpMUDRwckktVERjbTZOTzhBS3k3RFQtckpKS3c?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk - scanx.trade",
+        "source": "scanx.trade",
+        "published_at": "2026-12-25 17:42",
+        "published_at_iso": "2026-12-25T17:42:50+08:00",
+        "summary": "Huatai downgrades GE Vernova to Sell on AI power order peak risk &nbsp;&nbsp; scanx.trade",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Meta to Build C$13 Billion Alberta Data Center, its First in Canada - EnergyNow.com",
+        "source": "EnergyNow.com",
+        "published_at": "2026-12-25 17:24",
+        "published_at_iso": "2026-12-25T17:24:55+08:00",
+        "summary": "Meta to Build C$13 Billion Alberta Data Center, its First in Canada &nbsp;&nbsp; EnergyNow.com",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHpJcTRfS0hLbWRWNWpadFdJOHZBaFNyUTdaUkh5ZFRSN25wTGRwNHBRZXRwVHBXR3ZQRHhWZXJ5MjNVRG5nZzU4bE1wc2RlRWhPdF9BdkNtbk9NTFNveXRvNTNoaHJheFV5SG5LQlM1Vzg3M1VWZVFYUGFiLVp4eWYxaVctcHkzdGxRREpDTnJrQnNLcC1XQlllQkc?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy - EnergyNow.com",
+        "source": "EnergyNow.com",
+        "published_at": "2026-12-25 17:21",
+        "published_at_iso": "2026-12-25T17:21:22+08:00",
+        "summary": "COMMENTARY: Trump Is Aiding a Golden Age for Renewable Energy &nbsp;&nbsp; EnergyNow.com",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYlhXUUlBcHBoemxGNUszS3JOQmJZUnpIaDVWRWZGWXZPbi1IZzFjQ1JodGY5YnRDOVExY2tFTHpKQlYtdnVfa2F2eHZXQlhKNnNpN0NCSEk1a09WME1MQTA0NXZ1bENBeXhydHdPaFVOM2FaellKcEFjUGJCXzhSQTRYWEVScWc?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Siemens Energy CEO Sees Data Center Boom Lasting on Power Needs - EnergyNow.com",
+        "source": "EnergyNow.com",
+        "published_at": "2026-12-25 17:17",
+        "published_at_iso": "2026-12-25T17:17:51+08:00",
+        "summary": "Siemens Energy CEO Sees Data Center Boom Lasting on Power Needs &nbsp;&nbsp; EnergyNow.com",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNG9NWHo3c3FtVHkzbmxwZVEwcnJpeElka3czUTlpbjJkZFBiYXZGN3dlYjhKZ1pPOE1rVlotMVFoaFNKVEljSldhek5sX09KU3lQRDFCNGdDU2taVVR2RTY5RjBvWldXQ045WTY5YlZxOENLejdibnJpUkg4eFhhcVNjX3A5TTd4c2N2M0VyaUJMX2trN2ZRdzBn?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "AI's power grab is rewiring the US grid - Awani International",
+        "source": "Awani International",
+        "published_at": "2026-12-25 16:37",
+        "published_at_iso": "2026-12-25T16:37:32+08:00",
+        "summary": "AI's power grab is rewiring the US grid &nbsp;&nbsp; Awani International",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTWpMQVdhcjU4ZDB4RDRUTUpyZmFQc3k1Q0pnaDlYOUtSOHZBZGMwSXR3cXRYU2RzS2pvb1YtYTdHTXJoaFNnNEFRMW5lbFl5WHJQdWF0anpvZ21aeHBQaUhOYWZhZzNqRHVTcXhxNDJVaVdBOERCaFBGSVVHMFdKZ1pZNkg5ZHM?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "TCS, TPG step up data centre bet with fresh ₹850 crore investment - Livemint",
+        "source": "Livemint",
+        "published_at": "2026-12-25 16:10",
+        "published_at_iso": "2026-12-25T16:10:04+08:00",
+        "summary": "TCS, TPG step up data centre bet with fresh ₹850 crore investment &nbsp;&nbsp; Livemint",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMjV6RFZxUmVKeHlhNlNSRjJLeHFNaEFkUUQ0MUJhT0FpT2ZqSjBGOXBwdXFRZWpGNEctdEMzNHNtaVpady1IbTRvVC10Y21jaElEdDl1eWRncG84VTdMRzd5Uzc0d21sdnlBdE5IRUxLQ1BVZnJYQS1XMFh4Q3Vja1JST0xHMmF2Y3lKR0xZQTNPMzlMcExxczByd1JacjRIdXJ1ZGE1XzNuaFRsbXdfYURUaThEeldBTTVsenRBbVZmT2VaUkI1SmU1LUdVOUJkREHSAdcBQVVfeXFMT19kb0htZGdERktROXdHRkVHd0pac0pzRldTaEF2aWprbmdMSGxUaTdCMDFrQTBLbzNmd0xuWkRndTFKOFR1NEZjSmZfMWJWRnJfdjRLUHVNNzFhU1BudnJ5UzRLc2hETHg1SHZOeXExaF9ubWVySnZid2tNdjFNaTZ5c2Z5RHhyV2FJbGpkdmVWNDZIZTQ4cWZaTl9LQmI5NXUzQXluWWY5d0RPWGJacEFWRXlzc0ZzYzFWcTRhRV8yZXJZYlFnNkh6cmRfaHdGUDZ2R2FNUWM?oc=5",
+        "region": "US"
+      }
+    ]
+  },
+  "ticker_news": {
+    "2330": [
+      {
+        "title": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape - BigGo Finance",
+        "source": "BigGo Finance",
+        "published_at": "2026-12-26 07:35",
+        "published_at_iso": "2026-12-26T07:35:00+08:00",
+        "summary": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape &nbsp;&nbsp; BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkWHlldlk1RnVVWXhFZzk2QlplWGlBVnhRbDU1REY4T1YwV2J3cWFjdklOckF0U3NZUHlxY21RU285c3dJSVBnTko1dUd6MmVoVkpFWGd2Rm0ybmx4a3V2UFFYcnY0QVE2Q3Awb0cwQjhzZUFGMVE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "台積電2027年產能傳全被搶光！AI伺服器增速恐驟降至8％ 專家示警：2028年恐迎產能過剩考驗 - FTNN 新聞網",
+        "source": "FTNN 新聞網",
+        "published_at": "2026-12-26 06:50",
+        "published_at_iso": "2026-12-26T06:50:00+08:00",
+        "summary": "台積電2027年產能傳全被搶光！AI伺服器增速恐驟降至8％ 專家示警：2028年恐迎產能過剩考驗 &nbsp;&nbsp; FTNN 新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5uUGFIQzlKVjZfUGZoV1RQQTl2RzVyakdHZUtCazV0T1RfczV5bEtlOWpScWdIdVNXTWRHNlM0cHdTS004bFhrdEdPNA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報 - 工商時報",
+        "source": "工商時報",
+        "published_at": "2026-12-26 03:00",
+        "published_at_iso": "2026-12-26T03:00:00+08:00",
+        "summary": "半導體未來10年靠誰拚效能？SEMI點名先進封裝4大技術台積電、日月光卡位- 日報 &nbsp;&nbsp; 工商時報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQnVfVzV3WHhmR1BSZmtYUHZRU19jZ2tsZlFyWEFTcjZXei1jTEFCd2FqbzBpcUFHQzJWUm9XWGJEb2RLSll3Ym4tZWRVYVNPb1B4LTNYNk5qOGpMMnYw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI - Wccftech",
+        "source": "Wccftech",
+        "published_at": "2026-12-26 02:20",
+        "published_at_iso": "2026-12-26T02:20:50+08:00",
+        "summary": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI &nbsp;&nbsp; Wccftech",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGhFR202dzBRRmRBdWY2ZU9rZ2E0MS0tdEJNZ2g5UTV4a29mYm4wOGZkaUU5UVpLR2RnZHowcEgyb2ZQWk5sVU9VVU5zb2pENzIxRXR3c1REUW1yNEtuZGJsODMwVTFCdWVHNGVKUWNMMkd4MVVPTm82TVd6ak1BV1llNUVkZVNlNEtn0gGQAUFVX3lxTE1heE1NUEpmdGFQUTZ1TE83bm52ODFPOFJPb2R4T3ZJUXZoUkdXZWl0aEUwdm9ZVnE0ZGRzcVpQQ1NLaXdTcHRTb2RtTDJhQkVKVUpseUJKNjMzd2w3b283NHJZMmx6Z2xBWDc5M0dqbUl2TFR4d3RMMjZERVREcWhDMFlDSURla1VPdDJQN1JTdw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "AI Inference Reshapes the Chip Landscape! Mizuho: ASIC Shipments to Surpass GPUs Next Year, with Broadcom as the Biggest Winner - 富途牛牛",
+        "source": "富途牛牛",
+        "published_at": "2026-12-26 01:50",
+        "published_at_iso": "2026-12-26T01:50:00+08:00",
+        "summary": "AI Inference Reshapes the Chip Landscape! Mizuho: ASIC Shipments to Surpass GPUs Next Year, with Broadcom as the Biggest Winner &nbsp;&nbsp; 富途牛牛",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNjhSQXNSNV9ELWlVZTl2Yndqa2U0dEVkYzRkSUdENEwxeUVNMGRMSDZfNHVFZEItVTVJaU9vUWtpU2N5UXlEb0cyT3l5WlMwMHJxRDVrLXIyYzhSaEgyWVFRblh6d2hIYTJEQm1IZUVhOFlkMW4wdGZGYjZkODRLb2E3LUEyRlluVzdndjV1dEFQV1BuYUJ0NE5MQkRDNFRzdjBuSXYwX25mQjNQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs - Tom's Hardware",
+        "source": "Tom's Hardware",
+        "published_at": "2026-12-25 20:30",
+        "published_at_iso": "2026-12-25T20:30:00+08:00",
+        "summary": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs &nbsp;&nbsp; Tom's Hardware",
+        "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWVdaMUVfVnJlelFoaVVWdy1KaXhrMEFfRERmVWtzLTBDN0lDXy1WbDZ3eHdYSVUyMkhqQ1Y0ZHVhd2cyQUktWVlDcEE1eFMyQWdZWGs3d3haODVxSVNEYlB5NGlPNVR2c1Yyb3ppUzZqQlR2QQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "從用電改用光！台積電COUPE矽光子白話拆解：2027真能接棒CoWoS嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2026-12-25 20:03",
+        "published_at_iso": "2026-12-25T20:03:05+08:00",
+        "summary": "從用電改用光！台積電COUPE矽光子白話拆解：2027真能接棒CoWoS嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rZEVZZTlaVnY2QzgzVTBLWGwyWjNDTW11U19QdG1qUDdhdktIaGxibFpwVEg2YkI4MlV2ODk0UVN5MERJM2R5WllocXpYVlpmMTIyQlBVQnNjaTIxcXfSAWNBVV95cUxPbWFXVDA4Y2lxcWNtNFMtWFZKNVBUNDhfcVFsNWROc1JzQVhMQzF0TDVMM0FVeHlfYjlsOFVuWUVwdnRiblpjekdqOE1SMUZoVG80M1h2eTlpMG5pcWtuWWxIMDA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2026-12-25 20:00",
+        "published_at_iso": "2026-12-25T20:00:07+08:00",
+        "summary": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQNXFRZFRGRDhPUnI2ZnFiZFhNU3lfU1Rfc3czLVNMZlJvZC1ZUTlhWnhKT09qcDFfVGtGZ3ZjeFFlVWx1VExRQnRydFNNTzNrRGhKSUMwM3dKMzZYMUdhUGJ3MUVBak5VN3U1RXdsMmZ6TlpRSm0tWHY4czNEb2tVdWgyX003cnB4dnNYNmFZaHZQSnpXcFU2cEY5eE9tTV9HbnhEQkttYXFiZzM1SFU2RFNiTjVSUHdiMk8xbGFnMTJyVTY0cVVzZUV5cWloUk9wRDZEWlJHX0xiU0RaTGpjWXBvY1JmQ29NcU9sVlRjRURHMVViRk5paFIxa0FRblNwMmNzYmJ2MlJVZnQ2OVNhVWN6SGhPVXhF?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大 - TechNews 科技新報",
+        "source": "TechNews 科技新報",
+        "published_at": "2026-12-25 19:43",
+        "published_at_iso": "2026-12-25T19:43:29+08:00",
+        "summary": "台積電美國客戶營收占比約七成，美國力拚半導體製造自主壓力大 &nbsp;&nbsp; TechNews 科技新報",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWVpck5pcG5NeHlpSTIwUVVoRjJtaXhscDhXTFVlNGZnQmtMUEd3MFVGN3pyZ0Z1dnFtRHI1X05YQmJKdHpQcURlZkVMUWVmQkJWWHdxMTdmdkZrVDBzdHA2VWF2RnVmY0dRTEprcTU3b0NFVzY3REpTVjlXc1BCWEM5MG1YVnJCLUhfdzJXR2VuZw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "台積電、ASML都上榜！外媒點名「買這5檔」未來5年讓你致富 避險基金狂掃貨 - 自由時報",
+        "source": "自由時報",
+        "published_at": "2026-12-25 18:11",
+        "published_at_iso": "2026-12-25T18:11:29+08:00",
+        "summary": "台積電、ASML都上榜！外媒點名「買這5檔」未來5年讓你致富 避險基金狂掃貨 &nbsp;&nbsp; 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90dXExQVFUYUl0N1NlSVk2bkEyemRoQ1U1Mk05eHE3R0tYekxDNkdGVmpaeExMbEZGWGJUVDVmT19MYnhfYldIdDVCZHhuYXUxMUs3SDRRMGg?oc=5",
+        "region": "TW"
+      }
+    ],
+    "3711": [
+      {
+        "title": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape - BigGo Finance",
+        "source": "BigGo Finance",
+        "published_at": "2026-12-26 07:35",
+        "published_at_iso": "2026-12-26T07:35:00+08:00",
+        "summary": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape &nbsp;&nbsp; BigGo Finance",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkWHlldlk1RnVVWXhFZzk2QlplWGlBVnhRbDU1REY4T1YwV2J3cWFjdklOckF0U3NZUHlxY21RU285c3dJSVBnTko1dUd6MmVoVkpFWGd2Rm0ybmx4a3V2UFFYcnY0QVE2Q3Awb0cwQjhzZUFGMVE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "日月光投控(3711) 個股概覽 | 個股 - 股市 - CMoney",
+        "source": "CMoney",
+        "published_at": "2026-12-26 05:55",
+        "published_at_iso": "2026-12-26T05:55:08+08:00",
+        "summary": "日月光投控(3711) 個股概覽 | 個股 - 股市 &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSdEl5ZzRfRlFXd0w4Zks2MmRNX0U5bEVQWEZycWhVLUc4VWRGOU1mX196ODh1Xy1HN2w3aFFxRWR4RjNNa2V2dzJyLTRhRnVMOFZz?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI - Wccftech",
+        "source": "Wccftech",
+        "published_at": "2026-12-26 02:20",
+        "published_at_iso": "2026-12-26T02:20:50+08:00",
+        "summary": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI &nbsp;&nbsp; Wccftech",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGhFR202dzBRRmRBdWY2ZU9rZ2E0MS0tdEJNZ2g5UTV4a29mYm4wOGZkaUU5UVpLR2RnZHowcEgyb2ZQWk5sVU9VVU5zb2pENzIxRXR3c1REUW1yNEtuZGJsODMwVTFCdWVHNGVKUWNMMkd4MVVPTm82TVd6ak1BV1llNUVkZVNlNEtn0gGQAUFVX3lxTE1heE1NUEpmdGFQUTZ1TE83bm52ODFPOFJPb2R4T3ZJUXZoUkdXZWl0aEUwdm9ZVnE0ZGRzcVpQQ1NLaXdTcHRTb2RtTDJhQkVKVUpseUJKNjMzd2w3b283NHJZMmx6Z2xBWDc5M0dqbUl2TFR4d3RMMjZERVREcWhDMFlDSURla1VPdDJQN1JTdw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "AI Inference Reshapes the Chip Landscape! Mizuho: ASIC Shipments to Surpass GPUs Next Year, with Broadcom as the Biggest Winner - 富途牛牛",
+        "source": "富途牛牛",
+        "published_at": "2026-12-26 01:50",
+        "published_at_iso": "2026-12-26T01:50:00+08:00",
+        "summary": "AI Inference Reshapes the Chip Landscape! Mizuho: ASIC Shipments to Surpass GPUs Next Year, with Broadcom as the Biggest Winner &nbsp;&nbsp; 富途牛牛",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNjhSQXNSNV9ELWlVZTl2Yndqa2U0dEVkYzRkSUdENEwxeUVNMGRMSDZfNHVFZEItVTVJaU9vUWtpU2N5UXlEb0cyT3l5WlMwMHJxRDVrLXIyYzhSaEgyWVFRblh6d2hIYTJEQm1IZUVhOFlkMW4wdGZGYjZkODRLb2E3LUEyRlluVzdndjV1dEFQV1BuYUJ0NE5MQkRDNFRzdjBuSXYwX25mQjNQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs - Tom's Hardware",
+        "source": "Tom's Hardware",
+        "published_at": "2026-12-25 20:30",
+        "published_at_iso": "2026-12-25T20:30:00+08:00",
+        "summary": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs &nbsp;&nbsp; Tom's Hardware",
+        "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWVdaMUVfVnJlelFoaVVWdy1KaXhrMEFfRERmVWtzLTBDN0lDXy1WbDZ3eHdYSVUyMkhqQ1Y0ZHVhd2cyQUktWVlDcEE1eFMyQWdZWGs3d3haODVxSVNEYlB5NGlPNVR2c1Yyb3ppUzZqQlR2QQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2026-12-25 20:00",
+        "published_at_iso": "2026-12-25T20:00:07+08:00",
+        "summary": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is ‘A Natural Winner’ As Nvidia Reign Fades &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQNXFRZFRGRDhPUnI2ZnFiZFhNU3lfU1Rfc3czLVNMZlJvZC1ZUTlhWnhKT09qcDFfVGtGZ3ZjeFFlVWx1VExRQnRydFNNTzNrRGhKSUMwM3dKMzZYMUdhUGJ3MUVBak5VN3U1RXdsMmZ6TlpRSm0tWHY4czNEb2tVdWgyX003cnB4dnNYNmFZaHZQSnpXcFU2cEY5eE9tTV9HbnhEQkttYXFiZzM1SFU2RFNiTjVSUHdiMk8xbGFnMTJyVTY0cVVzZUV5cWloUk9wRDZEWlJHX0xiU0RaTGpjWXBvY1JmQ29NcU9sVlRjRURHMVViRk5paFIxa0FRblNwMmNzYmJ2MlJVZnQ2OVNhVWN6SGhPVXhF?oc=5",
+        "region": "US"
+      }
+    ],
+    "2317": [
+      {
+        "title": "鴻海股價225元今年還跌2.39%！營收破10兆封關剩4天，231元翻正嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2026-12-26 08:20",
+        "published_at_iso": "2026-12-26T08:20:04+08:00",
+        "summary": "鴻海股價225元今年還跌2.39%！營收破10兆封關剩4天，231元翻正嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yay1hSU9XVjNVQ011aHJ5WmZSVzQ5bFRZNkFONjEtMWdSSVF4cXZjUzhJbVIyejUtYk9RREY1RGxqUXFTUWxmaUJjNGExdmJ5MHhrVmpNSTlNQzN1RnfSAWNBVV95cUxPSEhsTnpKcFlWcVh1Y3hENDFxdExjSVVsVVlSWmxFb2NfVTExeVNkRTZ1MTVJTEx4cjg3b2ZaWS1tM2dLbGlZYU9MeGRfS2YybVB5WFVVLU01anRucVNpalU5U0E?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Dell Is Up 25% in a Month and Super Micro Is Up 22%: Take Profits, or Hold On? - TIKR.com",
+        "source": "TIKR.com",
+        "published_at": "2026-12-26 05:56",
+        "published_at_iso": "2026-12-26T05:56:15+08:00",
+        "summary": "Dell Is Up 25% in a Month and Super Micro Is Up 22%: Take Profits, or Hold On? &nbsp;&nbsp; TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkVJT3BUeG1paHpianBzWFJsdEFncUd6SzFDb2p5bzFsdkJrZVcwX0cwdlVXZURHOFFKX2dzZDI0VEs3NzlOVGRoUDhuSExSS2ZlazBIRGFHUjV0TlhBSUw3Z01KT2lLWURZVU42bG9CUHZpYkowQmNHeVYzWmNWcmx6LV9lWDczTWx1OHkyaDhwNkJ0dzhURzlnUnp3ZDVz?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order - TIKR.com",
+        "source": "TIKR.com",
+        "published_at": "2026-12-26 02:48",
+        "published_at_iso": "2026-12-26T02:48:29+08:00",
+        "summary": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order &nbsp;&nbsp; TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdk1oN1pxX0ZOX0o5WHJieGZKUTZHWl9weHRDQmVEZnFVcVpNVG02eFFrNlNJS244azNOS3lNc1YtelhkNF9iMy1PSl9PYVNCdEJNQjVKcUxLdTRBaVQyRjJIV1RsS21kLUdFaFhCS1lqck5zaDRfSEFNbTJlQm84akJkSGtCMzZSTWNhUzBCeWhJLTdCU3hXVkt4aw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-26 02:17",
+        "published_at_iso": "2026-12-26T02:17:00+08:00",
+        "summary": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVEhnNUdRcXFPTW5uMTZ5VTJBTzJXYW41S0Y2VWJuYzJraUFNbS0yVTdoZldJX3pxa1NORjVqYl9EY3J0ZW0wUEFMWDVmUGRXa0haS0RrNUJVUnBLZUYxLXQ1dE0taEx1WTR1YklLbTZjMmxEVVdDRl8yV1RQZ2pGSnVWLVpiRUlPNmdpU2hrRjRzUjFrSnU1clV6a3o4em5TbnFCQ184TXRNYURRWE9NcjJsdWxIVnFxaWphcTcyb00?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "【本週復盤】智易先轉強，鴻海、緯創AI交換器股12/28看點-起漲K線 - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2026-12-25 23:26",
+        "published_at_iso": "2026-12-25T23:26:36+08:00",
+        "summary": "【本週復盤】智易先轉強，鴻海、緯創AI交換器股12/28看點-起漲K線 &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOEhxRGxFSHc2WVVPWDd6RFRfOXhhSW5xVXFIMzB0M1NIQS1DbnVPVjNSLUpqTTdyZW5CajJRUEJsOXJxa2w4NmI4elYwaTRpV0EySmR6SWxZYWN2VmlFOTdxNUwzd3FFa0JNNXF3cExCYjEyTGViaTJvRVR1emcxdGd0Q2E?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "OpenAI建轉型學院 鴻海受惠 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-25 23:14",
+        "published_at_iso": "2026-12-25T23:14:29+08:00",
+        "summary": "OpenAI建轉型學院 鴻海受惠 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyZWg3UWp3dElDTFMzNmZSd0M3enAtc2N5cXpMREhQcGRISXRPM19PTC1mRkktZm9VNmduTjJnRDhvdjMtVElCUWw4S1A5bE1wVDZfcGZ4V0xSUdIBX0FVX3lxTFBjVG53STlOcjRqR25DMXFoM0VhaHhzckdlc3VkUnBxZ1hNQ2JhNG9hVTlvVGU0MWtCRVhQOEZYeFR2N1pXNUxhODhNam5XS0hsU3RMRWU1RnRHUVhjeUhn?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow? - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-25 23:03",
+        "published_at_iso": "2026-12-25T23:03:00+08:00",
+        "summary": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow? &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGwtc09PMDNoWWd5WDVoWmlTZExrZmFPbWI3NjFLYlc3NE9pakVSREdJckZreGV4Wk03YVFjeUloNHJvNWgtamJQU1pGSnc2b1FjNmhuZHp6Y09nMDNzMkVieTM1aGlna2NJUHhpUWRzblR1MG1GamFqZmYtc0VNeWRkNEVMM2xvZC1vbzZNNDVxcXNnbTlwaDRfZHdkR3pQRTlROWl2VXIyTXFMcWtJcnNRS2NGZw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "高盛揭量子運算四大共識 看好鴻海、信驊 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-25 21:00",
+        "published_at_iso": "2026-12-25T21:00:00+08:00",
+        "summary": "高盛揭量子運算四大共識 看好鴻海、信驊 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBza1Fkcm04R1ZkTVo1RTZraktkbEVDS3ZObkxDaGtvUWxjZzdMWjRNeDNDQmJDWjV4Wjk1VmR1OEtDeXFUaERXQXZVZ0N4UFJZQlhvRXlHVG9RZ9IBX0FVX3lxTE4yNVFTcVVCMWN6dGhoQ2hKX0VyVDV0LWxta2tsaHp0TE1LUnF1cVlNNmcxSGZmenluUUhWZ2JPcmEtYkNHbTI3UWluODZsbkZ4WlZkWVhGQTJoNUU4VW53?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海股價225元拚量子運算！高盛目標400元1月6日開講，AI外下一個風口嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2026-12-25 20:22",
+        "published_at_iso": "2026-12-25T20:22:05+08:00",
+        "summary": "鴻海股價225元拚量子運算！高盛目標400元1月6日開講，AI外下一個風口嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yTHdnb0JEZEpkNE5iZUxGeUZSMnhHTllmVmJ5dGp0Q0c3SDVJTkR0UVl4UkxwUW12ZmFib2EyRFIxcEFCb1pyTFd6OHFfaWlTc2NEZGxydE1xRzFNQ3fSAWNBVV95cUxNb1gxeWY5eGhKYl9nUms3RlcwQ0dJS1NSSXo4ZW40clVVbmtVYVVXSFRyTWUtdXNtSHBmZXdSbkZrSWRlN2phUDh6X1pvd3lsbU5VellYV2otYTZnLVVid1BOOWc?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "AI 伺服器需求若修正，鴻海美國營收風險在哪？ - CMoney",
+        "source": "CMoney",
+        "published_at": "2026-12-25 18:47",
+        "published_at_iso": "2026-12-25T18:47:23+08:00",
+        "summary": "AI 伺服器需求若修正，鴻海美國營收風險在哪？ &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tUGpseVFyb2xUZGZSSi1FeVREQVpOUWVLUTNkWnRBZTRzZUhGbm9EeTBPNkd4Qk1aNjdQeTZEbjZKRXBHY1dQa2xYbDBaWm9XcXpuUjVXSjFxWDBLQ2M4akdlckxIUkFhS200bEpDX3htMjY3TDh0cVlrdw?oc=5",
+        "region": "TW"
+      }
+    ],
+    "3017": [
+      {
+        "title": "Dell Is Up 25% in a Month and Super Micro Is Up 22%: Take Profits, or Hold On? - TIKR.com",
+        "source": "TIKR.com",
+        "published_at": "2026-12-26 05:56",
+        "published_at_iso": "2026-12-26T05:56:15+08:00",
+        "summary": "Dell Is Up 25% in a Month and Super Micro Is Up 22%: Take Profits, or Hold On? &nbsp;&nbsp; TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkVJT3BUeG1paHpianBzWFJsdEFncUd6SzFDb2p5bzFsdkJrZVcwX0cwdlVXZURHOFFKX2dzZDI0VEs3NzlOVGRoUDhuSExSS2ZlazBIRGFHUjV0TlhBSUw3Z01KT2lLWURZVU42bG9CUHZpYkowQmNHeVYzWmNWcmx6LV9lWDczTWx1OHkyaDhwNkJ0dzhURzlnUnp3ZDVz?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order - TIKR.com",
+        "source": "TIKR.com",
+        "published_at": "2026-12-26 02:48",
+        "published_at_iso": "2026-12-26T02:48:29+08:00",
+        "summary": "Dell Is the Real Winner in SpaceX’s Reported $250 Billion Nvidia Order &nbsp;&nbsp; TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdk1oN1pxX0ZOX0o5WHJieGZKUTZHWl9weHRDQmVEZnFVcVpNVG02eFFrNlNJS244azNOS3lNc1YtelhkNF9iMy1PSl9PYVNCdEJNQjVKcUxLdTRBaVQyRjJIV1RsS21kLUdFaFhCS1lqck5zaDRfSEFNbTJlQm84akJkSGtCMzZSTWNhUzBCeWhJLTdCU3hXVkt4aw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-26 02:17",
+        "published_at_iso": "2026-12-26T02:17:00+08:00",
+        "summary": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVEhnNUdRcXFPTW5uMTZ5VTJBTzJXYW41S0Y2VWJuYzJraUFNbS0yVTdoZldJX3pxa1NORjVqYl9EY3J0ZW0wUEFMWDVmUGRXa0haS0RrNUJVUnBLZUYxLXQ1dE0taEx1WTR1YklLbTZjMmxEVVdDRl8yV1RQZ2pGSnVWLVpiRUlPNmdpU2hrRjRzUjFrSnU1clV6a3o4em5TbnFCQ184TXRNYURRWE9NcjJsdWxIVnFxaWphcTcyb00?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow? - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-25 23:03",
+        "published_at_iso": "2026-12-25T23:03:00+08:00",
+        "summary": "Supermicro Is Shipping More AI Systems Than Ever. Could Its Stock Follow? &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGwtc09PMDNoWWd5WDVoWmlTZExrZmFPbWI3NjFLYlc3NE9pakVSREdJckZreGV4Wk03YVFjeUloNHJvNWgtamJQU1pGSnc2b1FjNmhuZHp6Y09nMDNzMkVieTM1aGlna2NJUHhpUWRzblR1MG1GamFqZmYtc0VNeWRkNEVMM2xvZC1vbzZNNDVxcXNnbTlwaDRfZHdkR3pQRTlROWl2VXIyTXFMcWtJcnNRS2NGZw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "電腦周邊、電機機械股點火 奇鋐領軍5檔亮燈漲停 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-25 16:00",
+        "published_at_iso": "2026-12-25T16:00:00+08:00",
+        "summary": "電腦周邊、電機機械股點火 奇鋐領軍5檔亮燈漲停 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xYWo0Z1JnaWVwWU9CUEpsN09SNENmb3k2bFNPQ254OVoyaWNGZ0R1QzVDVHdCNVJkTFdXZjRUMXJzMVU3aTFCTjBoemloTndTM1BZQTM3SGwxQdIBX0FVX3lxTE5xTnIxWXJfRl9aRmQ3ZmUwNXN1OWZDSFlPd21YNWRVY1lFOGZzbFpWNFg4R1NKRG8zSUJRTjBuVG9KcVlYLUxsUzJlMm1ieGpNNEtzSkV3ZUNILUpwczdv?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "【即時新聞】奇鋐(3017)強彈亮燈攻漲停，這「3 檔散熱概念股」買氣同步引爆！ - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2026-12-25 11:10",
+        "published_at_iso": "2026-12-25T11:10:45+08:00",
+        "summary": "【即時新聞】奇鋐(3017)強彈亮燈攻漲停，這「3 檔散熱概念股」買氣同步引爆！ &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOXdDekhlRmRwaFBkWWdzWUQwUUJObnRTRWwxZ2h6a3Zta0JhclVQUjQ0SGlqV2NaelFxZ0cyQWVNQ21KalRpRTV4cE44dWZxRHNsMzJvWTl6d19XRk9mbVhIck5rTGRGSWNoV3hyaEV0cDA3WDN6bDBlaUl0MG9STDBweGVFSGhOdlZCcHJ1S0g?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Supermicro May Land Large SpaceX Order, While Customer Concentration Risk and Thin-Margin Challenges Come to the Fore - NAI500",
+        "source": "NAI500",
+        "published_at": "2026-12-25 10:51",
+        "published_at_iso": "2026-12-25T10:51:36+08:00",
+        "summary": "Supermicro May Land Large SpaceX Order, While Customer Concentration Risk and Thin-Margin Challenges Come to the Fore &nbsp;&nbsp; NAI500",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWE5jX3dpR0x6RmJ4X0QxTi1aR0FVNFViaEJYd0lBVk9BMG91U3F1YW80djdzQVRuX21WSlplcGptTkZPSkJNT3lya1UyUG12Yk1tNFJLdEtaSXIwRjlNcmpSTi11ZDRnSUFVUjhEZi1QN0pNNzF5bFB6M0Fic2gyNW55S05jNmx3MFNWU0pycHRETHlHT0syNnl3WGpqamZwMFRQWkpmNVNmZGdLUTJHRlZrcnNwWmRSeVJMaTRMdmI3d0Y3ZHF5Sk42dG1nbzRWRnhScmhqeldrOUIwbHc1S3NGbw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "【即時新聞】3017奇鋐最新營收連5月創高，重挫後強拉漲停還能追？ - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2026-12-25 10:27",
+        "published_at_iso": "2026-12-25T10:27:19+08:00",
+        "summary": "【即時新聞】3017奇鋐最新營收連5月創高，重挫後強拉漲停還能追？ &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVJ4QUwyTEpiQ09rSGpyc04zZXgtRGRyZFJ3ZE9qTGIyc1V5VlMzaTlRc3RYMG1PYVh3cS1NemtqS3J4UTlkOXN1MnFWYWRUOFVjWGlrU0U0ZE1SVm4wMUxUN0Jfc3dDRzlZV0Q4alE4WjVhSS14NFMwakwxaXVvdTFLSlM1SzJUR0s4eXJ6clA?oc=5",
+        "region": "TW"
+      }
+    ],
+    "3450": [
+      {
+        "title": "Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it? - The Globe and Mail",
+        "source": "The Globe and Mail",
+        "published_at": "2026-12-25 02:49",
+        "published_at_iso": "2026-12-25T02:49:03+08:00",
+        "summary": "Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it? &nbsp;&nbsp; The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMTRYLWFhYzlfMFBTYjNVa2d4NWNlN3haMkhFTDQtRk5KaFBpOFdWa2xhd3ZOWVp0T1BFWjlRZmNvUTlwbjJfU0gwOTNHRG1WWk5aS0hvVEdaUjhuXzBnZEJ1RmcweDFoRUZ1djQ3MFRpcHd3R24ycGZzbEd4b3hFdHBoVm1DcTJtbUR4QzNGN3liUTVDOTUxU29qLWNEbmplMHpIeWpaQzdOY19qdFhaZmQ5N200b3dLbXh5TUt0SXBteTB2cW40cHRkOUh5TkhhR21Ycm1jYkxOQQ?oc=5",
+        "region": "US"
+      }
+    ],
+    "3163": [
+      {
+        "title": "美中AI角力台廠挨打？外資示警中國擬限制「光通訊關鍵材料」 聯亞、波若威、華星光恐遭波及 - Yahoo股市",
+        "source": "Yahoo股市",
+        "published_at": "2026-12-25 22:40",
+        "published_at_iso": "2026-12-25T22:40:00+08:00",
+        "summary": "美中AI角力台廠挨打？外資示警中國擬限制「光通訊關鍵材料」 聯亞、波若威、華星光恐遭波及 &nbsp;&nbsp; Yahoo股市",
+        "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQSEU3UjhQZjhDajZ5em5qUmNObDUyZFFrSHk5UVVINHRzcDVtWVBGR3BHVnBFMV9NZVlvcFRMWWhoaWNXS1JScWs5U1dzUHFmek11dTJoVFo4OWZMc0ZMNkVCenFGTjhrSFBZa2ZKTTdFb19McDJJcUgxWnVRWE9zcTlpNU16RlFjSnpfQXh1YjZ0ZE5ydWxady1WblVab19MM19BVVBpOFNSZEY4RU5GZWNaZDlUUFo1Sm91VDN0cVAteFVoY2Q5YlNBdEZJMERGYWpvQWZWZ1ctbDBETDRHMFFScVhYeHFYNWtRVC1tYzdGQmVJaHVsd21LSC03ZWNuaHBHMGZYMDd0alpUdXo1c3BvZ0JxZ2l0Uk5BUmtvQmlfY3J2S2ZOc01JcnNqWXF4Um9FOXZYajFOV3hyTEw1MmNRTHFOZnkyZjJVMG9BX2theTN3OElJUDlQajg5U2I0ZmthYmhXY1JETC1lWi1vWHNKaUtFOElPWk1JbVpxb1NmYm1iOUdhdlZXa3hYSzdQS2Mwenc5UUVvbDdDcGxNZ0FqdWRHeHdnaXFocmU0b2pHY0E2VHdLTFJnUmZhS1E?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it? - The Globe and Mail",
+        "source": "The Globe and Mail",
+        "published_at": "2026-12-25 02:49",
+        "published_at_iso": "2026-12-25T02:49:03+08:00",
+        "summary": "Broadcom's AI Growth Accelerates: Can NVDA and MRVL Slow it? &nbsp;&nbsp; The Globe and Mail",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMTRYLWFhYzlfMFBTYjNVa2d4NWNlN3haMkhFTDQtRk5KaFBpOFdWa2xhd3ZOWVp0T1BFWjlRZmNvUTlwbjJfU0gwOTNHRG1WWk5aS0hvVEdaUjhuXzBnZEJ1RmcweDFoRUZ1djQ3MFRpcHd3R24ycGZzbEd4b3hFdHBoVm1DcTJtbUR4QzNGN3liUTVDOTUxU29qLWNEbmplMHpIeWpaQzdOY19qdFhaZmQ5N200b3dLbXh5TUt0SXBteTB2cW40cHRkOUh5TkhhR21Ycm1jYkxOQQ?oc=5",
+        "region": "US"
+      }
+    ],
+    "2395": [
+      {
+        "title": "Axiomtek previews NVIDIA Jetson Thor edge AI system with quad 25GbE - LinuxGizmos.com",
+        "source": "LinuxGizmos.com",
+        "published_at": "2026-12-26 03:43",
+        "published_at_iso": "2026-12-26T03:43:10+08:00",
+        "summary": "Axiomtek previews NVIDIA Jetson Thor edge AI system with quad 25GbE &nbsp;&nbsp; LinuxGizmos.com",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFhGQzVXd2ZheXUzY3R0UGNvd2p5ZEU3UlZRSHM2U3BONC1zUG5rbE1TUFdyRERWRlZTaU1kN1RjSTVyU1hOMlVwZmNqS0RCVlBJZ0tJZmctb2ZlUzMyNFZuREVhaFhWUTRtWHZrV2ltd1VtVGctdHRhaEVnQklLX2lNRm9VRk5tRlRiazYybTlGOWdFLXVF?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-25 22:07",
+        "published_at_iso": "2026-12-25T22:07:00+08:00",
+        "summary": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXRsQ19pOThOUDl6blNnYUdNUGtWMGstUWQ0eTFCZXhoQnY2R0hUbE8yS1Etc1d0c0pYUTlFSGwzTnE3NERZYWY1YjhBejh0bmZPRUlpcXFVQmNRVDA0ak42UHdxOE5SbllWUGFTTEhlRkJYaUY1bzhDWjlXX25QWmdkX05kWVppR1RYZU1qaUJ3ZjkzSUNPS3NqVlBVZ25M?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Trump Was Asked About Nvidia Chips in Iranian Drones and His Brutal One-Line Answer Is Raising a Bigger Export Question - The Union Star",
+        "source": "The Union Star",
+        "published_at": "2026-12-25 19:36",
+        "published_at_iso": "2026-12-25T19:36:19+08:00",
+        "summary": "Trump Was Asked About Nvidia Chips in Iranian Drones and His Brutal One-Line Answer Is Raising a Bigger Export Question &nbsp;&nbsp; The Union Star",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQzg1NUp5U1VUNW5RZVhjNG1vNm5zUFJBYk80NG5uUDBrR2k4cUFfQlVhRGZXY1JkZWFiSjZ2N2hJRUk0N3JnakwwMnlGcUxOZTVuSEUyVGZoS1lyVGZZd2pZQmJzS0JGYW9ad3pSTzRfbW5FVFhrMHJVN2FIZnNJc3U0dlFYWC0waDN3R1N1STU2dlhOYlVDSk5VbnpLR2NzMWh0TVhtdkFCU04xZm8wd3VLekJTbzRvRXZPQzZvR21zVS1CblJfdnBhcTJndmFtR2FZSktud3lqN2hxVTBGSWNpQQ?oc=5",
+        "region": "US"
+      }
+    ],
+    "2359": [
+      {
+        "title": "Axiomtek previews NVIDIA Jetson Thor edge AI system with quad 25GbE - LinuxGizmos.com",
+        "source": "LinuxGizmos.com",
+        "published_at": "2026-12-26 03:43",
+        "published_at_iso": "2026-12-26T03:43:10+08:00",
+        "summary": "Axiomtek previews NVIDIA Jetson Thor edge AI system with quad 25GbE &nbsp;&nbsp; LinuxGizmos.com",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFhGQzVXd2ZheXUzY3R0UGNvd2p5ZEU3UlZRSHM2U3BONC1zUG5rbE1TUFdyRERWRlZTaU1kN1RjSTVyU1hOMlVwZmNqS0RCVlBJZ0tJZmctb2ZlUzMyNFZuREVhaFhWUTRtWHZrV2ltd1VtVGctdHRhaEVnQklLX2lNRm9VRk5tRlRiazYybTlGOWdFLXVF?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2026-12-25 22:07",
+        "published_at_iso": "2026-12-25T22:07:00+08:00",
+        "summary": "Tesla Has a 2027 SpaceX Shot—Dan Ives Explains the Math &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXRsQ19pOThOUDl6blNnYUdNUGtWMGstUWQ0eTFCZXhoQnY2R0hUbE8yS1Etc1d0c0pYUTlFSGwzTnE3NERZYWY1YjhBejh0bmZPRUlpcXFVQmNRVDA0ak42UHdxOE5SbllWUGFTTEhlRkJYaUY1bzhDWjlXX25QWmdkX05kWVppR1RYZU1qaUJ3ZjkzSUNPS3NqVlBVZ25M?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Trump Was Asked About Nvidia Chips in Iranian Drones and His Brutal One-Line Answer Is Raising a Bigger Export Question - The Union Star",
+        "source": "The Union Star",
+        "published_at": "2026-12-25 19:36",
+        "published_at_iso": "2026-12-25T19:36:19+08:00",
+        "summary": "Trump Was Asked About Nvidia Chips in Iranian Drones and His Brutal One-Line Answer Is Raising a Bigger Export Question &nbsp;&nbsp; The Union Star",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQzg1NUp5U1VUNW5RZVhjNG1vNm5zUFJBYk80NG5uUDBrR2k4cUFfQlVhRGZXY1JkZWFiSjZ2N2hJRUk0N3JnakwwMnlGcUxOZTVuSEUyVGZoS1lyVGZZd2pZQmJzS0JGYW9ad3pSTzRfbW5FVFhrMHJVN2FIZnNJc3U0dlFYWC0waDN3R1N1STU2dlhOYlVDSk5VbnpLR2NzMWh0TVhtdkFCU04xZm8wd3VLekJTbzRvRXZPQzZvR21zVS1CblJfdnBhcTJndmFtR2FZSktud3lqN2hxVTBGSWNpQQ?oc=5",
+        "region": "US"
+      }
+    ],
+    "1519": [
+      {
+        "title": "AI搶電帶旺台廠！台達電、士電、華城等6檔超前布局誰更有戲？ 營收、訂單全方面解析 - FTNN 新聞網",
+        "source": "FTNN 新聞網",
+        "published_at": "2026-12-25 21:45",
+        "published_at_iso": "2026-12-25T21:45:00+08:00",
+        "summary": "AI搶電帶旺台廠！台達電、士電、華城等6檔超前布局誰更有戲？ 營收、訂單全方面解析 &nbsp;&nbsp; FTNN 新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LNjA2ZzVTOXlzSVJ6QkFvQ2Y1Nm5pdHE4NmNzQ08wUEpKZFFYd09Yc2FrOGNaYmxlYVJPS3pOcmhhUkhSU0ItOVNvMA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk - scanx.trade",
+        "source": "scanx.trade",
+        "published_at": "2026-12-25 17:42",
+        "published_at_iso": "2026-12-25T17:42:50+08:00",
+        "summary": "Huatai downgrades GE Vernova to Sell on AI power order peak risk &nbsp;&nbsp; scanx.trade",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
+        "region": "US"
+      }
+    ],
+    "1513": [
+      {
+        "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk - scanx.trade",
+        "source": "scanx.trade",
+        "published_at": "2026-12-25 17:42",
+        "published_at_iso": "2026-12-25T17:42:50+08:00",
+        "summary": "Huatai downgrades GE Vernova to Sell on AI power order peak risk &nbsp;&nbsp; scanx.trade",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
+        "region": "US"
+      }
+    ]
+  }
+}
