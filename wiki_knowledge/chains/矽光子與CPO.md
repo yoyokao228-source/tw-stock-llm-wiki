@@ -19,6 +19,21 @@
 
 
 
+
+## 2026-12-27
+
+### 跨市場供應鏈增量動態追蹤 (2026-12-27)
+- **時間戳記 (CST)**：2026-12-27 08:30 (<= 08:30 CST 已驗證)
+- **多空立場標記**：[BULLISH]
+- **供應鏈傳導方向**：[[Broadcom]] / [[Marvell]] / [[Coherent]] ──► [[矽光子與CPO]] ──► [[3450_聯鈞]] / [[3163_波若威]]
+- **矛盾資訊標記**：[低分歧] — 跨市場產業動態與營收擴張敘事大致同向。
+- **關鍵跨市場新聞摘要**：
+  - [TW] **波若威(3163) 個股概覽 | 個股 - 股市 - CMoney**（CMoney, `2026-12-27 02:10`）
+  - [TW] **《波若威》AI 盤中發出起漲訊號，三大法人卻賣超 66 張 - CMoney**（CMoney, `2026-12-27 01:43`）
+  - [US] **POET Technologies Stock Could Still Surge in 2026, but the Bar for a Breakout Is Higher Now - TradingKey**（TradingKey, `2026-12-26 23:00`）
+  - [US] **Global Semiconductor Market Insights, Future Outlook - Spherical Insights**（Spherical Insights, `2026-12-26 19:00`）
+  - [US] **Teleconferência de Resultados do 1T do AF2027 da Coherent (COHR): Óptica para IA Impulsiona Receita Recorde - TradingKey**（TradingKey, `2026-12-26 08:56`）
+
 ## 2026-12-26
 
 ### 矽光子CPO供應鏈：中國材料限制風險 vs. 台積電COUPE與Broadcom放量預期
