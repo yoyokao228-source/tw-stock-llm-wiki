@@ -20,6 +20,21 @@
 
 
 
+
+## 2026-12-28
+
+### 跨市場供應鏈增量動態追蹤 (2026-12-28)
+- **時間戳記 (CST)**：2026-12-28 08:30 (<= 08:30 CST 已驗證)
+- **多空立場標記**：[MIXED]
+- **供應鏈傳導方向**：[[Broadcom]] / [[Marvell]] / [[Coherent]] ──► [[矽光子與CPO]] ──► [[3450_聯鈞]] / [[3163_波若威]]
+- **矛盾資訊標記**：[低分歧] — 屬例行性產業追蹤動態。
+- **關鍵跨市場新聞摘要**：
+  - [TW] **台積COUPE架構撐族群　台廠光學20強 - 三立新聞**（三立新聞, `2026-12-28 01:00`）
+  - [US] **Broadcom Stock Price Forecast: Marvell’s Acquisition of Lumentum May Threaten Its Lead in AI Optical Communications - TradingKey**（TradingKey, `2026-12-27 22:45`）
+  - [US] **Marvell Technology vs. Broadcom: Which AI Chip Stock Is Better for Long-Term Holding, MRVL or AVGO? - TradingKey**（TradingKey, `2026-12-27 21:29`）
+  - [TW] **1227 每周主力籌碼報報 - vocus**（vocus, `2026-12-27 17:56`）
+  - [TW] **黃仁勳100%回歸後報喜 CPO出貨帶動16強 - 鏡週刊Mirror Media**（鏡週刊Mirror Media, `2026-12-27 14:00`）
+
 ## 2026-12-27
 
 ### 跨市場供應鏈增量動態追蹤 (2026-12-27)
