@@ -21,6 +21,21 @@
 
 
 
+
+## 2026-12-29
+
+### 跨市場供應鏈增量動態追蹤 (2026-12-29)
+- **時間戳記 (CST)**：2026-12-29 08:30 (<= 08:30 CST 已驗證)
+- **多空立場標記**：[MIXED]
+- **供應鏈傳導方向**：[[NVIDIA]] / [[Jetson]] / [[Tesla]] ──► [[邊緣AI與機器人]] ──► [[2395_研華]] / [[2359_所羅門]]
+- **矛盾資訊標記**：[中度分歧] — 正向成長題材 (2則) 與估值/風險雜音 (1則) 並存。
+- **關鍵跨市場新聞摘要**：
+  - [US] **Artery Technology Expanding MCU Portfolio for Motor Control, Edge AI and Robotics - EE Times Asia**（EE Times Asia, `2026-12-29 07:47`）
+  - [US] **'U.S.-China Humanoid Fight Is Korea's Chance, Bet on Industrial AI' - Seoul Economic Daily**（Seoul Economic Daily, `2026-12-29 06:07`）
+  - [US] **Aptiv, Nvidia Expand Collaboration for Physical AI - www.embedded.com**（www.embedded.com, `2026-12-29 05:55`）
+  - [US] **Physical AI Enters Shipbuilding as an “Answer to Labor Shortages,” but Industrial Robots Lead Humanoids in Productivity Innovation - economy.ac**（economy.ac, `2026-12-29 03:43`）
+  - [US] **China gives every robot a 20-character ID - OpenTools**（OpenTools, `2026-12-29 02:29`）
+
 ## 2026-12-28
 
 ### 邊緣AI硬體生態系擴張：NVIDIA前沿模型戰略、歐洲機器人製造優勢與台廠邊緣運算佈局

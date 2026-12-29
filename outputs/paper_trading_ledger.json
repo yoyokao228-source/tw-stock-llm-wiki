@@ -12,11 +12,11 @@
   },
   "status": "ACTIVE",
   "initialized_at": "2026-12-20 17:16:23 CST",
-  "updated_at": "2026-12-29 00:58:41 CST",
-  "latest_market_date": "2026-12-24",
+  "updated_at": "2026-12-29 15:04:20 CST",
+  "latest_market_date": "2026-12-29",
   "last_rebalance_market_date": "2026-12-21",
-  "trading_days_completed": 4,
-  "trading_days_since_rebalance": 3,
+  "trading_days_completed": 6,
+  "trading_days_since_rebalance": 5,
   "cash_ntd": 265006,
   "holdings": {
     "1519": {
@@ -26,10 +26,10 @@
       "avg_cost": 604.52,
       "cost_basis_ntd": 380241.0,
       "entry_date": "2026-12-21",
-      "last_price": 611.0,
-      "market_value_ntd": 384319,
-      "unrealized_pnl_ntd": 4078,
-      "unrealized_pnl_pct": 1.07
+      "last_price": 671.0,
+      "market_value_ntd": 422059,
+      "unrealized_pnl_ntd": 41818,
+      "unrealized_pnl_pct": 11.0
     },
     "3017": {
       "ticker": "3017",
@@ -38,21 +38,21 @@
       "avg_cost": 2552.18,
       "cost_basis_ntd": 354753.0,
       "entry_date": "2026-12-21",
-      "last_price": 2325.0,
-      "market_value_ntd": 323175,
-      "unrealized_pnl_ntd": -31578,
-      "unrealized_pnl_pct": -8.9
+      "last_price": 2510.0,
+      "market_value_ntd": 348890,
+      "unrealized_pnl_ntd": -5863,
+      "unrealized_pnl_pct": -1.65
     }
   },
-  "holdings_market_value_ntd": 707494,
-  "total_nav_ntd": 972500,
-  "net_profit_ntd": -27500,
-  "net_profit_rate_pct": -2.75,
-  "est_exit_cost_ntd": 2726,
-  "liquidation_nav_ntd": 969774,
-  "liquidation_net_profit_rate_pct": -3.02,
+  "holdings_market_value_ntd": 770949,
+  "total_nav_ntd": 1035955,
+  "net_profit_ntd": 35955,
+  "net_profit_rate_pct": 3.6,
+  "est_exit_cost_ntd": 2971,
+  "liquidation_nav_ntd": 1032984,
+  "liquidation_net_profit_rate_pct": 3.3,
   "realized_pnl_ntd": 0,
-  "unrealized_pnl_ntd": -27500,
+  "unrealized_pnl_ntd": 35955,
   "cumulative_fees_ntd": 628,
   "cumulative_taxes_ntd": 0,
   "benchmarks": {
@@ -62,8 +62,8 @@
       "shares": 10919.617486,
       "entry_date": "2026-12-21",
       "entry_price": 91.5,
-      "nav_ntd": 974576,
-      "return_pct": -2.54,
+      "nav_ntd": 991501,
+      "return_pct": -0.85,
       "entry_fee_ntd": 855
     },
     "equal_weight_10": {
@@ -111,8 +111,8 @@
           "entry_price": 138.5
         }
       },
-      "nav_ntd": 976291,
-      "return_pct": -2.37
+      "nav_ntd": 1023191,
+      "return_pct": 2.32
     }
   },
   "risk_state": {
@@ -120,9 +120,76 @@
     "regime_label": "標準進攻 (廣度 ≥ 50%)",
     "max_picks": 3,
     "max_equity_exposure_pct": 90.0,
-    "target_cash_pct": 26.4
+    "target_cash_pct": 19.1
   },
-  "pending_rebalance": null,
+  "pending_rebalance": {
+    "signal_base_date": "2026-12-29",
+    "signal_market_date": "2026-12-29",
+    "execute_on": "下一個台股交易日開盤價 (Open)",
+    "target_weights": {
+      "2359": 0.1717,
+      "1519": 0.2574,
+      "2317": 0.38
+    },
+    "orders": [
+      {
+        "ticker": "1519",
+        "company_name": "華城",
+        "action": "SELL",
+        "est_shares": 232,
+        "ref_close_price": 671.0,
+        "est_gross_ntd": 155672,
+        "est_fee_ntd": 133,
+        "est_tax_ntd": 467,
+        "target_weight_pct": 25.7,
+        "ret_5d_pct": 6.16,
+        "ret_10d_pct": 1.56,
+        "reason": "調整權重至 25.7%"
+      },
+      {
+        "ticker": "3017",
+        "company_name": "奇鋐",
+        "action": "SELL",
+        "est_shares": 139,
+        "ref_close_price": 2510.0,
+        "est_gross_ntd": 348890,
+        "est_fee_ntd": 298,
+        "est_tax_ntd": 1046,
+        "target_weight_pct": 0.0,
+        "ret_5d_pct": 1.25,
+        "ret_10d_pct": -6.08,
+        "reason": "未達本週進場條件或降倉保護，全數平倉"
+      },
+      {
+        "ticker": "2317",
+        "company_name": "鴻海",
+        "action": "BUY",
+        "est_shares": 1719,
+        "ref_close_price": 229.0,
+        "est_gross_ntd": 393651,
+        "est_fee_ntd": 337,
+        "est_tax_ntd": 0,
+        "target_weight_pct": 38.0,
+        "ret_5d_pct": 3.07,
+        "ret_10d_pct": 4.38,
+        "reason": "5日 +3.07% / 兩週 +4.38% / 矛盾度 0.45 / 逆ATR權重 38.0%"
+      },
+      {
+        "ticker": "2359",
+        "company_name": "所羅門",
+        "action": "BUY",
+        "est_shares": 1422,
+        "ref_close_price": 125.0,
+        "est_gross_ntd": 177750,
+        "est_fee_ntd": 152,
+        "est_tax_ntd": 0,
+        "target_weight_pct": 17.2,
+        "ret_5d_pct": 8.17,
+        "ret_10d_pct": 1.08,
+        "reason": "5日 +8.17% / 兩週 +1.08% / 矛盾度 0.20 / 逆ATR權重 17.2%"
+      }
+    ]
+  },
   "trade_history": [
     {
       "date": "2026-12-21",
@@ -225,6 +292,18 @@
       "bm_0050_return_pct": -2.98,
       "bm_eqw_nav_ntd": 974968,
       "bm_eqw_return_pct": -2.5
+    },
+    {
+      "date": "2026-12-29",
+      "label": "12-29",
+      "nav_ntd": 1035955,
+      "net_profit_rate_pct": 3.6,
+      "cash_ntd": 265006,
+      "holdings_mv_ntd": 770949,
+      "bm_0050_nav_ntd": 991501,
+      "bm_0050_return_pct": -0.85,
+      "bm_eqw_nav_ntd": 1023191,
+      "bm_eqw_return_pct": 2.32
     }
   ]
 }
