@@ -22,6 +22,21 @@
 
 
 
+
+## 2026-12-30
+
+### 跨市場供應鏈增量動態追蹤 (2026-12-30)
+- **時間戳記 (CST)**：2026-12-30 08:30 (<= 08:30 CST 已驗證)
+- **多空立場標記**：[BEARISH]
+- **供應鏈傳導方向**：[[Broadcom]] / [[Marvell]] / [[Coherent]] ──► [[矽光子與CPO]] ──► [[3450_聯鈞]] / [[3163_波若威]]
+- **矛盾資訊標記**：[中度分歧] — 短期利空或供應鏈風險雜音升溫。
+- **關鍵跨市場新聞摘要**：
+  - [TW] **中國光通訊1.6T模組傳漲30% 華星光、波若威昨漲近一成 - 優分析 UAnalyze**（優分析 UAnalyze, `2026-12-30 08:24`）
+  - [US] **Optical Transceiver Prices Rise for AI Data Centers as Chip Shortage Favors Large Customers - XenoSpectrum**（XenoSpectrum, `2026-12-30 05:28`）
+  - [US] **Marvell Technology (MRVL) Made A Roughly $115 Billion Acquisition Bid - Simply Wall St**（Simply Wall St, `2026-12-29 23:08`）
+  - [US] **Applied Optoelectronics Rides Surging Data Center Sales - JournalArta**（JournalArta, `2026-12-29 20:21`）
+  - [TW] **黃仁勳喊量產、CPO帶頭漲！波若威、上詮等8檔亮燈漲停 旺矽、萬潤漲逾6% - Yahoo股市**（Yahoo股市, `2026-12-29 20:15`）
+
 ## 2026-12-29
 
 ### 矽光子產業鏈量產瓶頸與國家隊成軍：雷射良率挑戰 vs. 台積電CPO生態系擴張
