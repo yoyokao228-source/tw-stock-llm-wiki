@@ -12,7 +12,7 @@
   },
   "status": "ACTIVE",
   "initialized_at": "2026-12-20 17:16:23 CST",
-  "updated_at": "2027-01-01 14:40:36 CST",
+  "updated_at": "2027-01-01 23:11:18 CST",
   "latest_market_date": "2026-12-31",
   "last_rebalance_market_date": "2026-12-30",
   "trading_days_completed": 8,
@@ -74,8 +74,8 @@
       "shares": 10919.617486,
       "entry_date": "2026-12-21",
       "entry_price": 91.5,
-      "nav_ntd": 999145,
-      "return_pct": -0.09,
+      "nav_ntd": 992593,
+      "return_pct": -0.74,
       "entry_fee_ntd": 855
     },
     "equal_weight_10": {
@@ -325,8 +325,8 @@
       "net_profit_rate_pct": 2.36,
       "cash_ntd": 197316,
       "holdings_mv_ntd": 826299,
-      "bm_0050_nav_ntd": 999145,
-      "bm_0050_return_pct": -0.09,
+      "bm_0050_nav_ntd": 992593,
+      "bm_0050_return_pct": -0.74,
       "bm_eqw_nav_ntd": 1026766,
       "bm_eqw_return_pct": 2.68
     }
