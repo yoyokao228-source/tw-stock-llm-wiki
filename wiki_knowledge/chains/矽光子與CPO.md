@@ -24,6 +24,21 @@
 
 
 
+
+## 2027-01-01
+
+### 跨市場供應鏈增量動態追蹤 (2027-01-01)
+- **時間戳記 (CST)**：2027-01-01 08:30 (<= 08:30 CST 已驗證)
+- **多空立場標記**：[MIXED]
+- **供應鏈傳導方向**：[[Broadcom]] / [[Marvell]] / [[Coherent]] ──► [[矽光子與CPO]] ──► [[3450_聯鈞]] / [[3163_波若威]]
+- **矛盾資訊標記**：[中度分歧] — 正向成長題材 (1則) 與估值/風險雜音 (1則) 並存。
+- **關鍵跨市場新聞摘要**：
+  - [US] **Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide - 24/7 Wall St.**（24/7 Wall St., `2027-01-01 03:53`）
+  - [US] **AI Data Center Transceiver Costs Rise as Component Supplies Tighten - TOKENPOST**（TOKENPOST, `2027-01-01 03:17`）
+  - [TW] **2027機器人＋邊緣AI產業深度研究：台股下一波成長商機與投資布局 | 陳學進的貼文 - 鉅亨號**（鉅亨號, `2026-12-31 22:37`）
+  - [TW] **經濟部砸2億建驗證實驗室 拚矽光子全球市占2031年衝50% - PChome Online 新聞**（PChome Online 新聞, `2026-12-31 19:58`）
+  - [US] **Alpine Optoelectronics - yespress.io**（yespress.io, `2026-12-31 19:21`）
+
 ## 2026-12-31
 
 ### 跨市場供應鏈增量動態追蹤 (2026-12-31)
