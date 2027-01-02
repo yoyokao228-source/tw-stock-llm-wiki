@@ -25,6 +25,21 @@
 
 
 
+
+## 2027-01-02
+
+### 跨市場供應鏈增量動態追蹤 (2027-01-02)
+- **時間戳記 (CST)**：2027-01-02 08:30 (<= 08:30 CST 已驗證)
+- **多空立場標記**：[BULLISH]
+- **供應鏈傳導方向**：[[Broadcom]] / [[Marvell]] / [[Coherent]] ──► [[矽光子與CPO]] ──► [[3450_聯鈞]] / [[3163_波若威]]
+- **矛盾資訊標記**：[低分歧] — 跨市場產業動態與營收擴張敘事大致同向。
+- **關鍵跨市場新聞摘要**：
+  - [TW] **台灣矽光子瞄準 2031 年全球市占 50%：AI 光通訊商機與供應鏈解析 - vocus.cc**（vocus.cc, `2027-01-01 14:22`）
+  - [US] **Nvidia and 3 AI Infrastructure Stocks for Data Center Growth - Simply Wall St**（Simply Wall St, `2027-01-01 08:13`）
+  - [US] **Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide - 24/7 Wall St.**（24/7 Wall St., `2027-01-01 03:53`）
+  - [US] **AI Data Center Transceiver Costs Rise as Component Supplies Tighten - TOKENPOST**（TOKENPOST, `2027-01-01 03:17`）
+  - [TW] **Lumentum 財報炸裂、供需缺口持續擴大——台股光通訊三劍客，你抓到幾檔？｜豐雲學堂2026 年 12 月 - 永豐金證券**（永豐金證券, `2027-01-01 00:15`）
+
 ## 2027-01-01
 
 ### 跨市場供應鏈增量動態追蹤 (2027-01-01)

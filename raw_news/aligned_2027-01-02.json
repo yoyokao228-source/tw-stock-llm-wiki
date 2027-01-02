@@ -1,0 +1,1353 @@
+{
+  "base_date": "2027-01-02",
+  "cutoff_cst": "2027-01-02 08:30:00 CST",
+  "total_aligned_articles": 94,
+  "sectors": {
+    "先進製程與CoWoS封裝": [
+      {
+        "title": "台積馬力全開 今年全台建廠達10座 - 自由時報",
+        "source": "自由時報",
+        "published_at": "2027-01-02 07:39",
+        "published_at_iso": "2027-01-02T07:39:28+08:00",
+        "summary": "台積馬力全開 今年全台建廠達10座 &nbsp;&nbsp; 自由時報",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mSWpSQVpKUmlTR3ZpQXNOMUZVV0xZbHhuODdhS245NFpXVnZrSXF1aVhvRTY3RWhULUJvc0RhSkk1UmJONmw2ODMzVlZLYncyaWlsRW1HbEE?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "【即時新聞】台積電法說會推演三情境，資本支出若逾850億美元將振奮市場！ - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2027-01-02 06:43",
+        "published_at_iso": "2027-01-02T06:43:06+08:00",
+        "summary": "【即時新聞】台積電法說會推演三情境，資本支出若逾850億美元將振奮市場！ &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkpCaGFrODVESVZyc1RfS0xCNHA4eXdJbmVzcHNHLXZXLVE5a3h5ZFQwYi0yUk9FWVlTUXJnTUtVWXNpT0pPV3pXd1BpZUNvaDNwbWNwTXJJdDRCMFFzV3NkTkY0aGlVRjRObWF1OHNTeThzdWQyb3ZpYzVacG43RXFkb0VnYnhrTmFmdXhUQkg?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "護國神山太強！晶圓代工每多賺10美元營收　台積電估拿下近9美元 - ETtoday財經雲",
+        "source": "ETtoday財經雲",
+        "published_at": "2027-01-02 06:22",
+        "published_at_iso": "2027-01-02T06:22:00+08:00",
+        "summary": "護國神山太強！晶圓代工每多賺10美元營收 台積電估拿下近9美元 &nbsp;&nbsp; ETtoday財經雲",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UNmtlaVM0aTZpZGtIVlRBaTJmZjB0aS1tYTYwajFxb2FINkluWWFfMDAzSExMMnRSQm9CWW9VRUwteFBpeGFVS19McjZTXzAtMlHSAVBBVV95cUxOOTFRaV9tVVM0S2VCTHlsbHhqWFc3Q0pjcHV1T2E0VzlhUVNQRFd1WU9fVkY5SDd0RnozRVpxb1Z3RUhLTGtYTUpxLWw4bXN5Rg?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2027-01-02 03:29",
+        "published_at_iso": "2027-01-02T03:29:19+08:00",
+        "summary": "台積法說會法人推演三情境 台股最佳攻44K、最差恐下探35K &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YWjFaUXJKS3d2TlBYMDlhUWZ3M29qa0x0Vk1EQTVhUEUxaDY0RmdQRXUzMFVnQkNEdzRQcWludTVzdjR4Z29RdTNIWDJ3dl9ocnRhZ2R6ZHJ5d9IBX0FVX3lxTE1VbmUtMjQ5S1doOXRMeDI5Wm01NFpvZE54WF9MQk5ZMEFaaDU0emZRT3UwSFR5T1k2ZHROQWhlNFRNNDF2dFU0Z1k2WEpibTR2RWMtVDJuY1RVejluclNV?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "TSMC CEO Hints Company Could Step In If Intel Cannot Meet Customers’ Advanced Packaging Demand - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2027-01-02 01:38",
+        "published_at_iso": "2027-01-02T01:38:11+08:00",
+        "summary": "TSMC CEO Hints Company Could Step In If Intel Cannot Meet Customers’ Advanced Packaging Demand &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekkwR2pXNTByWk5UVE4xelJiU0RRM29meUg3bHpYeWdsWVo0dXQ0WVpQcktsaXNZQ2RobVJMMDNPbmpxRXg4dHE0TWhIajE2NzdkQUVGa1lNdWd5YVZvYm5WaWduRk1scmF2d296NFhOR09QVkZLOUxFcTExMTZMSXBDV21wUnVnYTM1OTNLMlRhcURMcUwxdWQ1TDNIUENueGRaaVVvOUVhUW14OTBKcmtQNG5ScXB2Z21FTlI4QjlmQU5XbXpEQ214MUNBZHR5QTZMblMxdTVGYWY5QkFWXzFTb3JFUFBzY0RpSDctSVB5Zw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027 - TIKR.com",
+        "source": "TIKR.com",
+        "published_at": "2027-01-01 21:02",
+        "published_at_iso": "2027-01-01T21:02:17+08:00",
+        "summary": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027 &nbsp;&nbsp; TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFpjQTFxdHR6RGNsVnpIUUh0VWtBemNIdUtrem9nVkVaN1Q5TGRPRV9QRXU0OFBsQnBLOXBVc2htTGFNcWVxR1JDMFlHVHB2R2F4R1plUVpsSUg4NmtxRmU3QzNyQTNSdEtlczY5OWpWWGVDT29QTmhHcmc3bFhLcnZKUTBaMUZxOERPWVV6OVJqRlZ5VWJvOWM1bjU2M2I0aVktd2hLcGFVLXJiVlhQZnhaSzBISUxQeUE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Forget ASML? Peking University’s New Electron Lithography Teases 4nm Chips For China At 532 Wafers Per Hour - Wccftech",
+        "source": "Wccftech",
+        "published_at": "2027-01-01 19:34",
+        "published_at_iso": "2027-01-01T19:34:38+08:00",
+        "summary": "Forget ASML? Peking University’s New Electron Lithography Teases 4nm Chips For China At 532 Wafers Per Hour &nbsp;&nbsp; Wccftech",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNGRGVHZKbFltUUI5aE1iTmpYZjBzcllMTE5iVW1taURxWF9ndVNQVnhfa0hUczBHLWFUcXB5cDRueVk4UHNobjQ2YUJobl9pckpmV2VhTHhka05IcFhOT1FkYmZhZ0szSUJnejMwOGJaM3F2NUx4QlVwVUYwN1RpaElyQks4Ti16cm1wb0Rqelh6a3VjUmxSZlN3dURVV2w0SF83WXFudE8tRmJ1czFOODhwcU5pY0VaaFBWa0h4c0IxZ0k5OUHSAcsBQVVfeXFMUHZobTZpNFpRbkxMZU80RHhzQUl4LUpjMk1QX3JGSDNDdmFkc0VVUVoyRVoxanFZaldhUGZ6UWdlZGh0bXBNLUt2ek8xRENwSl9wS0VBZWVaUlREVHA1MU1vZzMyTm5odjM4S2N3WGJ3cDROeS0tTkw2SS1sTmVZdlB6OUNlR2RZdHo1Tl9TRUt0aUpZcGtOMk52Q2VMcXpKT0lTSFh2ZXFuVUhKakQ4ZTFna2FVZTBFQjA4ZVpCVThqZXd3dGZPZWVPVVU?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "日月光(3711)拿下全球首張ML3認證，停機風險能降多少？-林彥廷看盤室 - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2027-01-01 17:22",
+        "published_at_iso": "2027-01-01T17:22:41+08:00",
+        "summary": "日月光(3711)拿下全球首張ML3認證，停機風險能降多少？-林彥廷看盤室 &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb3RiVjNQNm0tdEdNOU1NbG9kZE8yV0prX29NX3lKaXJPMWhucGYxd1RtSUlyY1piWmlqWXlSLXJMZVI4b1owdlQ4aFZqaTFUQUJ1TkhaUjl6SzRiOHpBSmc0NmpJOURfRkpienFDUjl1QUpNYlZTR1ZxMnI2WTZiQWxLcw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電 - 鉅亨網",
+        "source": "鉅亨網",
+        "published_at": "2027-01-01 16:50",
+        "published_at_iso": "2027-01-01T16:50:14+08:00",
+        "summary": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電 &nbsp;&nbsp; 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SNW9vRFlDYXoxWUJYZlc2S05SeGhIekZ2SG50MmVmT05QR1NtaF9RekNJdVYtcXlpdk91U1VFckdpdXVjVVNfTjhEVVo5LTQ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "台積電法說會 1/14 怎麼看？一張筆記表，抓住會前、會中、會後重點 - vocus",
+        "source": "vocus",
+        "published_at": "2027-01-01 16:34",
+        "published_at_iso": "2027-01-01T16:34:18+08:00",
+        "summary": "台積電法說會 1/14 怎麼看？一張筆記表，抓住會前、會中、會後重點 &nbsp;&nbsp; vocus",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80dmM5TW1oRlpqVGtVeEVSY3VucEFfYUJSc2JUdUh6aTR6eEZ3V2ZFNzdIZzR3b1RwTF9XSVpvZWtQSnhHX2hiaUpvaEY5MjBwMUtjM2tYbVpRY0w4QlHSAWNBVV95cUxNZnhiTFJsd2FDRWROb0gwSzlNRVZnb19JN2puUXliaUFxUmhxQlNrUWM1c05QcXlpMVZUVTg4SFlyX2FVQTd2RVBqdVgzVUV0TkctVXVaOGhzdGUwSTFmRlZ3TzQ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026 - Focus Taiwan",
+        "source": "Focus Taiwan",
+        "published_at": "2027-01-01 15:50",
+        "published_at_iso": "2027-01-01T15:50:00+08:00",
+        "summary": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026 &nbsp;&nbsp; Focus Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1udWFBaVJFeVFHNkg1ekQ0c2g2RXdxNTFtQWJ3ZjdfcGpjMjVBYXBrSTUwdWxsTDJFYkU4ZHpub0hONHVSTjZXcnFYZHhlbjM4UVZ5bzNZQQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "《半導體》日月光導入AI嗅覺 強化污染管理 - 富聯網",
+        "source": "富聯網",
+        "published_at": "2027-01-01 15:48",
+        "published_at_iso": "2027-01-01T15:48:00+08:00",
+        "summary": "《半導體》日月光導入AI嗅覺 強化污染管理 &nbsp;&nbsp; 富聯網",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd2dfcHVUMURFMDZmZk5WZlNHMHhDMXUycHpIVHBMNVhwRTIxazBwbDRPX3BnRnd0TGVBd0xsSzdtSWRLZjVoejd4Um4xWEExcVFRNGhBUXk2U1cwUkJDWmN3WWdhNnRVQUVnU25vcXZZS1lZWEdIekwySjRvLWV0TzA0bWg3bEVy?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "《台北股市》神山法說行情到 供應鏈點火 - 富聯網",
+        "source": "富聯網",
+        "published_at": "2027-01-01 15:15",
+        "published_at_iso": "2027-01-01T15:15:00+08:00",
+        "summary": "《台北股市》神山法說行情到 供應鏈點火 &nbsp;&nbsp; 富聯網",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVEVLMnp1V2JCYnNhbEIwdjZWdnk2YkJYTDU1dTZyNnFlN2JvVUJqcWxVZ0U3bkJGQy1NYjlKazdnNDlCUG5zXzM1dTd3Ym9udXgwa3BpNUE2NEVsSnEwTDdPRUFXRGpWUmVIaFBNYW1hTXZ6Vy1teTFmRGJOeVFFT0RFUjNObF9E?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "2330 台積電 - 聚焦台股元月行情、台積電法說會- 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "published_at": "2027-01-01 14:24",
+        "published_at_iso": "2027-01-01T14:24:54+08:00",
+        "summary": "2330 台積電 - 聚焦台股元月行情、台積電法說會- 股市爆料同學會 &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiZnJJLTRMWlJ5QjhuNDFpamxUc2FfdnRMUEFGRks0ZmUzV2d5VEZYYWQ1dzJsN3pPVkJnbmJtX0pEcTZvVGN0NFNvdF9pMWpXanZ1YVVTQjk?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "2027 台股還能買 AI 股嗎？台積電、AI 伺服器與六大供應鏈獲利分析 - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2027-01-01 13:34",
+        "published_at_iso": "2027-01-01T13:34:36+08:00",
+        "summary": "2027 台股還能買 AI 股嗎？台積電、AI 伺服器與六大供應鏈獲利分析 &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IcEFiTmlaZTBhYnhlakIzNjhxcV93ak9hUno1eHpuNWtCYVV5UC1vS0t0UkFqSEdBbXNtcFVBbmtQdjRGU096ZXNCcWducGZuWnl3alFGbmNJZ1M4MmfSAWNBVV95cUxNMWJmTnVURUctaHVuQXZzTnhMWEwyMU9hVktxUjh4MnlFbmFvbjVVQXdieHdJc1R2N1dCcGx2eDNIZVhtWjBXcnZKSUdXWjhwRnk1SnNHYTZwRDRzOVNSS0ZNUzA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "日月光投控(3711) 個股概覽 | 個股 - 股市 - CMoney",
+        "source": "CMoney",
+        "published_at": "2027-01-01 13:27",
+        "published_at_iso": "2027-01-01T13:27:06+08:00",
+        "summary": "日月光投控(3711) 個股概覽 | 個股 - 股市 &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSdEl5ZzRfRlFXd0w4Zks2MmRNX0U5bEVQWEZycWhVLUc4VWRGOU1mX196ODh1Xy1HN2w3aFFxRWR4RjNNa2V2dzJyLTRhRnVMOFZz?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone - Seeking Alpha",
+        "source": "Seeking Alpha",
+        "published_at": "2027-01-01 12:29",
+        "published_at_iso": "2027-01-01T12:29:00+08:00",
+        "summary": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone &nbsp;&nbsp; Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGxDdTV1dmI5QlZDTWVpeFA1QWI1UEdjczZmMXd0cEZGYXZ0VjlfNHJnU2pMdUxsNkdaWWt0UUZVYTBtSzhCT3RGMnFxeHNqSlktdjJka1kzMlhVUXM3eVFfVDl5M0ZIaWFNYWwwdEZJb1plSUk0RlBaZ0g1M2NiMnFqT1EtLUtzdVg0alE3MGZ4ejlzSFFtZjM3cUhaT1FROW1tSFlueUk?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "【27-01-01-台股休市】封關失守三萬九後夜盤再挫，開紅盤先看下檔支撐與元月兩大催化劑 - vocus",
+        "source": "vocus",
+        "published_at": "2027-01-01 10:33",
+        "published_at_iso": "2027-01-01T10:33:45+08:00",
+        "summary": "【27-01-01-台股休市】封關失守三萬九後夜盤再挫，開紅盤先看下檔支撐與元月兩大催化劑 &nbsp;&nbsp; vocus",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEX1VWaGh4MVZYTm10T3NrZWYtdlZrYmlRRVU4UDFkeG1pRUVxUjgxZ0xWQWhhWFA1Ty1sNUJDbFRUODRQQnF4MkowZElranBVQjRTYXM3eEhYRU1LZ0HSAWNBVV95cUxQNm01NUtNazBIY0ZvZ2JPRkdXdEFvRDlST2NSNHVQb21lZkFiRFZiMTVJSDlMXzBkNlRyM05xcFhPSzl4RUNWMlhDZjgyYlU2bWtrNkVJMjF1Nngxa3hIc0xWbDg?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "【即時新聞】台積電最新營收飆63%，外資反手賣超3千張還能追？ - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2027-01-01 10:24",
+        "published_at_iso": "2027-01-01T10:24:54+08:00",
+        "summary": "【即時新聞】台積電最新營收飆63%，外資反手賣超3千張還能追？ &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelMzU2U3U0lMX1VyeUVPZV8xM21pQklkYUpBV3FzbnBPTkdKQVhxUzZpd2ZuOV9FN2xPZGJwaGI3ZkFrVkpNSjlqdUhucTVyaksySUR6NHZXVzR2YWgxcDVfX2pJaHA5b1NpeWJSVWQ2YW41bnlKQndlZmFfZk05UTZiRWhXbDFieEFpbjNRWHM?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "【即時新聞】美伊衝突對美股與油價有什麼影響?台股今日開盤與台積電的走勢分析 - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2027-01-01 10:21",
+        "published_at_iso": "2027-01-01T10:21:56+08:00",
+        "summary": "【即時新聞】美伊衝突對美股與油價有什麼影響?台股今日開盤與台積電的走勢分析 &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeUZKZnpVNVZXUDhqUEc1N1VIT1EyS2NKVEltWTRfMVFkbklEZUFiZWNBbW5abHFuUGtBakJJbGlnNGFuN1kzUW84YkxwVFY1YTRodlhaeXdBTTd5VktKSHhuTnpMVWdmNlExNnAzbHUzRHdLMmtOWUlucnpBeDM0dzR1S0pLNnJLRDJwQlM0dFM?oc=5",
+        "region": "TW"
+      }
+    ],
+    "AI伺服器與散熱": [
+      {
+        "title": "伺服器廠被盯上！自營商12月出貨「這2檔」約2.1萬張 連3月賣超緯創不夠又抽回18.5億元 - FTNN 新聞網",
+        "source": "FTNN 新聞網",
+        "published_at": "2027-01-02 08:00",
+        "published_at_iso": "2027-01-02T08:00:00+08:00",
+        "summary": "伺服器廠被盯上！自營商12月出貨「這2檔」約2.1萬張 連3月賣超緯創不夠又抽回18.5億元 &nbsp;&nbsp; FTNN 新聞網",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ncmxJMEFUNjN0M2FzY3VzX0ZGSTV5YW9BN2k4TW1RN3lHUzFCTUxNb01DSFBLandyZUJ6Vl83QmlXV3VJclZHRF9waw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "台股54K上檔39%！鴻海224.5元全年跌2.6%，2027跟得上大盤嗎？ - vocus",
+        "source": "vocus",
+        "published_at": "2027-01-02 07:35",
+        "published_at_iso": "2027-01-02T07:35:02+08:00",
+        "summary": "台股54K上檔39%！鴻海224.5元全年跌2.6%，2027跟得上大盤嗎？ &nbsp;&nbsp; vocus",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fSk0zcmJBQVZianE2ek1oSEItdENpWGIzOEhVRUNvWlo1LTRtaVJXaldnOGtqblZITjFqNHIzSEp1OVplMm1EUG9IWmpJdHNVdzNsdktoMlhYbXRPY0HSAWNBVV95cUxNMkVSSWhMTjdER1NlNzhzU3FRanNJR0MxeVcwLWx6cXI2bHVhclpEWWx6MXdzTFB0UGpJNm94UlU5RzZQTFdOS183M3dDLWVielRpQTNCSDJKZVFYTnlkcGYwUzA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "InferenceX puts GLM-5.4 running costs at $0.017 per million tokens on GB300 - Superpower Daily",
+        "source": "Superpower Daily",
+        "published_at": "2027-01-02 04:07",
+        "published_at_iso": "2027-01-02T04:07:06+08:00",
+        "summary": "InferenceX puts GLM-5.4 running costs at $0.017 per million tokens on GB300 &nbsp;&nbsp; Superpower Daily",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ3FITU44MlAyUmptTnBZX05OZ2h2UF85MGtoS2pJU1NJRDAwcWJ5MVJuTjF0NXF6cHFpcnRfNzRzeVNoTXowTHlqdHJiaXBmQ0RiNkIwOVJIVUFJR2dab05vLUNQMUREcF80T1lfc19Pck5LNnlRaVRWUU9kTS1nQkdUYWMzYkplWjFfWmJ2WjV6TTVYSklxeGxiQ1BFcGpIT3ljRlVESGZ5bG54?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Prediction: SMCI Stock Could Have Another Breakout Year - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2027-01-02 00:04",
+        "published_at_iso": "2027-01-02T00:04:00+08:00",
+        "summary": "Prediction: SMCI Stock Could Have Another Breakout Year &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUVROQ2pqWldkTUxMQ0xMMHk1QVU4U0M2QlJJVHJ5ZnYzbXJtNWJQOXBTcmtLN3FmQ2VZUnZ5QjVHckRBb2RIMU8wMGRJRU9McHpaekJ0WWRYbm9jZlJQenVveWgwblN5QmdGU3BIMl9tRUFmN2pKUUlubXlDTy1FS0ZyZW9HUmtmQXQ3a2JsTGpMRi04T2FQQzROOFpJc1U?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "鴻海股價224.5元遇夜盤跌509點！1月4日開紅盤守得住220嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2027-01-01 20:20",
+        "published_at_iso": "2027-01-01T20:20:12+08:00",
+        "summary": "鴻海股價224.5元遇夜盤跌509點！1月4日開紅盤守得住220嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FVEpZT05qWnFiNEVLeDhMU1NBb1JJclVXSzNmUjBhdV9KV3ZnN1JxSWlRNFF2NTg4MkE2a0l2dUFJaXkwWkxCbk5YOU1ubEhUeVJMUkZDQjI4WDkzLVHSAWNBVV95cUxNdXVvXy0xYVcyM2tKMlJxY05KWUtlbi1RRlhEQmFmWExvd0NHOU02d2lzRkNYUlBxdzJuYWRFQkhZYTZaaHEwYUFGTDZSYmNQSzNlSDNjS3JIc1daMGZ3d2lnSnM?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "輝達364天帳期深度解析：從賣方霸權到金融化綁定，拆解營運資金壓力、定價權轉折與台廠供應鏈領先指標｜股市話題 - 永豐金證券",
+        "source": "永豐金證券",
+        "published_at": "2027-01-01 19:52",
+        "published_at_iso": "2027-01-01T19:52:36+08:00",
+        "summary": "輝達364天帳期深度解析：從賣方霸權到金融化綁定，拆解營運資金壓力、定價權轉折與台廠供應鏈領先指標｜股市話題 &nbsp;&nbsp; 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMiugVBVV95cUxPSkxiZFBDSTh6ZXMwUmd0MGVoenNrdDh4MVp6SElMNmxCb3lEUWZjeWgtSHQ0aHlSS3B1VWc3WHI5UkF0c0w1SEdqOU05VXJBLW5rNE1aam96a0d0clhSNkNhNngwcWIzX0FxalIzb21xc0tEaURWeEo3N09NSUdFUUZTUmFaMEE2NFJJQnl4UXRkcXZ5SUpweDNGUzdaemlyaVJTakNOWF9JYkxUNkd0dW11Z0o4dXFHV0NNS3pDakgxRFFLLXRLMkFmaVBxTkdQVTdRVWRlbHU1YWtpVTBwQ0QwYWpCMmJnY0Rzd1UzVlZySmRTSW1CYS1vemRiQlN5bl9ZRUwzU05wQ0w3SWNXY0Nna05VLTZVcmVNb0dRNmNHX2dMLVQ5S3RIaWlhUklPb1BxQjR1LXRFOUJ6MXoxNTJmdjdNTHZ2QVAwejhRdnpnSUUzdEM5QS0wODhVZ0FkM3p4YkVJYWRTU2RlWnBNZVU5U2NJakZhMEU1WFN3dXFGZUxDSzFHMXNJc0RNS2VON21Wbi1raEh0ODhoM3drc2ZvZzVmenZBejdNR0tGd0dlUFY2RWF4SHdfU3lSWW1iWjhkN1VpajE5TE1sQjNvMjhFcllXZ3RxWjlEbjh0WFcyRkFtU1lrQWNoZ1VJdUhJbFlpZHdfN0x4NTlPY2ZidmFuMnVMb2xOSFJvUl9SZXlnZHRwc1NvUV82MTdIcWVMX2FZc1lueTFzeW5UZFJGb1ZxMXNyMGE2MTBQWTlzRzRSQkQwLXBEemRXTnBabVFIamFJRmZ5cmZDa3MzaHpDNW5ZdTdmU2g1d2U2TGZqTDZsdy04bTUxTllSQllvWFJIUWFCX2hDcXVHYVBkNlVqRzBsOTVhUFpuS1VUMmVuWVdueXcxYmg2RDlkM2JzVVRrY0w2eXprWjMyUQ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "AI散熱設備浮現超額下單疑慮 CDU客戶喊倍增，工程進度成變數 - 優分析 UAnalyze",
+        "source": "優分析 UAnalyze",
+        "published_at": "2027-01-01 18:53",
+        "published_at_iso": "2027-01-01T18:53:38+08:00",
+        "summary": "AI散熱設備浮現超額下單疑慮 CDU客戶喊倍增，工程進度成變數 &nbsp;&nbsp; 優分析 UAnalyze",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwQnNsdGgzV3RraUtCNDRrYW5tQzh5dVFOQjRXS0MtWndBeF81d3hOSFJwNzlYWjQ4UTY2cWVnWVRPTmZqRndtR2NJSEV4SFZqTm1FSGRB?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "【即時新聞】鴻海受惠AI伺服器需求與雙財報績優，獲法人重砸逾20億元卡位！ - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2027-01-01 18:42",
+        "published_at_iso": "2027-01-01T18:42:10+08:00",
+        "summary": "【即時新聞】鴻海受惠AI伺服器需求與雙財報績優，獲法人重砸逾20億元卡位！ &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3hvMFJleE9WRGY0YjFRck9ZVXhYamkxVm9MT1JxdW1VenFWSl9vd3JzQzNVRTgwT3ZscWdxTzNpVEpBYS0tZjlPT2NuX1YzRHdQYW9TTUtLYVVUUFdYQ1NPX1BlUlQtN1dWWkh1dkIwTUd0TEdqYUh5SEdyRldocU5OMFp1U3pLYksxU29GRWk?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "2027-01-01 財經重點整理：台股漲34%全球第2、開年三大關卡、CES巨頭大車拚 - vocus",
+        "source": "vocus",
+        "published_at": "2027-01-01 17:31",
+        "published_at_iso": "2027-01-01T17:31:27+08:00",
+        "summary": "2027-01-01 財經重點整理：台股漲34%全球第2、開年三大關卡、CES巨頭大車拚 &nbsp;&nbsp; vocus",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVT3Bhc1pPNzNqbFdTbTc1V0VMbW5wd2hCTzR6bF9xZVFRZEFBQXB1MF95cXowSzZ3eHRCeFFDUnhBS2JST1JDN3ZmcWZQOGN0MXZ2ZGQyYUxXVFdpZnhMT1RlNGVSdlBrNUtpT2I0aEU3aE1mN3ppTdIBeEFVX3lxTFBVT3Bhc1pPNzNqbFdTbTc1V0VMbW5wd2hCTzR6bF9xZVFRZEFBQXB1MF95cXowSzZ3eHRCeFFDUnhBS2JST1JDN3ZmcWZQOGN0MXZ2ZGQyYUxXVFdpZnhMT1RlNGVSdlBrNUtpT2I0aEU3aE1mN3ppTQ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "輝達晶片管制法案倒數！眾院 331 比 0 通過、黃仁勳年終信認錯道歉，2027 三道監管期限一次看懂｜股市話題 - 永豐金證券",
+        "source": "永豐金證券",
+        "published_at": "2027-01-01 17:20",
+        "published_at_iso": "2027-01-01T17:20:06+08:00",
+        "summary": "輝達晶片管制法案倒數！眾院 331 比 0 通過、黃仁勳年終信認錯道歉，2027 三道監管期限一次看懂｜股市話題 &nbsp;&nbsp; 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPdWUyMFZCRkk1czRoNkN5N1hHRTZYZTJjc2xCdmNVSnRoS0RQMkVKWU1ScXZEYnpPY25rQV9jT29JNkFzdFFHQS1GX0pQQzhwYk5MOXVjdl9JSDVZZlFPMXcyeHNtSkxyTmZSYko3TEdDSkRjeGY1VGJ6SGxnOGVXbkhoS2xzandEYzJtcFVzVXM3eTRXdGl6UnJudXh0RXFvazhIVXJmU2FJdVJfd3M0M1QzajRLTzZVeDE2UVRfZno3QjJHOENzUGZuNjNiYnRwdzVza3Q3RGY0SUREMWROdDVEQXRwZlBtNGtNeEJhMWpSdlpjTkkxa1BpYi1IWVo5SGNrX0JUbG1PNkt4ZVZHcml2eXR5RXlzR1laS3d1VlhjdDZ3N0Y5S09PNFBwTnE3QUt4bmlMNm90cEw4UnZxQWpoam9QV1lqbzBXV1RpUVRzRnU0czVrRFdac3FCN3prSWpIY0lXM0YyZXE0cWJ2VkwzdGQyeVdMSDAzdmQzQkhPeUw1aGs2czctTno0eVRSN1JfNG4wX0FXbGxZMjB3OG1sZnVLTkppYUNWamhXcnJGRHJaNGlsc2dmVWEwLVFrRnl2SjJ5T2dFY0lndHMwX3dKWG8wdVBma00zajNsT2ZwUk1hOXJaNTRkQTVZV3R1MlVtQlNUSERnTjNod3NTT3kyYlB3SHNQQkV1ekJVdXY4NXV1UzZtM3pUbG0wWDAwNkhocU1Oem9VUWxVSGNuVnN3OE5JZnJ1cDd5eUNZR0NWTmkxZF9tZ1pTRm1uSmY0dEVtLUlWckM5VmV4TmZteXBGdE0tU2M?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海外資2026買超21.6萬張！三大法人買35萬張股價卻跌2.6%，2027補漲嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2027-01-01 12:18",
+        "published_at_iso": "2027-01-01T12:18:32+08:00",
+        "summary": "鴻海外資2026買超21.6萬張！三大法人買35萬張股價卻跌2.6%，2027補漲嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mdDVTRmxzVkdsWUFIYlQzdzVyRGZ3cFVqYlR3YXNNVHJGekRrZzVhZEtKZlMyS3dOOVRzbXlxZ0hXVFIwZHhBRTB1WERlcnZMUTU5NWc5eHVuLWRsUEHSAWNBVV95cUxPQTRhZEt3bGw3ZHBqdVI2WEhvZDdrNW9hZTdHSFAzaHU1OVdjRXBVNlVRZV9SejduXzBsUE04UENvbV9Hc19mR3JNVG15Z0owVWwycnhsNzVCUENXWW5ZR2Y3cWc?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海(2317)營收與AI伺服器還在成長，股價為何不一定同步... - 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "published_at": "2027-01-01 10:57",
+        "published_at_iso": "2027-01-01T10:57:20+08:00",
+        "summary": "鴻海(2317)營收與AI伺服器還在成長，股價為何不一定同步... - 股市爆料同學會 &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TQk53aGo3aEk5WWVaSGFPQmY3YlJUbThWZDhyelRtT2JhNzJpSUxJbTNjOHp0YmYzYzRjb29xUE5reGpDeVg4WVNiSXo3YW5jYTBlSTJkalVWYk1rRDNQc2hfc0NQcjNiMElqTm4tZzZBWUFDNmQyakJBdw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海AI伺服器2027拚Vera Rubin出貨！CPO交換器衝數倍，224.5元能漲嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2027-01-01 10:04",
+        "published_at_iso": "2027-01-01T10:04:57+08:00",
+        "summary": "鴻海AI伺服器2027拚Vera Rubin出貨！CPO交換器衝數倍，224.5元能漲嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52TXZUSy15NmV6bXBWUnM5U3NmSGF4OFYxUWVXc1kxTkt6b0hhRlZnYm9uZmVCOGFZT0dyZHlsZExQeXZIc1J6ckhCUXpRa2VqOEJSYm9FeXdsUXZaNGfSAWNBVV95cUxOazNRUjdydDlfeS1TWkgySFNoNEZKbldaZktuMkd0dWp1eWhqVGpYWUVuSVpNZnMwX2pUSnhsWEl3dDl4cW9lcktvcWRNeUJyNmFuZHpYWnR0QmM3Vk5DWmhDbFU?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海2026全年外資買超21萬張 三大法人同步青睞 - 自由財經",
+        "source": "自由財經",
+        "published_at": "2027-01-01 08:00",
+        "published_at_iso": "2027-01-01T08:00:00+08:00",
+        "summary": "鴻海2026全年外資買超21萬張 三大法人同步青睞 &nbsp;&nbsp; 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UZTh3TTlCak5BdVRNRFE5SUNGUG9RRlUyQ3lDaUVUODB4SFNmSjNCeVhqclpYaGZzcXVlTUhXNU00dVVGZDRHTGVobldVX2NJS3c0V0RUQ2tCQlgxYlpJ0gFkQVVfeXFMT25rNGU0eF9IQUtFRV8zRnVPY29aYTh2OTBUc2w3dUE3UkRaSW5xSGJtR3hOdnBDZ0VIS1ltcU1KallUUHZ3QVQxYmVQR1I3ZzNnTGZESnZaeDFjcFNZX1ZERVpEVw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Dell Is the Best-Performing AI Server Stock in 2026, Can It Continue to Lead in 2027? - TradingKey",
+        "source": "TradingKey",
+        "published_at": "2027-01-01 06:07",
+        "published_at_iso": "2027-01-01T06:07:08+08:00",
+        "summary": "Dell Is the Best-Performing AI Server Stock in 2026, Can It Continue to Lead in 2027? &nbsp;&nbsp; TradingKey",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEJiVURCYVA1SDFGMFJwZjdLY0FPalFDNko3YVBjbHhsZHdpWS1ucVZSNVVSMnllcGpfTkF1NFJQZFp3cjAtZmUwVUxkYVNkU0tMa19TUEthMWN6WWd4amZiN2lKX294WmJmZ1hzb2dpT2VjUE84MGNPZnMxUW5zRjNyZWhkd1NNbDVmR0V2NEpVYWgtYV81U0ZjVTFhaVlwSW1NRmY4di1CNHhwdVE2RDlVVnU?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "鴻海（2317）-10月營收破1.3兆，伺服器月減是會計口徑而非需求｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "published_at": "2027-01-01 04:49",
+        "published_at_iso": "2027-01-01T04:49:51+08:00",
+        "summary": "鴻海（2317）-10月營收破1.3兆，伺服器月減是會計口徑而非需求｜豐雲學堂 2026 年 12 月 &nbsp;&nbsp; 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQNk45WG0tUGw3M1ZiUElEdEc2S3pSd2lnVTYzS1YyZERuS0hwTE5MY0NXMktMWHVEVy1ZUkN0NmlUbFJNYjdIU2pQOEhsTlhQY2ZWeU9lWnNiVXNBTk5BWnFSWVhxbmZRVnBPaUZKMTFoRWJUZjRWM0w4Y01HTXJVdk5QQ1lObFduWkVPRmFGeVRPOFhGYWdyMHdvakZ0WG9CRmpwclVMeEhRVWhzZnppa1dRdng1dFdEcWZXZ3JYQzNtdzFIQjhKazZlMEo0b29sRTY4VktzdFpCMEZ2NmFDZlRlQ3BpaWE2SXBxRENCYVdnU3puNGlVRkVmNWdLOUxUa3VwMXN1RlBCSVl1QnFBS1c1dUhSX19xbjlESE9lT0xmSlRKNGNGQUFTbl9SeVhJRm9kcDFweVlkeF9kSUYwTW12Q3czTmprSTl4ZVh5bWM1RzdmdkJ4eHZWOFlEYzU3RHNhaFpQOUZXQWdtOGk3Wl9ySEVvNk9tRE5Qamd1bWl4ekVON09qTUVR?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "六月AI 供應鏈營收總體檢，信驊為典範、南亞科續發、南電優於預期，多頭氣勢不減｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "published_at": "2027-01-01 04:42",
+        "published_at_iso": "2027-01-01T04:42:00+08:00",
+        "summary": "六月AI 供應鏈營收總體檢，信驊為典範、南亞科續發、南電優於預期，多頭氣勢不減｜豐雲學堂2026 年 12 月 &nbsp;&nbsp; 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxObnVkRklJNjRuVVYyLUIzcllOR2EyV3hza3plMlNwUHBSODNDUWVfYk1vVUxyaTdGWXRudTRtUmM4ZHhWVWtUaUNvSUNld1c5ZUxXV3BtLTd0M0dtNV9CdktzemxjM21hbDE4eDc2TmM3MWZjaU9WY29DeG9GQmtfaUQzXzg5eVRobDZtYnJacUc3NXVmejYwOHFRQkVoWGlDV2I2TC1aZGdONVp4cmlNcW5la1l2Rm5DWkVHUWg3RE1ueWdpcVdiQkdiTXRoSFQ1WGI0X0JDeXV2bUtVU3pwcFZaZmdTVWt5YnB1VUlDcm4wR0FrdXdWWDhETWRMeDRkQVBBMl9xemZoeklUYmctM3daV0ZKdUdqVk55Z2J6QlZYZDhmVk1sM3U1NDE0MFFEc1owcE5kUnVVLWVsOWR1QngwNWcxR3dlQkpzV3ljUFRRYU9fcVJfYnlkQXJJXzBsZGpHVUpWUWVDS3ZncTlyWWRadF9xaGJ6WHpWdEk0NnRlOUxKSzl5Z2tFM043cno5ODgxREwwb0lmNThfTmpkczA4YnlRckdSYnZxVXNHcWVKLWU4Q3RuNmJmNFZpUDBzeW5DQlNETHJrMmh4WE03cHI1eTlhZTNUNGVXZ19NRmFqOEtpdVlQN1QyS24wME9rQ2NhZkZQdnh4UHVKWXJHM2EyWE9vUQ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "馬斯克衝高階算力 宣布已部署120萬顆Blackwell晶片 台鏈嗨 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2027-01-01 03:38",
+        "published_at_iso": "2027-01-01T03:38:31+08:00",
+        "summary": "馬斯克衝高階算力 宣布已部署120萬顆Blackwell晶片 台鏈嗨 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TLV8tZENGcy1DSkNlXzk2UkdOc2h5YTJ4MlVqX05kbDhrbW14MTdnUEVYZksybEdsYWQ4enRSbUhCekNHLWplRTZ4NnhJREFDUVU1T1pKaTZsbEV5TExJ0gFfQVVfeXFMTlMtXy1kQ0ZzLUNKQ2VfOTZSR05zaHlhMngyVWpfTmRsOGttbXgxN2dQRVhmSzJsR2xhZDh6dFJtSEJ6Q0ctamVFNng2eElEQUNRVTVPWkppNmxsRXlMTEk?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "馬斯克衝高階算力 台鏈嗨 - UDN",
+        "source": "UDN",
+        "published_at": "2027-01-01 03:37",
+        "published_at_iso": "2027-01-01T03:37:54+08:00",
+        "summary": "馬斯克衝高階算力 台鏈嗨 &nbsp;&nbsp; UDN",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oUnlfRUdsRUtnQmN2SnFfVDY3Y0RiWm1LcGh2Y1QtRVBsd09iQy1vaXpiRW1TYy1TbTlWME1FQ1hQRVoySk5sMFZIUEc5Q1dVdDdOZmdB0gFWQVVfeXFMT2hSeV9FR2xFS2dCY3ZKcV9UNjdjRGJabUtwaHZjVC1FUGx3T2JDLW9pemJFbVNjLVNtOVYwTUVDWFBFWjJKTmwwVkhQRzlDV1V0N05mZ0E?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "股市震盪下的三顆明珠：弘塑、中砂、奇鋐_先進封裝與AI散熱的確定性成長股｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "published_at": "2027-01-01 02:00",
+        "published_at_iso": "2027-01-01T02:00:20+08:00",
+        "summary": "股市震盪下的三顆明珠：弘塑、中砂、奇鋐_先進封裝與AI散熱的確定性成長股｜豐雲學堂2026 年 12 月 &nbsp;&nbsp; 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxPVVZXVlJwZERpcHlqeUh0R0xoZk5hSzJqM1ZPUzdiT05DeGhPSUx0MU05dVZaRHh4WEx6UWotMVlYemVYN0w4akJLSUo3WGdzSk9JY21ZUjQ4aWExeVFMOFpSRnVmZWZDd1BEQ1JmTlMxYlJUdzQyZG1Qcm5LbjRGQW9tSjh4aGpta1lxdGJLcC12YnBmbmF1eG1iV3pIdUctQmVSTG9pbjVfX3BvNmdnOUhoUWV2TUQ1bHJrYVhRdTlpTlFxNGsxWGE0RDlSU0toZ3RIUy1hX283azBxc2FBUEU4QTNUV0haSTJQcHZrc1daQllrZ2hTUWNMLTVXQV91Mjh2VWNkNTBCbWNVdVlYanZxYTRNME94OWNpUk9pY3k2VnpaZ01CVFlkMjA2Rk0ySl9LVVZqd0ZHa3lHY0k0RF9Bb1R5VGRUZjFBeWpTNm5UOVV4Q2NjeHdaVEJJVE44Tkp1UE11SXJDX2FvcENhODAtaXpiUlN4bm1ycmdMT3RrLTZUbW5hSDVjRGlZaVZaUXlGUjdtN1BoZlMzTnJybnhLMk5YZm1pZVRYTkRMVGV2N1dWeWVnV0xHWnZOMUV0dnoyMDFES2J3eFZmWWZ2Sm0weFZXYzB6UjVxWWl6V01UdGw4TDNiVUxpQzE?oc=5",
+        "region": "TW"
+      }
+    ],
+    "矽光子與CPO": [
+      {
+        "title": "台灣矽光子瞄準 2031 年全球市占 50%：AI 光通訊商機與供應鏈解析 - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2027-01-01 14:22",
+        "published_at_iso": "2027-01-01T14:22:10+08:00",
+        "summary": "台灣矽光子瞄準 2031 年全球市占 50%：AI 光通訊商機與供應鏈解析 &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ca1RJVUN4UzlXbkYzOC1SSXVqNkJXRkloTkZKYVJUSWgyNnlrR2IwVnFZQzBCQlpESXUzSWwtX0dxZEFEeHlvY0kwVWFpUXdJWktqbmltdXZEb0Q4ZmfSAWNBVV95cUxPc2lZWl8xd0ZYWHR4M2FZb01JWWlXcEZ1bXVxanJ2TE9WeDZrdlB4b3haR1Jvb0c5Rk9jaVNhOXBqV0pCbW1USzBlaUhiWkRGRkxLR1R6RzFrTUVlcHp5SDczaWs?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Nvidia and 3 AI Infrastructure Stocks for Data Center Growth - Simply Wall St",
+        "source": "Simply Wall St",
+        "published_at": "2027-01-01 08:13",
+        "published_at_iso": "2027-01-01T08:13:42+08:00",
+        "summary": "Nvidia and 3 AI Infrastructure Stocks for Data Center Growth &nbsp;&nbsp; Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQjF0UU5KRGY4VTlQclk3RnJKNHp2THVLdjZoS2hzT2RsWWIzVnNWVTItVGh5WEdaOGs4ZlQtalJWUmRQWFd6MTQ2M2hVOE5QTGhkRF9ZLU96WVh3QklEMWdHTHBES0QtUGlMUWFWc1A1SlJUR2d2Q1RhREdLRHNNYTc4Q21laFhiakR0NldSZFFhZlhZZ0xMbk5EcjNOUXFoR0pnMWpnSXhBWGd5RGlIYnVsQ1RYNUVHNFp1aFNWZmNVUXc4YU9sd25wajlPYlg0ZHRidlo5dVRSSXPSAeABQVVfeXFMTzd5TXdnUzFlNUF0VjUzc2xrSmtTYWx6cElvODN5QkJWcl9sbHhPZTJ5MmRrYzhMNGdfc1NDYXhYSUIwMXVweXV0TDF6aGxPVkd6ZVI1dWJhcUJHQ21nZWJwZFFDUnIyQXZFdFlrclN4WU5MNnNfbTh5anFRTEVxRkhkbElnQ1hqRlhkOURRMXBfcUJiVHI5Nkw1aTA3bTJfT3BoUER1YzF4UHNKa1JfbzBaUzlwempzWm5JVUxaVEpQQzFiQl8wcFF0aXJQd0Z3V1Jsc2dyLVotekZGODVaVWE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2027-01-01 03:53",
+        "published_at_iso": "2027-01-01T03:53:00+08:00",
+        "summary": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONkFCclFPcklKRDc5WVdmcDVLaGVzamdEcGNxdXc1a3VNanViTmY5UzF2d2lPdWdScW45X21iUzRQM0s2RE5RTW1KYjQ2UHJET0RsbHpsUU5QNVkwZlVnNndkYlVXR213WXVUY3IxUW5xWkNCbE81WFhMcEFvVkFDMmQzeXFBcGYtSzk1NlpDLUFiVEtFSnVBMjVCcGFmNkFoS2l5TDFfWm8tMnpMWVMzZ1duQ0hPMDRVZGtkcHB1UVZMNWFVS0dKOVdiMVJDcktVWHRiOTUyTTNqMHU2b21pd2dZd052RVB2OVZtQVc0WEpUMTI5R1dyY1dzN0JVY1k?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "AI Data Center Transceiver Costs Rise as Component Supplies Tighten - TOKENPOST",
+        "source": "TOKENPOST",
+        "published_at": "2027-01-01 03:17",
+        "published_at_iso": "2027-01-01T03:17:00+08:00",
+        "summary": "AI Data Center Transceiver Costs Rise as Component Supplies Tighten &nbsp;&nbsp; TOKENPOST",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CNU04eUNuZ1lyYXFhNWhCVFYzSGVwb0xDM0w5YV9UOUlkS0dNYXlZUTNVbGlmM2Fpajk2QTZEcGRYeXY1dVdtdm1XSGhtMnpoRW43QnBtNU0zaTQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Lumentum 財報炸裂、供需缺口持續擴大——台股光通訊三劍客，你抓到幾檔？｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "published_at": "2027-01-01 00:15",
+        "published_at_iso": "2027-01-01T00:15:12+08:00",
+        "summary": "Lumentum 財報炸裂、供需缺口持續擴大——台股光通訊三劍客，你抓到幾檔？｜豐雲學堂2026 年 12 月 &nbsp;&nbsp; 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNVGtEYWk5ZWYxX2dNdzVnT1dmNjllZ3M4V1ppNUVtWUp6WGhBcjlXWm9mU1pmUDByU3BCSS1wQkxlLVBoQTNxZ0RYOTR1N0NHRDEzUEptN3lvZnFRdnVDeWlpQ2NuMEdkUHpoWFlidlBoTV9LYXRBSUxCUjdIOTdkVWRXS1d6WEdCbGtOd0Fkdm1FXzVGU0hNckVCb1dTZ2ZEV3BkNHhwUHFEUk02MFRLMl9zSXlRQjJ4WkhWTm5KWUZiMTIyUTVsMHNzMkV4M0gwQjJoY3BBYzRSeHpCbW9FQ0ZXZk5pWlg3OUVyQ0tVWVg1elp5WU9qdnNoSVBnaG9ReVFPTlYtNjRTTURjdFdjSlhRblFzLW1BVHFzeXBxZFJNNm1xWlhtUVZUS3NtcXBsRFdxMVo2aXB2X1NmUWlybVBkWnVOMzdVSnJrLVUtVnFISDRCNGVyeld4eWplQ25xcWczY3hPOEJyRTJuTFhpUm1Fa21XbU11bzFRN1piOU8xT2szWnB6RERoZmp1dTVmd3FnTnpxRTZTbDhtckpodERhbUp3V0ZJLVJGUElveEdFRW11VS12b1IyRC1RRnJ3UTB4LWNYcjdQQVJVdGp6Mw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "2027機器人＋邊緣AI產業深度研究：台股下一波成長商機與投資布局 | 陳學進的貼文 - 鉅亨號",
+        "source": "鉅亨號",
+        "published_at": "2026-12-31 22:37",
+        "published_at_iso": "2026-12-31T22:37:47+08:00",
+        "summary": "2027機器人＋邊緣AI產業深度研究：台股下一波成長商機與投資布局 | 陳學進的貼文 &nbsp;&nbsp; 鉅亨號",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTMU5CVEgxV0pCdVdyZzdlTktyU2szWFVGTmdlZHdjTDB1TTJaal9PNG1vV1oyci12bmsxd0JZb0NWTW1GNTNxTQ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Lumentum's Component Business Accelerates: Can It Beat AAOI and FN? - TradingView",
+        "source": "TradingView",
+        "published_at": "2026-12-31 22:04",
+        "published_at_iso": "2026-12-31T22:04:00+08:00",
+        "summary": "Lumentum's Component Business Accelerates: Can It Beat AAOI and FN? &nbsp;&nbsp; TradingView",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR0lFUFBBbHFDZ0V1V2h2QmhHY2RweXdhdVRSbk1meDUzYnd4OWlpbzlRaUh2RUd1RFk5YWx4bDMzVDQyNkZKeDRtWnlQS0hBclNuS1Z1bWRJeW1WVXo3d0lZeXpsbElBWUI1Wk56SjQ1ci1oZ2Z3YVlUZVFVc1BfYXVPYS1lUDlJVHdfMjZPZ0dTZ2VjM05zaXYzQUZjNkpyODNxblNUT0lzcFBwOVlTeTVXQmhBM1VraTYyQlFB?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "經濟部砸2億建驗證實驗室 拚矽光子全球市占2031年衝50% - PChome Online 新聞",
+        "source": "PChome Online 新聞",
+        "published_at": "2026-12-31 19:58",
+        "published_at_iso": "2026-12-31T19:58:24+08:00",
+        "summary": "經濟部砸2億建驗證實驗室 拚矽光子全球市占2031年衝50% &nbsp;&nbsp; PChome Online 新聞",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUUpfT0dhRDhNWllxQUpLdkVTSV9xR0lqcnYyZk1WczdjR0kzM0VhRWRzS0J4MTJMbEZ4aGI5WUFKY1oyTE9tRjFOamRhanhzRjVxVFhab1JFTUJJTW5rN2lBT1U4ZVhicE5nb0Q3TmJqdk4tVmNtbU9ZUG9xTFM3UERTWXhfM3JkUHlOMQ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "SiTime: An AI Trade Investment Opportunity - Seeking Alpha",
+        "source": "Seeking Alpha",
+        "published_at": "2026-12-31 17:00",
+        "published_at_iso": "2026-12-31T17:00:00+08:00",
+        "summary": "SiTime: An AI Trade Investment Opportunity &nbsp;&nbsp; Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaEFQRndHb0VOb2lqTFFWQ3FjeDA1eVZkZzRDbFUxS293QUVEUVZISlhHV0dSVmZmd0ZPWjNKWGtSOHozdjFSZGkzc1BRbFEzbzZqb2Y2VXV1VnFvZWxtNk9Ya29zR1ZwYURlcXhRTzdGclhOZW5YNVdmTHVPMTEzNGktdlEtVVZwTlE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "台股強彈逾千點神隊友！矽光子國家隊發威 穩懋等6檔亮燈、惠特衝百元 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-31 16:00",
+        "published_at_iso": "2026-12-31T16:00:00+08:00",
+        "summary": "台股強彈逾千點神隊友！矽光子國家隊發威 穩懋等6檔亮燈、惠特衝百元 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QazZzTlJ0dDBodVNNVkdpWTN3TThGVUNSeE83NGRXdHlrbDllWlBoUlFXUnBVM2xnTTZOeUNHUUlnN0xGMEY4MlRlbGpvaFpnUnZZaTdCYmtuUdIBX0FVX3lxTE5fOUc1UVQ2X2pET2VLNmtjWDVQOGpGWWJxMnpLLUNlODZqSWRzWVBNZkhHc011NEE5blVRSnd2SWxmVmpkcl9VU1QwN0hhLXJLbjAycTRQM3lyUml0aEY4?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "大陸光通訊模組漲價 上漲10％至30％ 華星光、眾達等營運可望熱轉 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2026-12-31 16:00",
+        "published_at_iso": "2026-12-31T16:00:00+08:00",
+        "summary": "大陸光通訊模組漲價 上漲10％至30％ 華星光、眾達等營運可望熱轉 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PQkVRa0EzQ0htYVdHd2p4Qkw5RjBUMkliOE1jMkxrMmd6ZXBTS0JFdTdZYXFYWTNmazQ2U1NQTVBHV0ozWUZ5ZFJIUENDZGNkQjdsd0ZfVUVIUdIBX0FVX3lxTE9NVXRJdW5EckZYNWpnNnNDdlFXbG9XZzlEektQZTFQOVlhRDN5QVo3bzFiZDR4bUpFRFNCdlBGY3lKSHd5VkNJdUtFUE1UUXNHWHpUWlhGbkdya3gwZG9v?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Supply shortages drive up costs of 1.6T optical transceivers for AI networks - Communications Today",
+        "source": "Communications Today",
+        "published_at": "2026-12-31 15:32",
+        "published_at_iso": "2026-12-31T15:32:29+08:00",
+        "summary": "Supply shortages drive up costs of 1.6T optical transceivers for AI networks &nbsp;&nbsp; Communications Today",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWTBzVVItMjlONlFtc1hLOHBEaGRIXzJub0ZlOTNWQ3lobUxIRWdRQ1VCWXJXWkZRWHhoOGZCZi1mNmoyTmladFV4VWtaeWtzVWNkd2x0aDZHMVF6ZkJpdE5lVnRQVVBwRE9ZNVcwMm5WR0FOa3lzZVR3Yk14YlhJS1VsME9HZHhCMnk1OUNTZENkYmhfV3Q2UUxoNmdjS3NpNlVGTXJpUlZyMDRNYWpWa0lSSGtWdw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "〈焦點股〉中國光通訊模組2027報價喊漲！ 波若威、東典聯袂飆漲逾8% - Yahoo 財經",
+        "source": "Yahoo 財經",
+        "published_at": "2026-12-31 14:11",
+        "published_at_iso": "2026-12-31T14:11:17+08:00",
+        "summary": "〈焦點股〉中國光通訊模組2027報價喊漲！ 波若威、東典聯袂飆漲逾8% &nbsp;&nbsp; Yahoo 財經",
+        "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQVTBVNkZtS1pBMmw3WnRULV9qcFgyT1dsbnlzeF82dzVXZF9JZFNHUXpTVDU4OVpBSjhQOWR0MzZ0Rjl0QkFTOWFOaGVpMmhtVXdrd3VqcHFZaEZmRE5ENVlkSW1sM1lmNHNpMDB0aC1sMGJPZDA4bjRLMkVPTi15b1gzcjFvRDNERUNrZzgyR0c5eGRjd2FmN1RzRFdFc3RpNDV0bDkzUVVuRUVqN1B3NzV1dkpDdzRhNjBGU2ZtNC1TZ3pJQWVBV0RrZTd3b0xmbVRVcV9oRmxDR0F5S3RsSllUZU5nTnA1Ym92Q2tGdXUyUW15Tld0YVFKbHhDWnJTSmpIc0MzOFZGSUsxRHgwNTQyc2ozRWxzNWQ0b2lqSDJfVmViMk1BSERXSHVYelVQZzVYU2VBRGhpYV9MLUVtNURVM0tZdGd5bjhHR0pacWtoV1pDOGZQQWRwZFVJenR4aVpwMUE4THJ4WDlBeGNDeGkyOGlGTGxSWVJ4bFlEejBoMUNxejlYTA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Lambda CPO Switching Reports Lower Latency - remio",
+        "source": "remio",
+        "published_at": "2026-12-31 13:54",
+        "published_at_iso": "2026-12-31T13:54:24+08:00",
+        "summary": "Lambda CPO Switching Reports Lower Latency &nbsp;&nbsp; remio",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVdkoyQWdWZFVhQjRrYzlFOS1fVjhuM0JHWG5kZlJ1alZ3U0U5a2dHdUE4VmNzRHRHZjk1QmJNcUJZSmktNWhVckF6dnlmcDlUTEU2dW9ZWlhpemo1TnRtZXRXMXR5SmZ2MEd6bm1RcVJfWHRway1qeUhvYS0?oc=5",
+        "region": "US"
+      }
+    ],
+    "邊緣AI與機器人": [
+      {
+        "title": "Humanoid robots could power Korea's next industrial leap - 동아일보",
+        "source": "동아일보",
+        "published_at": "2027-01-02 07:04",
+        "published_at_iso": "2027-01-02T07:04:47+08:00",
+        "summary": "Humanoid robots could power Korea's next industrial leap &nbsp;&nbsp; 동아일보",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uVC11dERYd3c2cUlabmZYRzlua0c0THhndDVqZnBQRmlicFVhMFRPUmUyeUJ5SC1jWHdLd1Y0c0gyYnhSSUtCMjlGbDRRQW0xVGUzMVlGNEg4MHl5Sk1XWHY1OTBQQQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Optimus Takes Action About Every 55 Milliseconds, Musk Says - Drive Tesla Canada",
+        "source": "Drive Tesla Canada",
+        "published_at": "2027-01-02 06:38",
+        "published_at_iso": "2027-01-02T06:38:31+08:00",
+        "summary": "Tesla Optimus Takes Action About Every 55 Milliseconds, Musk Says &nbsp;&nbsp; Drive Tesla Canada",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85STdZTkRTa2JzcGtCc3IxNWJZN3RTbFpnMktWMDFRQVMyRURoZGJRMjZua1VDQ2VkdGVLOXRhNTdycnBkTmd4cXE1RXVNeXJlNHFyeHRybXJjSjVNaGxNUGFQS2VUQk9IVFppSkpFUQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "China tightens control over advanced robotics exports - Ticker News",
+        "source": "Ticker News",
+        "published_at": "2027-01-02 06:18",
+        "published_at_iso": "2027-01-02T06:18:23+08:00",
+        "summary": "China tightens control over advanced robotics exports &nbsp;&nbsp; Ticker News",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN05McFBGZWJETEM2SFZHRmhGQU4tcGRrdnpyOHk3SmdfT1VfTjZkM2hJc0RRUkd1NUVxb0VwQkZaaUtxNkNZaHNjazF3MF9EUHQ3RXhuWUwtVWp4X0Z4a2RRcXExNnFsbC1JTnEzVWw1dFMyU3oxaVN3T3ZSeXB2N0hR?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Physical AI in 2027: Bringing Artificial Intelligence into the Real World - RT Insights",
+        "source": "RT Insights",
+        "published_at": "2027-01-02 05:22",
+        "published_at_iso": "2027-01-02T05:22:31+08:00",
+        "summary": "Physical AI in 2027: Bringing Artificial Intelligence into the Real World &nbsp;&nbsp; RT Insights",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUtGN2FzN1J6OTZMMWxVXzBLRDJMaVAtVXFxaDNjbHBXT0lReWsyVmxwdkI2dHRJcHN1emU5VVJwdmExZElJLWtDZjlUNC1HU2RMLVRaWHB2UzNwN3lDNkxua2R2MHA3aG1NRHBEMmRhdEdSNTJJU045czlBOFotTVJVWlY2N3NyaXRiVTQ1enhhbnNsNlBicUI4TDFaakNQbzBHWWpLVm4xeFpkT0pwdU1ZQ2Z0cG1Va0FRM3lTcl9fdw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "China's AI and robotics boom faces profitability and adoption challenges - Chosunbiz",
+        "source": "Chosunbiz",
+        "published_at": "2027-01-02 05:00",
+        "published_at_iso": "2027-01-02T05:00:00+08:00",
+        "summary": "China's AI and robotics boom faces profitability and adoption challenges &nbsp;&nbsp; Chosunbiz",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVnppX2VuZ0tCcjNLY1cyNFlpQlVxWjNEaVplNlpueEt2U1czLVdrMTZCcFNiWV9RU0Jfck81R2hwQkxoTUxwYjd1ajRFVGF6WUJqdXZ5RHNQV29VTGpHbUE3bldFWGZkZGFadkFOQzhCOEhSOW5uak1aVFBmMVVrZGp5N3JfYXFu0gGcAUFVX3lxTE50cFVEUXI4UXN2RUdub3loQkVMWm9DSjU3TWJ3TnpiekVVU3ZiZHhhNU5VWUlTZm0yYXJIOGlHUTBRRDY0Z0Z2OF9PMHBHQWVYZUwxVEpITUxwT01ZZG84OWVrM0diNS1TTFhnQjhnYzJHSFFaV0MzTWFaT04zTHN5aGdMbWVoaTBZLU5nS0hQMzBJbnlGdzM4WnJReQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Polytechnic open houses 2027: Highlights to look out for - The Straits Times",
+        "source": "The Straits Times",
+        "published_at": "2027-01-02 05:00",
+        "published_at_iso": "2027-01-02T05:00:00+08:00",
+        "summary": "Polytechnic open houses 2027: Highlights to look out for &nbsp;&nbsp; The Straits Times",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbWdmTGNiNHJZUXdiejhNR09sN3Nia19sa0QzMnZvRFJyZFdQNklnUUlYWjl4a25pV1FBS0FDcU13RTlPSlFweXFrQ2ZfUmZhYlQta25ha1lVYUgtN3lEcTQxWWY5US01UkZmNG1KMEcwVmZ1c2M5TWNZVFAxaEd4bUcyQ3pwZDJ2S2QzZjBGdWNNajV2aU9aWFV3?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Optimus Gen 3 Plays Soccer With No One Steering, but Nobody Can Buy One Yet - The Gadgeteer",
+        "source": "The Gadgeteer",
+        "published_at": "2027-01-02 01:31",
+        "published_at_iso": "2027-01-02T01:31:56+08:00",
+        "summary": "Tesla Optimus Gen 3 Plays Soccer With No One Steering, but Nobody Can Buy One Yet &nbsp;&nbsp; The Gadgeteer",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcXhXQ0R0WFUzZ0VTUG5ENlJQeVFQVlBzNmdJVFA4MWo5aUNhMHpYOGw0dEJuanlCUDAxYzF6TXByOGMwZ3FFRjJydTYyWkhwcWNzbnVKbC1LSEFERU5rUjhqeU9DcUhKXzNTMlpHcFZhXzc2M1VuWlhnOWpRVzlNNGhza0Vjcms?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Musk Rules Out Large AI Models for Robot Control, Reveals Optimus Speed - eletric-vehicles.com",
+        "source": "eletric-vehicles.com",
+        "published_at": "2027-01-02 01:21",
+        "published_at_iso": "2027-01-02T01:21:07+08:00",
+        "summary": "Musk Rules Out Large AI Models for Robot Control, Reveals Optimus Speed &nbsp;&nbsp; eletric-vehicles.com",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSWkwMTN2QUFTd3FDS09POE1FQjNRdjJleV9xd2FPWXVPZGJOVURtbk1XTGJfSkV4T2g4MW5fdXVITVZ4UGpDbFJ5UXIzOEFfTzlvd2xUS1J6RmJoRjliZEVQWWZuWDRaeXBvWkhNaUE0eDd5VWNXTGNSNGxTdC1yQTZQRDdfbDE4MkU0Sng2eERVMUxnN2VGQ3VHcmp1Xzh2RkdiUg?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Top 10 Technology Trends in 2027: Innovations That Will Shape the Future - Technology For You",
+        "source": "Technology For You",
+        "published_at": "2027-01-02 01:15",
+        "published_at_iso": "2027-01-02T01:15:49+08:00",
+        "summary": "Top 10 Technology Trends in 2027: Innovations That Will Shape the Future &nbsp;&nbsp; Technology For You",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1JPcmpxa0ozSWswRjZCNVN1ZmUxc1hzdWxkQXJBS3Rmd0Z0R1ZiOVpvenZrdk5ERWZ6TDg2N0lqeEROQlFKdXlfaEp1SmtfczRLaGNpbXhMQTdLSzNhb2NPSWFoRjdQWk9PS1VkcGVFbmM3QkhDLTUtVk5MdlEzNWZsR3hYa2o5UkpXMDlGU3VFZmFzV3RYc0EwdnZhWnk4ODVNa0ljZXg?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla is teaching its Optimus robots how to play soccer - Mashable",
+        "source": "Mashable",
+        "published_at": "2027-01-02 01:01",
+        "published_at_iso": "2027-01-02T01:01:36+08:00",
+        "summary": "Tesla is teaching its Optimus robots how to play soccer &nbsp;&nbsp; Mashable",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lVE85WFFwYlk3Y05FZVUxWndZejZDSy1vQnNJejVrcHEtTURiTndSRkd6T2FXcXNVV09fQkgzWXQ4VnFCU2pDX0kxb2paeENtSDJGRXBxclFTenE3eVhfMTVIQURjWkVJWVlzVjVWbmhBVklmN2JDcXI5cw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "AI, Fed And 5% Treasury Yield: Three Risks Putting Nasdaq, Dow Futures On Edge Ahead Of Wednesday’s Rate Decision - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2027-01-02 00:46",
+        "published_at_iso": "2027-01-02T00:46:07+08:00",
+        "summary": "AI, Fed And 5% Treasury Yield: Three Risks Putting Nasdaq, Dow Futures On Edge Ahead Of Wednesday’s Rate Decision &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdXU4d05DbW0takxQVlBJNkVjRHRHYk04MlNRUnBNbm1CVnRVZlFNU2lLb0NFblp5SUFSbzhIT3FXOHJOQTNUVGhnbnc3MHhPUkgwQ3g3aTBnYm9wcjF4VU9pbkhlamxBQlRCdWxqR2MyOXNmdGNVTjJhT0VwY1FRUlRJZ3M3Tl9ZZzloOVpKMWJBT2piWHc5MHF4eWRxUDFVdzZvN25hWnRyeFFJdE9EdFBkd3dfWEtlZmZSSmRYMVczQUcwdWVHamVRMklONExKOTU2V0hwVkVnYzFhdlpsVDJXck1CYUxkQWVXcmhhTzEyTG13eGpRbjhKdw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Optimus Gen 3: No-Teleop Claim vs 182x Earnings - shattered.io",
+        "source": "shattered.io",
+        "published_at": "2027-01-02 00:20",
+        "published_at_iso": "2027-01-02T00:20:54+08:00",
+        "summary": "Tesla Optimus Gen 3: No-Teleop Claim vs 182x Earnings &nbsp;&nbsp; shattered.io",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWExYWNGUUtUamhhQVFYYmEteVdPalhuVV84VVEtUUFHYU9JeHZJU1FuMVNFVWU5c2RWNGdzWFpWaWpFSDU0endaYzhjcUZDUjktMU1DVTJOWkN2cHozVGNLcE1aUWtHdEc2Sl9KMmhaV0tQVXdzR2NwbjBaeG5raUxxSk5fOXlwNDdBN1dJVnAxNlZjV1E?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Dropped a Two-Minute “Optimus Gen 3” Video Showing Robots Playing Soccer, Carrying a Couch, and Picking Up an Apple - Yahoo Tech",
+        "source": "Yahoo Tech",
+        "published_at": "2027-01-02 00:16",
+        "published_at_iso": "2027-01-02T00:16:12+08:00",
+        "summary": "Tesla Dropped a Two-Minute “Optimus Gen 3” Video Showing Robots Playing Soccer, Carrying a Couch, and Picking Up an Apple &nbsp;&nbsp; Yahoo Tech",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGdFSnE0bjkzeU1GYWdfM2YwWml1ZXVqZTAyWVNjQUxHdTVGNnVZYWw4dVUxcUx4Y1RPZHR5aG9zcFI3M0dXYjBFRGVWXzc0Y3ptTDFlMzhRN2M0bW9fUVctd2pZN2RfYm1XeVZ6ZXhlbWNVMDBIQ3VNNFp5MHdCNXZ1SkZETnZ3c3JhSEVVbWN3X1V1?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Latest Trending News - The Sun Malaysia",
+        "source": "The Sun Malaysia",
+        "published_at": "2027-01-01 23:44",
+        "published_at_iso": "2027-01-01T23:44:23+08:00",
+        "summary": "Latest Trending News &nbsp;&nbsp; The Sun Malaysia",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4xSVhrVGNlQmNzTEI5YUt3cHJfN2Q3VDBQR252TUhvbVhGZGZlbnNfYXZ0MDE1d1JSVXQySXBNQzJOQ2xXR2d4TFlIWmhiT3gzdTQ4WTZXdEdkUjNyalRQanlUN2hwTy03RGRPYUZacmdOTUJiaGw0QVkzWHc?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Elon Musk Promised Grok Can Make a Full-Length AI Version of 'The Odyssey' Before 2027: Only 7 Minutes Arrived - www.techtimes.co.uk",
+        "source": "www.techtimes.co.uk",
+        "published_at": "2027-01-01 22:45",
+        "published_at_iso": "2027-01-01T22:45:57+08:00",
+        "summary": "Elon Musk Promised Grok Can Make a Full-Length AI Version of 'The Odyssey' Before 2027: Only 7 Minutes Arrived &nbsp;&nbsp; www.techtimes.co.uk",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUEsyLTEtVGltRHRsNGtzOUFtWlN3ekNkbGlTTHo5SEdGRXVGWHU4WDN5Q0liQl9ZR2k0RXNEVFRQOWhmbkFsM1htUzA3UjZQWmthbXpyMlhXelZXUkgxUWtDVWxjUHhVem1UbnU0REl1bGRZV3hyNE81VnhEcHM3d1lzaVBMWDNDbWJz?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Shows Optimus Gen 3 Robots Playing Soccer Autonomously - International Business Times",
+        "source": "International Business Times",
+        "published_at": "2027-01-01 22:09",
+        "published_at_iso": "2027-01-01T22:09:32+08:00",
+        "summary": "Tesla Shows Optimus Gen 3 Robots Playing Soccer Autonomously &nbsp;&nbsp; International Business Times",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlbmlTeWVTRDVTWHNHcjBlamtGUy1fMWxaTlNKYXp5TU42dDZoUTBJc0x3OEZCV2RQUWpTUGE0UnVZdTQ4cXRPYi1GbzNiOGRKUzRBajBYSFhKNnZFU3BLbzZMRjc5Zw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap - EE Times",
+        "source": "EE Times",
+        "published_at": "2027-01-01 22:01",
+        "published_at_iso": "2027-01-01T22:01:15+08:00",
+        "summary": "Long-Life Systems, Short-Life Silicon: Closing the Obsolescence Gap &nbsp;&nbsp; EE Times",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMjNmcVhBM1Bkei1Rc09YamRMdXlsNHlJdkpTVmE3NmMtRmhNUWs5Si1YQ2d5M2hYUmVlS3p5VlpxRUdfZEhqTzBfeVNPZzlpd01EWVQwRHJrXzIxQXo0Ml9ETjF3WmstZVpwZ2h6VkZ6bEtJMnlRc09sUFhrUnhsTThiSDdGel94R3pDQmh0MkZENi1i?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Best AI Stocks to Buy in 2027: 10 Top Picks & How to Invest - The Motley Fool",
+        "source": "The Motley Fool",
+        "published_at": "2027-01-01 21:58",
+        "published_at_iso": "2027-01-01T21:58:00+08:00",
+        "summary": "Best AI Stocks to Buy in 2027: 10 Top Picks & How to Invest &nbsp;&nbsp; The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Embedded.com: Top 10 articles of 2026 - www.embedded.com",
+        "source": "www.embedded.com",
+        "published_at": "2027-01-01 21:45",
+        "published_at_iso": "2027-01-01T21:45:22+08:00",
+        "summary": "Embedded.com: Top 10 articles of 2026 &nbsp;&nbsp; www.embedded.com",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Fd2FJYWdMODI2aDM4VnU1Z3pfTXBTcEo0cUFRT0ZLT3p6czVfVWFMRXkyeHRjODVOaklCQ2VMRTVUTkg5OVgyV2hNZFdNMHBYeWtpU0J0V0FGRTZPbWd4aHBTZTNhZ0YyWG96OEp3?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "機器人題材升溫 六檔放量強勢股出列 - 經濟日報",
+        "source": "經濟日報",
+        "published_at": "2027-01-01 21:00",
+        "published_at_iso": "2027-01-01T21:00:00+08:00",
+        "summary": "機器人題材升溫 六檔放量強勢股出列 &nbsp;&nbsp; 經濟日報",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1dXpsdEpuLVA3bHVKQUtWRWlRbXBYejNweFhiMnJmTWM1ejctbWZDSDZwZmxXVVJmMnM5dmhfTTI2blFDYlJXN1M0U1VjTGx0bHJ5c0VCWEtZQdIBX0FVX3lxTE03WE1GY2pCVGtBcHY5ZG9ZR0NDclRwSjJveUxrQzhWTDZWRG9aUFRlb05JVUQ4NzhvN0FiRmZ4QUlTYVptazRDZUxiZTZwUV9oM25PdlFxY0VZSjZmOUlJ?oc=5",
+        "region": "TW"
+      }
+    ],
+    "重電與綠能儲能": [
+      {
+        "title": "Step-Up and Step-Down Transformers Market Size, Share & Forecast 2036 - FactMR",
+        "source": "FactMR",
+        "published_at": "2027-01-02 08:09",
+        "published_at_iso": "2027-01-02T08:09:10+08:00",
+        "summary": "Step-Up and Step-Down Transformers Market Size, Share & Forecast 2036 &nbsp;&nbsp; FactMR",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wY2ZYM29CcS15b2NOdUp6Wk5mZUxNZjN3dlRadW9VSWdKcXJjUDFqZU1NUW9kUnpVTGZQb1NzemhoQTRHSlUwNjBvWFFHZlpWRlJVUFlPSnVXbC1oeXhlc3RpYm1vWk43ZlhvUlB1QQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Power struggle: Germany's ageing grid feels the strain - AFP.com",
+        "source": "AFP.com",
+        "published_at": "2027-01-02 06:18",
+        "published_at_iso": "2027-01-02T06:18:57+08:00",
+        "summary": "Power struggle: Germany's ageing grid feels the strain &nbsp;&nbsp; AFP.com",
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sM3N5YXVmVnduZ19qZUMxUTdldUpnQnNrbEt6RzQxeE5GVER6bk1sbmVESHFtOVJoQWpTQnV2R3pNSi1TT1g5dllsRQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "High-Efficiency Platinum Power Supplies Market Growth to 2035 Is Driven by Semiconductor Fab Expansion - IndexBox",
+        "source": "IndexBox",
+        "published_at": "2027-01-02 05:26",
+        "published_at_iso": "2027-01-02T05:26:18+08:00",
+        "summary": "High-Efficiency Platinum Power Supplies Market Growth to 2035 Is Driven by Semiconductor Fab Expansion &nbsp;&nbsp; IndexBox",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYmpjazVXQjgtM2dxSmcxekhOenRlUU9Kb1RTYlJwSUNwbTEyNVNTcjVwekNjT2pudkhhSjZOQjc5NllHc2lFRU9SRHQ5UzFLLW5uWGxVbnpHRVhtNTJHRmVjR1l4amt6bmhfYnJod254WXRYbWpwNlBITXJnSnNjM1EzcXN3NEV5Smx6ZmZSRk4ycDNoM3dnQlg1OFE1MGhSbnlwb2J1djNlN2hiNDAxbE84WHcxbzJRR0dDZmt3ZGppMUVKQVFIRXRjLUM?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk - scanx.trade",
+        "source": "scanx.trade",
+        "published_at": "2027-01-02 01:53",
+        "published_at_iso": "2027-01-02T01:53:32+08:00",
+        "summary": "Huatai downgrades GE Vernova to Sell on AI power order peak risk &nbsp;&nbsp; scanx.trade",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "What Is Compute-Power Synergy and Why Does It Matter - BBN Times",
+        "source": "BBN Times",
+        "published_at": "2027-01-02 01:47",
+        "published_at_iso": "2027-01-02T01:47:00+08:00",
+        "summary": "What Is Compute-Power Synergy and Why Does It Matter &nbsp;&nbsp; BBN Times",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa01ZSl8xdzVGUzBudTFrY2tCZEdCdTJ2MEE3bXlnNnpTbjRuRTdBQTR1VUtXOGR1ZHI3MlZEV044OE42RE1MS25rUGs2WjhabXZHcDJTekEzdDdJTE9oc3ZJZlZDbWJ6cTQzSVRSeU14MjZ6N1RGVFNkYW01RkhISlZXTHlSeHowOXZqaE1wdkRJVjg?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Virginia's data center rate starts as a family's power payment rises $91 - Startup Fortune",
+        "source": "Startup Fortune",
+        "published_at": "2027-01-02 01:16",
+        "published_at_iso": "2027-01-02T01:16:40+08:00",
+        "summary": "Virginia's data center rate starts as a family's power payment rises $91 &nbsp;&nbsp; Startup Fortune",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd0pkVjNKT3dhc2VGdE5WN2ZkVER4RklxdXVrNVdUWEU2X0tmcktsdUVpdnNjTGFyNkdnUHN2Z2Z2SFZOVHRyVl95c3lOcF9ra3ZaeElZN3BWVC02UVhsMHNoRWdGb1dpRFoxWHZwWm01U3VjVDVEbmd1MFZlTEVRTTh3RGdackRfRTNjZ3FGNXpkbkJiV3ZxTGxIaXczdw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "US Updates Emergency Power Rules For Winter Grid Readiness - India News Network",
+        "source": "India News Network",
+        "published_at": "2027-01-01 23:38",
+        "published_at_iso": "2027-01-01T23:38:14+08:00",
+        "summary": "US Updates Emergency Power Rules For Winter Grid Readiness &nbsp;&nbsp; India News Network",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNExfX0pjNkJzanBhRjNpNTBFV3FxWVYxQjNLMkVRZG5TakdkcUNRY3YwNm9mdkY4b0J2aktKQnVfVVBIbjl0cWtYRWdyaFVkNVJmMEZ4cjFTSm9ORVFsd01LajgxX2oyRWhjSXdOa3ZRM2dLcVc0YzkzMWJRc08weW53OTNmNmpfVXA0V1laTFhhUHZaSzVLRTItT0ZELW4w?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "'I'm just scared': Virginia family's power payment is up $91 a month as data centers strain the grid - Fortune",
+        "source": "Fortune",
+        "published_at": "2027-01-01 23:38",
+        "published_at_iso": "2027-01-01T23:38:00+08:00",
+        "summary": "'I'm just scared': Virginia family's power payment is up $91 a month as data centers strain the grid &nbsp;&nbsp; Fortune",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vRmxmV3ZUeGhYeW9nek1YbzJLdHF1emFleFBIQ1FBZ2dmUnRDbXNLY09ycUtkWlZ6akJ3VnFoWXZ4V1FqRnJ3Rkl1dWFTblRVRUF0bUhDbnp6T21tT0xmbC16ei1OdXNneXMyd3pfN3gyc09Tc1JxV09FNA?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Epoch AI: Colossus 2 leads 18 GW global AI data center power ranking - MLQ.ai",
+        "source": "MLQ.ai",
+        "published_at": "2027-01-01 23:35",
+        "published_at_iso": "2027-01-01T23:35:59+08:00",
+        "summary": "Epoch AI: Colossus 2 leads 18 GW global AI data center power ranking &nbsp;&nbsp; MLQ.ai",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHo1MEkxa0dKRS1kUTVVTVNPdGpiNkhldG5icjRhS1FqWUJDNWdWVGZHUW9xR2wzaGNpX0dpRUJKd3Q5aVU2LW1vQlV5YjJxcXRaRDU0dUM4Z0duVHV3cVktQVc3YnV4dXRvUG9PZk13SC1YZDRqY1doRExiNkxwa1pjTzlqZHRfNm5EYl9wS0NrUQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2027-01-01 23:08",
+        "published_at_iso": "2027-01-01T23:08:43+08:00",
+        "summary": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNVZZMkJ0TlpkeFIyeDRqci1fZko2akxmSGtVY21ObmV0SS1qYW1kaUVETjR5WWdEak1fLUhzUTZmUC1uNDVoT1dNWjdQUFRmOTFVcVJwRVdLYlpIVk43TWYxT2MyWG5fQ0hGMGZ0TW1zZFkyaVlGYkZjeDc4NndlNHZzSnBxNHdITElkdUhzVmVEOFZzMHRSbDIyT0d5SlE2SHZKUnNYYXRTU1VEMkdoOUwxM3RLOEVxYmEyMU5pOGtYR20zZFZ1MHE2Szg1ZFhyOTdyYTJpYmtqeElWb01Zem05Q0tZUQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "7 Market Predictions for 2027 - NewsBreak: Local News & Alerts",
+        "source": "NewsBreak: Local News & Alerts",
+        "published_at": "2027-01-01 23:01",
+        "published_at_iso": "2027-01-01T23:01:38+08:00",
+        "summary": "7 Market Predictions for 2027 &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORXZUV1p5dlo4cU1oUTBxbjZieWhvX0dXX19ucHhZSUU1TW9VUE5SYnFGQlQ1U29zdG9RZGI1cmkyTV91LTVDQlRrd01sQlB1RktGOEc2bnVZUG5xNU0za1RyZkpyYmk0T1c3WDg0SVhpRlVYUFQ2Ui1qbGR4YTNXOUFNTFhKZmktZ0ZVV21VaFE5eE5L?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Enphase Energy Pivots To AI As Solar Business Dims: Retail Bulls Charged Up - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2027-01-01 22:55",
+        "published_at_iso": "2027-01-01T22:55:39+08:00",
+        "summary": "Enphase Energy Pivots To AI As Solar Business Dims: Retail Bulls Charged Up &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOGV2enBCM2R2VEVqbkZBT3AzWU5YSnk1ZFRUN2UyY3BpM2w5MWlEeWJQZ2pGMS1WUk81U3J2dm9QYUNmQWFqXzMyN2RlY3J2UEF3emNBN1lMTm0yRFd0U3laNzQzUzJfV0pqT0pkS3NXcU9taTZVdXlJekI0eUJtcTV1OUUyYjNyTTF6V2RiSklZSnNnaGR0MzBpejQtNWRvMUZKblFtVEh2U3hpN3NRbm9oX3h1cDZMbEg5cVJzV2V5VVozNUtWanVUa3FZbjlOS2ZzVF9fVE5NV2tWaGc?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Here’s what impacted the solar industry most in 2026 - pv magazine USA",
+        "source": "pv magazine USA",
+        "published_at": "2027-01-01 22:47",
+        "published_at_iso": "2027-01-01T22:47:35+08:00",
+        "summary": "Here’s what impacted the solar industry most in 2026 &nbsp;&nbsp; pv magazine USA",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeHptenVHSUt2eXRodFBCVWJRTnJVWW5zUWlVWGFXLWdseml2ZkwtN01McWZURDd6NzExRjNpeXJKdWw5M20xS3dCSFdqc3dhYWtaUERtUHgyRjBISXd6VmJ3NkhmSGNrU1hScDctTkxwb2l2WXJucXdSRTdBNXRDUWFHUlMtTXJaSzMtaGhXNjRzRnR4eFE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "The Great Power Up: Navigating America's Surging Demand For Electricity - Legal 500",
+        "source": "Legal 500",
+        "published_at": "2027-01-01 22:29",
+        "published_at_iso": "2027-01-01T22:29:58+08:00",
+        "summary": "The Great Power Up: Navigating America's Surging Demand For Electricity &nbsp;&nbsp; Legal 500",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd25fdzZMOExjSDBCdkFOOUVfOXh4OFFGX2RTRngySmNTUk01U1FNUF8weEpxazFld3RaZm9ELUV6alU2XzNiOXRLV3Fra1FGTTBad0MyRDBPc3lZTnBrUUdWc1dHNUFlVzBKbllpUEQyRW5zRzAwY1RULWZ0a3U4cE5vOWhwcXQtVEhtYUNZZE9QYmJJSjZ0TUQxXzJhTnR6MldqMk90aTlULWFZaXdkQkVEWDB0OExoRHBybTd6RnJTOFVaT3RraW5sd1RkNU5LaEtldWg4Um81WV81dnZXR0pkN1NOZw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Meta to Build C$13 Billion Alberta Data Center, its First in Canada - EnergyNow.com",
+        "source": "EnergyNow.com",
+        "published_at": "2027-01-01 22:28",
+        "published_at_iso": "2027-01-01T22:28:06+08:00",
+        "summary": "Meta to Build C$13 Billion Alberta Data Center, its First in Canada &nbsp;&nbsp; EnergyNow.com",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeHpJcTRfS0hLbWRWNWpadFdJOHZBaFNyUTdaUkh5ZFRSN25wTGRwNHBRZXRwVHBXR3ZQRHhWZXJ5MjNVRG5nZzU4bE1wc2RlRWhPdF9BdkNtbk9NTFNveXRvNTNoaHJheFV5SG5LQlM1Vzg3M1VWZVFYUGFiLVp4eWYxaVctcHkzdGxRREpDTnJrQnNLcC1XQlllQkc?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "BofA to Plow $250 Billion Into Critical Infrastructure Projects - EnergyNow.com",
+        "source": "EnergyNow.com",
+        "published_at": "2027-01-01 22:03",
+        "published_at_iso": "2027-01-01T22:03:53+08:00",
+        "summary": "BofA to Plow $250 Billion Into Critical Infrastructure Projects &nbsp;&nbsp; EnergyNow.com",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjBFSjlIYkNpNFowRmJGWG1LWHQzanJXbjNmNmRXVTNQVkswM2hvMVFFX2xHT0RSbGVLT1hOeDRPODc1Q21kdGlCS3dRcFllaEViZmNFSFZOUklFOXRabEc4RW9wOVl2MmtaTjZ1cmo1UkRMYXd3UTFrcUVoWWkwQ1ViX29hRGpHcjFJVjVfMEItWTJqYTd6Qw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Expansion of AI Data Center Investment Drives Demand for Transformers and HBM - 재경일보",
+        "source": "재경일보",
+        "published_at": "2027-01-01 21:15",
+        "published_at_iso": "2027-01-01T21:15:04+08:00",
+        "summary": "Expansion of AI Data Center Investment Drives Demand for Transformers and HBM &nbsp;&nbsp; 재경일보",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBySjhhRXYtZjI3VFhWdjBQNTFoamNKaDgxZ2c5VFlhQUtNd1dNbTJacW1jNE5mZ1J4S3k3Vlp2bS1NaElQQzdNdlQyelU0TkxIcFRsLW1UYWJPWm5za2FqTlZR?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "America 28 GW, China 4, Europe an afterthought: the AI compute race - Il Politico Web",
+        "source": "Il Politico Web",
+        "published_at": "2027-01-01 20:50",
+        "published_at_iso": "2027-01-01T20:50:03+08:00",
+        "summary": "America 28 GW, China 4, Europe an afterthought: the AI compute race &nbsp;&nbsp; Il Politico Web",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94ZXJMNElhNldkeUhIZUY5TFJ1MHJRTTlILWlfSVprSm1YZFl5V2FXYi13c0NwNUdGTTNYekJJdnhYRDE5QmZ3eTMxX19hU05qUWNxNUJsYVhnbnNReDktRmxzbkg2TFNzVHcwSlg3a1NmOUJWT24tX0RENVc?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Nuclear power in the age of AI: Sudden load changes, heat for cooling and long-term contracts - oEnergetice.cz",
+        "source": "oEnergetice.cz",
+        "published_at": "2027-01-01 20:16",
+        "published_at_iso": "2027-01-01T20:16:00+08:00",
+        "summary": "Nuclear power in the age of AI: Sudden load changes, heat for cooling and long-term contracts &nbsp;&nbsp; oEnergetice.cz",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOVFGZUxoMC1xeWpYYkdoN2JnY0dQNkNaZUttRS1COEF6X0dxZXNZdm5TTzRaRkIzVDZlMkNKR3hWYTh4SWVoNmlIZlktcUh1OVlPLUt0SlpHRGNkQmZCTW4zOXhESkdTUUwzOXVueW9qSnVSLUhWZTRPR09MTzhDOG45c2xIb0JhSEJBblFmV3V1TjRrRkN6cHp5eFZ3REVSbDE5VXBWekVaTl85OUlnU21TUHAwck5NOVNpNUF0NndJeWJPRWJ3N2RzRQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Britain could suffer nationwide blackouts lasting up to FIVE days and £13bn economic hammer blow - GB News",
+        "source": "GB News",
+        "published_at": "2027-01-01 18:04",
+        "published_at_iso": "2027-01-01T18:04:43+08:00",
+        "summary": "Britain could suffer nationwide blackouts lasting up to FIVE days and £13bn economic hammer blow &nbsp;&nbsp; GB News",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNEhiWGhDMXBGVXVxNk9vWVIyaUUtVWtvVHMweDREZ2t0Q1czdnBZemFRbTRyZzNHY2xRWW4zQjBWTEZINVN5LUk1QW9QZDVFZk55REJ6SFpYSHFBbE82QllxT1pSc2Y1cXJJbTU5UWs0MmlQdWt5ZHVDcWtaT1JsS0dlQUZ4QzA5MDh0bjVfS05BekZfSmdRYk4tZEg?oc=5",
+        "region": "US"
+      }
+    ]
+  },
+  "ticker_news": {
+    "2330": [
+      {
+        "title": "【即時新聞】台積電法說會推演三情境，資本支出若逾850億美元將振奮市場！ - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2027-01-02 06:43",
+        "published_at_iso": "2027-01-02T06:43:06+08:00",
+        "summary": "【即時新聞】台積電法說會推演三情境，資本支出若逾850億美元將振奮市場！ &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkpCaGFrODVESVZyc1RfS0xCNHA4eXdJbmVzcHNHLXZXLVE5a3h5ZFQwYi0yUk9FWVlTUXJnTUtVWXNpT0pPV3pXd1BpZUNvaDNwbWNwTXJJdDRCMFFzV3NkTkY0aGlVRjRObWF1OHNTeThzdWQyb3ZpYzVacG43RXFkb0VnYnhrTmFmdXhUQkg?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "護國神山太強！晶圓代工每多賺10美元營收　台積電估拿下近9美元 - ETtoday財經雲",
+        "source": "ETtoday財經雲",
+        "published_at": "2027-01-02 06:22",
+        "published_at_iso": "2027-01-02T06:22:00+08:00",
+        "summary": "護國神山太強！晶圓代工每多賺10美元營收 台積電估拿下近9美元 &nbsp;&nbsp; ETtoday財經雲",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5UNmtlaVM0aTZpZGtIVlRBaTJmZjB0aS1tYTYwajFxb2FINkluWWFfMDAzSExMMnRSQm9CWW9VRUwteFBpeGFVS19McjZTXzAtMlHSAVBBVV95cUxOOTFRaV9tVVM0S2VCTHlsbHhqWFc3Q0pjcHV1T2E0VzlhUVNQRFd1WU9fVkY5SDd0RnozRVpxb1Z3RUhLTGtYTUpxLWw4bXN5Rg?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "TSMC CEO Hints Company Could Step In If Intel Cannot Meet Customers’ Advanced Packaging Demand - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2027-01-02 01:38",
+        "published_at_iso": "2027-01-02T01:38:11+08:00",
+        "summary": "TSMC CEO Hints Company Could Step In If Intel Cannot Meet Customers’ Advanced Packaging Demand &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekkwR2pXNTByWk5UVE4xelJiU0RRM29meUg3bHpYeWdsWVo0dXQ0WVpQcktsaXNZQ2RobVJMMDNPbmpxRXg4dHE0TWhIajE2NzdkQUVGa1lNdWd5YVZvYm5WaWduRk1scmF2d296NFhOR09QVkZLOUxFcTExMTZMSXBDV21wUnVnYTM1OTNLMlRhcURMcUwxdWQ1TDNIUENueGRaaVVvOUVhUW14OTBKcmtQNG5ScXB2Z21FTlI4QjlmQU5XbXpEQ214MUNBZHR5QTZMblMxdTVGYWY5QkFWXzFTb3JFUFBzY0RpSDctSVB5Zw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027 - TIKR.com",
+        "source": "TIKR.com",
+        "published_at": "2027-01-01 21:02",
+        "published_at_iso": "2027-01-01T21:02:17+08:00",
+        "summary": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027 &nbsp;&nbsp; TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFpjQTFxdHR6RGNsVnpIUUh0VWtBemNIdUtrem9nVkVaN1Q5TGRPRV9QRXU0OFBsQnBLOXBVc2htTGFNcWVxR1JDMFlHVHB2R2F4R1plUVpsSUg4NmtxRmU3QzNyQTNSdEtlczY5OWpWWGVDT29QTmhHcmc3bFhLcnZKUTBaMUZxOERPWVV6OVJqRlZ5VWJvOWM1bjU2M2I0aVktd2hLcGFVLXJiVlhQZnhaSzBISUxQeUE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電 - 鉅亨網",
+        "source": "鉅亨網",
+        "published_at": "2027-01-01 16:50",
+        "published_at_iso": "2027-01-01T16:50:14+08:00",
+        "summary": "台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電 &nbsp;&nbsp; 鉅亨網",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9SNW9vRFlDYXoxWUJYZlc2S05SeGhIekZ2SG50MmVmT05QR1NtaF9RekNJdVYtcXlpdk91U1VFckdpdXVjVVNfTjhEVVo5LTQ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "台積電法說會 1/14 怎麼看？一張筆記表，抓住會前、會中、會後重點 - vocus",
+        "source": "vocus",
+        "published_at": "2027-01-01 16:34",
+        "published_at_iso": "2027-01-01T16:34:18+08:00",
+        "summary": "台積電法說會 1/14 怎麼看？一張筆記表，抓住會前、會中、會後重點 &nbsp;&nbsp; vocus",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80dmM5TW1oRlpqVGtVeEVSY3VucEFfYUJSc2JUdUh6aTR6eEZ3V2ZFNzdIZzR3b1RwTF9XSVpvZWtQSnhHX2hiaUpvaEY5MjBwMUtjM2tYbVpRY0w4QlHSAWNBVV95cUxNZnhiTFJsd2FDRWROb0gwSzlNRVZnb19JN2puUXliaUFxUmhxQlNrUWM1c05QcXlpMVZUVTg4SFlyX2FVQTd2RVBqdVgzVUV0TkctVXVaOGhzdGUwSTFmRlZ3TzQ?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026 - Focus Taiwan",
+        "source": "Focus Taiwan",
+        "published_at": "2027-01-01 15:50",
+        "published_at_iso": "2027-01-01T15:50:00+08:00",
+        "summary": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026 &nbsp;&nbsp; Focus Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1udWFBaVJFeVFHNkg1ekQ0c2g2RXdxNTFtQWJ3ZjdfcGpjMjVBYXBrSTUwdWxsTDJFYkU4ZHpub0hONHVSTjZXcnFYZHhlbjM4UVZ5bzNZQQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "2330 台積電 - 聚焦台股元月行情、台積電法說會- 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "published_at": "2027-01-01 14:24",
+        "published_at_iso": "2027-01-01T14:24:54+08:00",
+        "summary": "2330 台積電 - 聚焦台股元月行情、台積電法說會- 股市爆料同學會 &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiZnJJLTRMWlJ5QjhuNDFpamxUc2FfdnRMUEFGRks0ZmUzV2d5VEZYYWQ1dzJsN3pPVkJnbmJtX0pEcTZvVGN0NFNvdF9pMWpXanZ1YVVTQjk?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "2027 台股還能買 AI 股嗎？台積電、AI 伺服器與六大供應鏈獲利分析 - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2027-01-01 13:34",
+        "published_at_iso": "2027-01-01T13:34:36+08:00",
+        "summary": "2027 台股還能買 AI 股嗎？台積電、AI 伺服器與六大供應鏈獲利分析 &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IcEFiTmlaZTBhYnhlakIzNjhxcV93ak9hUno1eHpuNWtCYVV5UC1vS0t0UkFqSEdBbXNtcFVBbmtQdjRGU096ZXNCcWducGZuWnl3alFGbmNJZ1M4MmfSAWNBVV95cUxNMWJmTnVURUctaHVuQXZzTnhMWEwyMU9hVktxUjh4MnlFbmFvbjVVQXdieHdJc1R2N1dCcGx2eDNIZVhtWjBXcnZKSUdXWjhwRnk1SnNHYTZwRDRzOVNSS0ZNUzA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone - Seeking Alpha",
+        "source": "Seeking Alpha",
+        "published_at": "2027-01-01 12:29",
+        "published_at_iso": "2027-01-01T12:29:00+08:00",
+        "summary": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone &nbsp;&nbsp; Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGxDdTV1dmI5QlZDTWVpeFA1QWI1UEdjczZmMXd0cEZGYXZ0VjlfNHJnU2pMdUxsNkdaWWt0UUZVYTBtSzhCT3RGMnFxeHNqSlktdjJka1kzMlhVUXM3eVFfVDl5M0ZIaWFNYWwwdEZJb1plSUk0RlBaZ0g1M2NiMnFqT1EtLUtzdVg0alE3MGZ4ejlzSFFtZjM3cUhaT1FROW1tSFlueUk?oc=5",
+        "region": "US"
+      }
+    ],
+    "3711": [
+      {
+        "title": "TSMC CEO Hints Company Could Step In If Intel Cannot Meet Customers’ Advanced Packaging Demand - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2027-01-02 01:38",
+        "published_at_iso": "2027-01-02T01:38:11+08:00",
+        "summary": "TSMC CEO Hints Company Could Step In If Intel Cannot Meet Customers’ Advanced Packaging Demand &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNekkwR2pXNTByWk5UVE4xelJiU0RRM29meUg3bHpYeWdsWVo0dXQ0WVpQcktsaXNZQ2RobVJMMDNPbmpxRXg4dHE0TWhIajE2NzdkQUVGa1lNdWd5YVZvYm5WaWduRk1scmF2d296NFhOR09QVkZLOUxFcTExMTZMSXBDV21wUnVnYTM1OTNLMlRhcURMcUwxdWQ1TDNIUENueGRaaVVvOUVhUW14OTBKcmtQNG5ScXB2Z21FTlI4QjlmQU5XbXpEQ214MUNBZHR5QTZMblMxdTVGYWY5QkFWXzFTb3JFUFBzY0RpSDctSVB5Zw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027 - TIKR.com",
+        "source": "TIKR.com",
+        "published_at": "2027-01-01 21:02",
+        "published_at_iso": "2027-01-01T21:02:17+08:00",
+        "summary": "Forget Google: Broadcom Is the Real Winner if Google’s TPUs Match Nvidia’s Chip Volumes in 2027 &nbsp;&nbsp; TIKR.com",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFpjQTFxdHR6RGNsVnpIUUh0VWtBemNIdUtrem9nVkVaN1Q5TGRPRV9QRXU0OFBsQnBLOXBVc2htTGFNcWVxR1JDMFlHVHB2R2F4R1plUVpsSUg4NmtxRmU3QzNyQTNSdEtlczY5OWpWWGVDT29QTmhHcmc3bFhLcnZKUTBaMUZxOERPWVV6OVJqRlZ5VWJvOWM1bjU2M2I0aVktd2hLcGFVLXJiVlhQZnhaSzBISUxQeUE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "日月光(3711)拿下全球首張ML3認證，停機風險能降多少？-林彥廷看盤室 - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2027-01-01 17:22",
+        "published_at_iso": "2027-01-01T17:22:41+08:00",
+        "summary": "日月光(3711)拿下全球首張ML3認證，停機風險能降多少？-林彥廷看盤室 &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb3RiVjNQNm0tdEdNOU1NbG9kZE8yV0prX29NX3lKaXJPMWhucGYxd1RtSUlyY1piWmlqWXlSLXJMZVI4b1owdlQ4aFZqaTFUQUJ1TkhaUjl6SzRiOHpBSmc0NmpJOURfRkpienFDUjl1QUpNYlZTR1ZxMnI2WTZiQWxLcw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026 - Focus Taiwan",
+        "source": "Focus Taiwan",
+        "published_at": "2027-01-01 15:50",
+        "published_at_iso": "2027-01-01T15:50:00+08:00",
+        "summary": "TSMC contributes 48% of Taiex's 9,871-point gain in 2026 &nbsp;&nbsp; Focus Taiwan",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1udWFBaVJFeVFHNkg1ekQ0c2g2RXdxNTFtQWJ3ZjdfcGpjMjVBYXBrSTUwdWxsTDJFYkU4ZHpub0hONHVSTjZXcnFYZHhlbjM4UVZ5bzNZQQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "日月光投控(3711) 個股概覽 | 個股 - 股市 - CMoney",
+        "source": "CMoney",
+        "published_at": "2027-01-01 13:27",
+        "published_at_iso": "2027-01-01T13:27:06+08:00",
+        "summary": "日月光投控(3711) 個股概覽 | 個股 - 股市 &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSdEl5ZzRfRlFXd0w4Zks2MmRNX0U5bEVQWEZycWhVLUc4VWRGOU1mX196ODh1Xy1HN2w3aFFxRWR4RjNNa2V2dzJyLTRhRnVMOFZz?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone - Seeking Alpha",
+        "source": "Seeking Alpha",
+        "published_at": "2027-01-01 12:29",
+        "published_at_iso": "2027-01-01T12:29:00+08:00",
+        "summary": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone &nbsp;&nbsp; Seeking Alpha",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGxDdTV1dmI5QlZDTWVpeFA1QWI1UEdjczZmMXd0cEZGYXZ0VjlfNHJnU2pMdUxsNkdaWWt0UUZVYTBtSzhCT3RGMnFxeHNqSlktdjJka1kzMlhVUXM3eVFfVDl5M0ZIaWFNYWwwdEZJb1plSUk0RlBaZ0g1M2NiMnFqT1EtLUtzdVg0alE3MGZ4ejlzSFFtZjM3cUhaT1FROW1tSFlueUk?oc=5",
+        "region": "US"
+      }
+    ],
+    "2317": [
+      {
+        "title": "台股54K上檔39%！鴻海224.5元全年跌2.6%，2027跟得上大盤嗎？ - vocus",
+        "source": "vocus",
+        "published_at": "2027-01-02 07:35",
+        "published_at_iso": "2027-01-02T07:35:02+08:00",
+        "summary": "台股54K上檔39%！鴻海224.5元全年跌2.6%，2027跟得上大盤嗎？ &nbsp;&nbsp; vocus",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fSk0zcmJBQVZianE2ek1oSEItdENpWGIzOEhVRUNvWlo1LTRtaVJXaldnOGtqblZITjFqNHIzSEp1OVplMm1EUG9IWmpJdHNVdzNsdktoMlhYbXRPY0HSAWNBVV95cUxNMkVSSWhMTjdER1NlNzhzU3FRanNJR0MxeVcwLWx6cXI2bHVhclpEWWx6MXdzTFB0UGpJNm94UlU5RzZQTFdOS183M3dDLWVielRpQTNCSDJKZVFYTnlkcGYwUzA?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Prediction: SMCI Stock Could Have Another Breakout Year - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2027-01-02 00:04",
+        "published_at_iso": "2027-01-02T00:04:00+08:00",
+        "summary": "Prediction: SMCI Stock Could Have Another Breakout Year &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUVROQ2pqWldkTUxMQ0xMMHk1QVU4U0M2QlJJVHJ5ZnYzbXJtNWJQOXBTcmtLN3FmQ2VZUnZ5QjVHckRBb2RIMU8wMGRJRU9McHpaekJ0WWRYbm9jZlJQenVveWgwblN5QmdGU3BIMl9tRUFmN2pKUUlubXlDTy1FS0ZyZW9HUmtmQXQ3a2JsTGpMRi04T2FQQzROOFpJc1U?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "鴻海股價224.5元遇夜盤跌509點！1月4日開紅盤守得住220嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2027-01-01 20:20",
+        "published_at_iso": "2027-01-01T20:20:12+08:00",
+        "summary": "鴻海股價224.5元遇夜盤跌509點！1月4日開紅盤守得住220嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FVEpZT05qWnFiNEVLeDhMU1NBb1JJclVXSzNmUjBhdV9KV3ZnN1JxSWlRNFF2NTg4MkE2a0l2dUFJaXkwWkxCbk5YOU1ubEhUeVJMUkZDQjI4WDkzLVHSAWNBVV95cUxNdXVvXy0xYVcyM2tKMlJxY05KWUtlbi1RRlhEQmFmWExvd0NHOU02d2lzRkNYUlBxdzJuYWRFQkhZYTZaaHEwYUFGTDZSYmNQSzNlSDNjS3JIc1daMGZ3d2lnSnM?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "【即時新聞】鴻海受惠AI伺服器需求與雙財報績優，獲法人重砸逾20億元卡位！ - CMoney投資網誌",
+        "source": "CMoney投資網誌",
+        "published_at": "2027-01-01 18:42",
+        "published_at_iso": "2027-01-01T18:42:10+08:00",
+        "summary": "【即時新聞】鴻海受惠AI伺服器需求與雙財報績優，獲法人重砸逾20億元卡位！ &nbsp;&nbsp; CMoney投資網誌",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc3hvMFJleE9WRGY0YjFRck9ZVXhYamkxVm9MT1JxdW1VenFWSl9vd3JzQzNVRTgwT3ZscWdxTzNpVEpBYS0tZjlPT2NuX1YzRHdQYW9TTUtLYVVUUFdYQ1NPX1BlUlQtN1dWWkh1dkIwTUd0TEdqYUh5SEdyRldocU5OMFp1U3pLYksxU29GRWk?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海外資2026買超21.6萬張！三大法人買35萬張股價卻跌2.6%，2027補漲嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2027-01-01 12:18",
+        "published_at_iso": "2027-01-01T12:18:32+08:00",
+        "summary": "鴻海外資2026買超21.6萬張！三大法人買35萬張股價卻跌2.6%，2027補漲嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mdDVTRmxzVkdsWUFIYlQzdzVyRGZ3cFVqYlR3YXNNVHJGekRrZzVhZEtKZlMyS3dOOVRzbXlxZ0hXVFIwZHhBRTB1WERlcnZMUTU5NWc5eHVuLWRsUEHSAWNBVV95cUxPQTRhZEt3bGw3ZHBqdVI2WEhvZDdrNW9hZTdHSFAzaHU1OVdjRXBVNlVRZV9SejduXzBsUE04UENvbV9Hc19mR3JNVG15Z0owVWwycnhsNzVCUENXWW5ZR2Y3cWc?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海(2317)營收與AI伺服器還在成長，股價為何不一定同步... - 股市爆料同學會 - CMoney",
+        "source": "CMoney",
+        "published_at": "2027-01-01 10:57",
+        "published_at_iso": "2027-01-01T10:57:20+08:00",
+        "summary": "鴻海(2317)營收與AI伺服器還在成長，股價為何不一定同步... - 股市爆料同學會 &nbsp;&nbsp; CMoney",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TQk53aGo3aEk5WWVaSGFPQmY3YlJUbThWZDhyelRtT2JhNzJpSUxJbTNjOHp0YmYzYzRjb29xUE5reGpDeVg4WVNiSXo3YW5jYTBlSTJkalVWYk1rRDNQc2hfc0NQcjNiMElqTm4tZzZBWUFDNmQyakJBdw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海AI伺服器2027拚Vera Rubin出貨！CPO交換器衝數倍，224.5元能漲嗎？ - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2027-01-01 10:04",
+        "published_at_iso": "2027-01-01T10:04:57+08:00",
+        "summary": "鴻海AI伺服器2027拚Vera Rubin出貨！CPO交換器衝數倍，224.5元能漲嗎？ &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52TXZUSy15NmV6bXBWUnM5U3NmSGF4OFYxUWVXc1kxTkt6b0hhRlZnYm9uZmVCOGFZT0dyZHlsZExQeXZIc1J6ckhCUXpRa2VqOEJSYm9FeXdsUXZaNGfSAWNBVV95cUxOazNRUjdydDlfeS1TWkgySFNoNEZKbldaZktuMkd0dWp1eWhqVGpYWUVuSVpNZnMwX2pUSnhsWEl3dDl4cW9lcktvcWRNeUJyNmFuZHpYWnR0QmM3Vk5DWmhDbFU?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "鴻海2026全年外資買超21萬張 三大法人同步青睞 - 自由財經",
+        "source": "自由財經",
+        "published_at": "2027-01-01 08:00",
+        "published_at_iso": "2027-01-01T08:00:00+08:00",
+        "summary": "鴻海2026全年外資買超21萬張 三大法人同步青睞 &nbsp;&nbsp; 自由財經",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UZTh3TTlCak5BdVRNRFE5SUNGUG9RRlUyQ3lDaUVUODB4SFNmSjNCeVhqclpYaGZzcXVlTUhXNU00dVVGZDRHTGVobldVX2NJS3c0V0RUQ2tCQlgxYlpJ0gFkQVVfeXFMT25rNGU0eF9IQUtFRV8zRnVPY29aYTh2OTBUc2w3dUE3UkRaSW5xSGJtR3hOdnBDZ0VIS1ltcU1KallUUHZ3QVQxYmVQR1I3ZzNnTGZESnZaeDFjcFNZX1ZERVpEVw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Dell Is the Best-Performing AI Server Stock in 2026, Can It Continue to Lead in 2027? - TradingKey",
+        "source": "TradingKey",
+        "published_at": "2027-01-01 06:07",
+        "published_at_iso": "2027-01-01T06:07:08+08:00",
+        "summary": "Dell Is the Best-Performing AI Server Stock in 2026, Can It Continue to Lead in 2027? &nbsp;&nbsp; TradingKey",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEJiVURCYVA1SDFGMFJwZjdLY0FPalFDNko3YVBjbHhsZHdpWS1ucVZSNVVSMnllcGpfTkF1NFJQZFp3cjAtZmUwVUxkYVNkU0tMa19TUEthMWN6WWd4amZiN2lKX294WmJmZ1hzb2dpT2VjUE84MGNPZnMxUW5zRjNyZWhkd1NNbDVmR0V2NEpVYWgtYV81U0ZjVTFhaVlwSW1NRmY4di1CNHhwdVE2RDlVVnU?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "鴻海（2317）-10月營收破1.3兆，伺服器月減是會計口徑而非需求｜豐雲學堂 2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "published_at": "2027-01-01 04:49",
+        "published_at_iso": "2027-01-01T04:49:51+08:00",
+        "summary": "鴻海（2317）-10月營收破1.3兆，伺服器月減是會計口徑而非需求｜豐雲學堂 2026 年 12 月 &nbsp;&nbsp; 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQNk45WG0tUGw3M1ZiUElEdEc2S3pSd2lnVTYzS1YyZERuS0hwTE5MY0NXMktMWHVEVy1ZUkN0NmlUbFJNYjdIU2pQOEhsTlhQY2ZWeU9lWnNiVXNBTk5BWnFSWVhxbmZRVnBPaUZKMTFoRWJUZjRWM0w4Y01HTXJVdk5QQ1lObFduWkVPRmFGeVRPOFhGYWdyMHdvakZ0WG9CRmpwclVMeEhRVWhzZnppa1dRdng1dFdEcWZXZ3JYQzNtdzFIQjhKazZlMEo0b29sRTY4VktzdFpCMEZ2NmFDZlRlQ3BpaWE2SXBxRENCYVdnU3puNGlVRkVmNWdLOUxUa3VwMXN1RlBCSVl1QnFBS1c1dUhSX19xbjlESE9lT0xmSlRKNGNGQUFTbl9SeVhJRm9kcDFweVlkeF9kSUYwTW12Q3czTmprSTl4ZVh5bWM1RzdmdkJ4eHZWOFlEYzU3RHNhaFpQOUZXQWdtOGk3Wl9ySEVvNk9tRE5Qamd1bWl4ekVON09qTUVR?oc=5",
+        "region": "TW"
+      }
+    ],
+    "3017": [
+      {
+        "title": "Prediction: SMCI Stock Could Have Another Breakout Year - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2027-01-02 00:04",
+        "published_at_iso": "2027-01-02T00:04:00+08:00",
+        "summary": "Prediction: SMCI Stock Could Have Another Breakout Year &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUVROQ2pqWldkTUxMQ0xMMHk1QVU4U0M2QlJJVHJ5ZnYzbXJtNWJQOXBTcmtLN3FmQ2VZUnZ5QjVHckRBb2RIMU8wMGRJRU9McHpaekJ0WWRYbm9jZlJQenVveWgwblN5QmdGU3BIMl9tRUFmN2pKUUlubXlDTy1FS0ZyZW9HUmtmQXQ3a2JsTGpMRi04T2FQQzROOFpJc1U?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Dell Is the Best-Performing AI Server Stock in 2026, Can It Continue to Lead in 2027? - TradingKey",
+        "source": "TradingKey",
+        "published_at": "2027-01-01 06:07",
+        "published_at_iso": "2027-01-01T06:07:08+08:00",
+        "summary": "Dell Is the Best-Performing AI Server Stock in 2026, Can It Continue to Lead in 2027? &nbsp;&nbsp; TradingKey",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEJiVURCYVA1SDFGMFJwZjdLY0FPalFDNko3YVBjbHhsZHdpWS1ucVZSNVVSMnllcGpfTkF1NFJQZFp3cjAtZmUwVUxkYVNkU0tMa19TUEthMWN6WWd4amZiN2lKX294WmJmZ1hzb2dpT2VjUE84MGNPZnMxUW5zRjNyZWhkd1NNbDVmR0V2NEpVYWgtYV81U0ZjVTFhaVlwSW1NRmY4di1CNHhwdVE2RDlVVnU?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "股市震盪下的三顆明珠：弘塑、中砂、奇鋐_先進封裝與AI散熱的確定性成長股｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "published_at": "2027-01-01 02:00",
+        "published_at_iso": "2027-01-01T02:00:20+08:00",
+        "summary": "股市震盪下的三顆明珠：弘塑、中砂、奇鋐_先進封裝與AI散熱的確定性成長股｜豐雲學堂2026 年 12 月 &nbsp;&nbsp; 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxPVVZXVlJwZERpcHlqeUh0R0xoZk5hSzJqM1ZPUzdiT05DeGhPSUx0MU05dVZaRHh4WEx6UWotMVlYemVYN0w4akJLSUo3WGdzSk9JY21ZUjQ4aWExeVFMOFpSRnVmZWZDd1BEQ1JmTlMxYlJUdzQyZG1Qcm5LbjRGQW9tSjh4aGpta1lxdGJLcC12YnBmbmF1eG1iV3pIdUctQmVSTG9pbjVfX3BvNmdnOUhoUWV2TUQ1bHJrYVhRdTlpTlFxNGsxWGE0RDlSU0toZ3RIUy1hX283azBxc2FBUEU4QTNUV0haSTJQcHZrc1daQllrZ2hTUWNMLTVXQV91Mjh2VWNkNTBCbWNVdVlYanZxYTRNME94OWNpUk9pY3k2VnpaZ01CVFlkMjA2Rk0ySl9LVVZqd0ZHa3lHY0k0RF9Bb1R5VGRUZjFBeWpTNm5UOVV4Q2NjeHdaVEJJVE44Tkp1UE11SXJDX2FvcENhODAtaXpiUlN4bm1ycmdMT3RrLTZUbW5hSDVjRGlZaVZaUXlGUjdtN1BoZlMzTnJybnhLMk5YZm1pZVRYTkRMVGV2N1dWeWVnV0xHWnZOMUV0dnoyMDFES2J3eFZmWWZ2Sm0weFZXYzB6UjVxWWl6V01UdGw4TDNiVUxpQzE?oc=5",
+        "region": "TW"
+      }
+    ],
+    "3450": [
+      {
+        "title": "台灣矽光子瞄準 2031 年全球市占 50%：AI 光通訊商機與供應鏈解析 - vocus.cc",
+        "source": "vocus.cc",
+        "published_at": "2027-01-01 14:22",
+        "published_at_iso": "2027-01-01T14:22:10+08:00",
+        "summary": "台灣矽光子瞄準 2031 年全球市占 50%：AI 光通訊商機與供應鏈解析 &nbsp;&nbsp; vocus.cc",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ca1RJVUN4UzlXbkYzOC1SSXVqNkJXRkloTkZKYVJUSWgyNnlrR2IwVnFZQzBCQlpESXUzSWwtX0dxZEFEeHlvY0kwVWFpUXdJWktqbmltdXZEb0Q4ZmfSAWNBVV95cUxPc2lZWl8xd0ZYWHR4M2FZb01JWWlXcEZ1bXVxanJ2TE9WeDZrdlB4b3haR1Jvb0c5Rk9jaVNhOXBqV0pCbW1USzBlaUhiWkRGRkxLR1R6RzFrTUVlcHp5SDczaWs?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "Nvidia and 3 AI Infrastructure Stocks for Data Center Growth - Simply Wall St",
+        "source": "Simply Wall St",
+        "published_at": "2027-01-01 08:13",
+        "published_at_iso": "2027-01-01T08:13:42+08:00",
+        "summary": "Nvidia and 3 AI Infrastructure Stocks for Data Center Growth &nbsp;&nbsp; Simply Wall St",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQjF0UU5KRGY4VTlQclk3RnJKNHp2THVLdjZoS2hzT2RsWWIzVnNWVTItVGh5WEdaOGs4ZlQtalJWUmRQWFd6MTQ2M2hVOE5QTGhkRF9ZLU96WVh3QklEMWdHTHBES0QtUGlMUWFWc1A1SlJUR2d2Q1RhREdLRHNNYTc4Q21laFhiakR0NldSZFFhZlhZZ0xMbk5EcjNOUXFoR0pnMWpnSXhBWGd5RGlIYnVsQ1RYNUVHNFp1aFNWZmNVUXc4YU9sd25wajlPYlg0ZHRidlo5dVRSSXPSAeABQVVfeXFMTzd5TXdnUzFlNUF0VjUzc2xrSmtTYWx6cElvODN5QkJWcl9sbHhPZTJ5MmRrYzhMNGdfc1NDYXhYSUIwMXVweXV0TDF6aGxPVkd6ZVI1dWJhcUJHQ21nZWJwZFFDUnIyQXZFdFlrclN4WU5MNnNfbTh5anFRTEVxRkhkbElnQ1hqRlhkOURRMXBfcUJiVHI5Nkw1aTA3bTJfT3BoUER1YzF4UHNKa1JfbzBaUzlwempzWm5JVUxaVEpQQzFiQl8wcFF0aXJQd0Z3V1Jsc2dyLVotekZGODVaVWE?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "published_at": "2027-01-01 03:53",
+        "published_at_iso": "2027-01-01T03:53:00+08:00",
+        "summary": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide &nbsp;&nbsp; 24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxONkFCclFPcklKRDc5WVdmcDVLaGVzamdEcGNxdXc1a3VNanViTmY5UzF2d2lPdWdScW45X21iUzRQM0s2RE5RTW1KYjQ2UHJET0RsbHpsUU5QNVkwZlVnNndkYlVXR213WXVUY3IxUW5xWkNCbE81WFhMcEFvVkFDMmQzeXFBcGYtSzk1NlpDLUFiVEtFSnVBMjVCcGFmNkFoS2l5TDFfWm8tMnpMWVMzZ1duQ0hPMDRVZGtkcHB1UVZMNWFVS0dKOVdiMVJDcktVWHRiOTUyTTNqMHU2b21pd2dZd052RVB2OVZtQVc0WEpUMTI5R1dyY1dzN0JVY1k?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "AI Data Center Transceiver Costs Rise as Component Supplies Tighten - TOKENPOST",
+        "source": "TOKENPOST",
+        "published_at": "2027-01-01 03:17",
+        "published_at_iso": "2027-01-01T03:17:00+08:00",
+        "summary": "AI Data Center Transceiver Costs Rise as Component Supplies Tighten &nbsp;&nbsp; TOKENPOST",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CNU04eUNuZ1lyYXFhNWhCVFYzSGVwb0xDM0w5YV9UOUlkS0dNYXlZUTNVbGlmM2Fpajk2QTZEcGRYeXY1dVdtdm1XSGhtMnpoRW43QnBtNU0zaTQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Lumentum 財報炸裂、供需缺口持續擴大——台股光通訊三劍客，你抓到幾檔？｜豐雲學堂2026 年 12 月 - 永豐金證券",
+        "source": "永豐金證券",
+        "published_at": "2027-01-01 00:15",
+        "published_at_iso": "2027-01-01T00:15:12+08:00",
+        "summary": "Lumentum 財報炸裂、供需缺口持續擴大——台股光通訊三劍客，你抓到幾檔？｜豐雲學堂2026 年 12 月 &nbsp;&nbsp; 永豐金證券",
+        "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNVGtEYWk5ZWYxX2dNdzVnT1dmNjllZ3M4V1ppNUVtWUp6WGhBcjlXWm9mU1pmUDByU3BCSS1wQkxlLVBoQTNxZ0RYOTR1N0NHRDEzUEptN3lvZnFRdnVDeWlpQ2NuMEdkUHpoWFlidlBoTV9LYXRBSUxCUjdIOTdkVWRXS1d6WEdCbGtOd0Fkdm1FXzVGU0hNckVCb1dTZ2ZEV3BkNHhwUHFEUk02MFRLMl9zSXlRQjJ4WkhWTm5KWUZiMTIyUTVsMHNzMkV4M0gwQjJoY3BBYzRSeHpCbW9FQ0ZXZk5pWlg3OUVyQ0tVWVg1elp5WU9qdnNoSVBnaG9ReVFPTlYtNjRTTURjdFdjSlhRblFzLW1BVHFzeXBxZFJNNm1xWlhtUVZUS3NtcXBsRFdxMVo2aXB2X1NmUWlybVBkWnVOMzdVSnJrLVUtVnFISDRCNGVyeld4eWplQ25xcWczY3hPOEJyRTJuTFhpUm1Fa21XbU11bzFRN1piOU8xT2szWnB6RERoZmp1dTVmd3FnTnpxRTZTbDhtckpodERhbUp3V0ZJLVJGUElveEdFRW11VS12b1IyRC1RRnJ3UTB4LWNYcjdQQVJVdGp6Mw?oc=5",
+        "region": "TW"
+      },
+      {
+        "title": "2027機器人＋邊緣AI產業深度研究：台股下一波成長商機與投資布局 | 陳學進的貼文 - 鉅亨號",
+        "source": "鉅亨號",
+        "published_at": "2026-12-31 22:37",
+        "published_at_iso": "2026-12-31T22:37:47+08:00",
+        "summary": "2027機器人＋邊緣AI產業深度研究：台股下一波成長商機與投資布局 | 陳學進的貼文 &nbsp;&nbsp; 鉅亨號",
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTMU5CVEgxV0pCdVdyZzdlTktyU2szWFVGTmdlZHdjTDB1TTJaal9PNG1vV1oyci12bmsxd0JZb0NWTW1GNTNxTQ?oc=5",
+        "region": "TW"
+      }
+    ],
+    "3163": [
+      {
+        "title": "〈焦點股〉中國光通訊模組2027報價喊漲！ 波若威、東典聯袂飆漲逾8% - Yahoo 財經",
+        "source": "Yahoo 財經",
+        "published_at": "2026-12-31 14:11",
+        "published_at_iso": "2026-12-31T14:11:17+08:00",
+        "summary": "〈焦點股〉中國光通訊模組2027報價喊漲！ 波若威、東典聯袂飆漲逾8% &nbsp;&nbsp; Yahoo 財經",
+        "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQVTBVNkZtS1pBMmw3WnRULV9qcFgyT1dsbnlzeF82dzVXZF9JZFNHUXpTVDU4OVpBSjhQOWR0MzZ0Rjl0QkFTOWFOaGVpMmhtVXdrd3VqcHFZaEZmRE5ENVlkSW1sM1lmNHNpMDB0aC1sMGJPZDA4bjRLMkVPTi15b1gzcjFvRDNERUNrZzgyR0c5eGRjd2FmN1RzRFdFc3RpNDV0bDkzUVVuRUVqN1B3NzV1dkpDdzRhNjBGU2ZtNC1TZ3pJQWVBV0RrZTd3b0xmbVRVcV9oRmxDR0F5S3RsSllUZU5nTnA1Ym92Q2tGdXUyUW15Tld0YVFKbHhDWnJTSmpIc0MzOFZGSUsxRHgwNTQyc2ozRWxzNWQ0b2lqSDJfVmViMk1BSERXSHVYelVQZzVYU2VBRGhpYV9MLUVtNURVM0tZdGd5bjhHR0pacWtoV1pDOGZQQWRwZFVJenR4aVpwMUE4THJ4WDlBeGNDeGkyOGlGTGxSWVJ4bFlEejBoMUNxejlYTA?oc=5",
+        "region": "TW"
+      }
+    ],
+    "2395": [
+      {
+        "title": "Tesla Optimus Takes Action About Every 55 Milliseconds, Musk Says - Drive Tesla Canada",
+        "source": "Drive Tesla Canada",
+        "published_at": "2027-01-02 06:38",
+        "published_at_iso": "2027-01-02T06:38:31+08:00",
+        "summary": "Tesla Optimus Takes Action About Every 55 Milliseconds, Musk Says &nbsp;&nbsp; Drive Tesla Canada",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85STdZTkRTa2JzcGtCc3IxNWJZN3RTbFpnMktWMDFRQVMyRURoZGJRMjZua1VDQ2VkdGVLOXRhNTdycnBkTmd4cXE1RXVNeXJlNHFyeHRybXJjSjVNaGxNUGFQS2VUQk9IVFppSkpFUQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Optimus Gen 3 Plays Soccer With No One Steering, but Nobody Can Buy One Yet - The Gadgeteer",
+        "source": "The Gadgeteer",
+        "published_at": "2027-01-02 01:31",
+        "published_at_iso": "2027-01-02T01:31:56+08:00",
+        "summary": "Tesla Optimus Gen 3 Plays Soccer With No One Steering, but Nobody Can Buy One Yet &nbsp;&nbsp; The Gadgeteer",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcXhXQ0R0WFUzZ0VTUG5ENlJQeVFQVlBzNmdJVFA4MWo5aUNhMHpYOGw0dEJuanlCUDAxYzF6TXByOGMwZ3FFRjJydTYyWkhwcWNzbnVKbC1LSEFERU5rUjhqeU9DcUhKXzNTMlpHcFZhXzc2M1VuWlhnOWpRVzlNNGhza0Vjcms?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla is teaching its Optimus robots how to play soccer - Mashable",
+        "source": "Mashable",
+        "published_at": "2027-01-02 01:01",
+        "published_at_iso": "2027-01-02T01:01:36+08:00",
+        "summary": "Tesla is teaching its Optimus robots how to play soccer &nbsp;&nbsp; Mashable",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lVE85WFFwYlk3Y05FZVUxWndZejZDSy1vQnNJejVrcHEtTURiTndSRkd6T2FXcXNVV09fQkgzWXQ4VnFCU2pDX0kxb2paeENtSDJGRXBxclFTenE3eVhfMTVIQURjWkVJWVlzVjVWbmhBVklmN2JDcXI5cw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Optimus Gen 3: No-Teleop Claim vs 182x Earnings - shattered.io",
+        "source": "shattered.io",
+        "published_at": "2027-01-02 00:20",
+        "published_at_iso": "2027-01-02T00:20:54+08:00",
+        "summary": "Tesla Optimus Gen 3: No-Teleop Claim vs 182x Earnings &nbsp;&nbsp; shattered.io",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWExYWNGUUtUamhhQVFYYmEteVdPalhuVV84VVEtUUFHYU9JeHZJU1FuMVNFVWU5c2RWNGdzWFpWaWpFSDU0endaYzhjcUZDUjktMU1DVTJOWkN2cHozVGNLcE1aUWtHdEc2Sl9KMmhaV0tQVXdzR2NwbjBaeG5raUxxSk5fOXlwNDdBN1dJVnAxNlZjV1E?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Dropped a Two-Minute “Optimus Gen 3” Video Showing Robots Playing Soccer, Carrying a Couch, and Picking Up an Apple - Yahoo Tech",
+        "source": "Yahoo Tech",
+        "published_at": "2027-01-02 00:16",
+        "published_at_iso": "2027-01-02T00:16:12+08:00",
+        "summary": "Tesla Dropped a Two-Minute “Optimus Gen 3” Video Showing Robots Playing Soccer, Carrying a Couch, and Picking Up an Apple &nbsp;&nbsp; Yahoo Tech",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGdFSnE0bjkzeU1GYWdfM2YwWml1ZXVqZTAyWVNjQUxHdTVGNnVZYWw4dVUxcUx4Y1RPZHR5aG9zcFI3M0dXYjBFRGVWXzc0Y3ptTDFlMzhRN2M0bW9fUVctd2pZN2RfYm1XeVZ6ZXhlbWNVMDBIQ3VNNFp5MHdCNXZ1SkZETnZ3c3JhSEVVbWN3X1V1?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Shows Optimus Gen 3 Robots Playing Soccer Autonomously - International Business Times",
+        "source": "International Business Times",
+        "published_at": "2027-01-01 22:09",
+        "published_at_iso": "2027-01-01T22:09:32+08:00",
+        "summary": "Tesla Shows Optimus Gen 3 Robots Playing Soccer Autonomously &nbsp;&nbsp; International Business Times",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlbmlTeWVTRDVTWHNHcjBlamtGUy1fMWxaTlNKYXp5TU42dDZoUTBJc0x3OEZCV2RQUWpTUGE0UnVZdTQ4cXRPYi1GbzNiOGRKUzRBajBYSFhKNnZFU3BLbzZMRjc5Zw?oc=5",
+        "region": "US"
+      }
+    ],
+    "2359": [
+      {
+        "title": "Tesla Optimus Takes Action About Every 55 Milliseconds, Musk Says - Drive Tesla Canada",
+        "source": "Drive Tesla Canada",
+        "published_at": "2027-01-02 06:38",
+        "published_at_iso": "2027-01-02T06:38:31+08:00",
+        "summary": "Tesla Optimus Takes Action About Every 55 Milliseconds, Musk Says &nbsp;&nbsp; Drive Tesla Canada",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85STdZTkRTa2JzcGtCc3IxNWJZN3RTbFpnMktWMDFRQVMyRURoZGJRMjZua1VDQ2VkdGVLOXRhNTdycnBkTmd4cXE1RXVNeXJlNHFyeHRybXJjSjVNaGxNUGFQS2VUQk9IVFppSkpFUQ?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Optimus Gen 3 Plays Soccer With No One Steering, but Nobody Can Buy One Yet - The Gadgeteer",
+        "source": "The Gadgeteer",
+        "published_at": "2027-01-02 01:31",
+        "published_at_iso": "2027-01-02T01:31:56+08:00",
+        "summary": "Tesla Optimus Gen 3 Plays Soccer With No One Steering, but Nobody Can Buy One Yet &nbsp;&nbsp; The Gadgeteer",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcXhXQ0R0WFUzZ0VTUG5ENlJQeVFQVlBzNmdJVFA4MWo5aUNhMHpYOGw0dEJuanlCUDAxYzF6TXByOGMwZ3FFRjJydTYyWkhwcWNzbnVKbC1LSEFERU5rUjhqeU9DcUhKXzNTMlpHcFZhXzc2M1VuWlhnOWpRVzlNNGhza0Vjcms?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla is teaching its Optimus robots how to play soccer - Mashable",
+        "source": "Mashable",
+        "published_at": "2027-01-02 01:01",
+        "published_at_iso": "2027-01-02T01:01:36+08:00",
+        "summary": "Tesla is teaching its Optimus robots how to play soccer &nbsp;&nbsp; Mashable",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9lVE85WFFwYlk3Y05FZVUxWndZejZDSy1vQnNJejVrcHEtTURiTndSRkd6T2FXcXNVV09fQkgzWXQ4VnFCU2pDX0kxb2paeENtSDJGRXBxclFTenE3eVhfMTVIQURjWkVJWVlzVjVWbmhBVklmN2JDcXI5cw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Optimus Gen 3: No-Teleop Claim vs 182x Earnings - shattered.io",
+        "source": "shattered.io",
+        "published_at": "2027-01-02 00:20",
+        "published_at_iso": "2027-01-02T00:20:54+08:00",
+        "summary": "Tesla Optimus Gen 3: No-Teleop Claim vs 182x Earnings &nbsp;&nbsp; shattered.io",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaWExYWNGUUtUamhhQVFYYmEteVdPalhuVV84VVEtUUFHYU9JeHZJU1FuMVNFVWU5c2RWNGdzWFpWaWpFSDU0endaYzhjcUZDUjktMU1DVTJOWkN2cHozVGNLcE1aUWtHdEc2Sl9KMmhaV0tQVXdzR2NwbjBaeG5raUxxSk5fOXlwNDdBN1dJVnAxNlZjV1E?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Dropped a Two-Minute “Optimus Gen 3” Video Showing Robots Playing Soccer, Carrying a Couch, and Picking Up an Apple - Yahoo Tech",
+        "source": "Yahoo Tech",
+        "published_at": "2027-01-02 00:16",
+        "published_at_iso": "2027-01-02T00:16:12+08:00",
+        "summary": "Tesla Dropped a Two-Minute “Optimus Gen 3” Video Showing Robots Playing Soccer, Carrying a Couch, and Picking Up an Apple &nbsp;&nbsp; Yahoo Tech",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdGdFSnE0bjkzeU1GYWdfM2YwWml1ZXVqZTAyWVNjQUxHdTVGNnVZYWw4dVUxcUx4Y1RPZHR5aG9zcFI3M0dXYjBFRGVWXzc0Y3ptTDFlMzhRN2M0bW9fUVctd2pZN2RfYm1XeVZ6ZXhlbWNVMDBIQ3VNNFp5MHdCNXZ1SkZETnZ3c3JhSEVVbWN3X1V1?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "Tesla Shows Optimus Gen 3 Robots Playing Soccer Autonomously - International Business Times",
+        "source": "International Business Times",
+        "published_at": "2027-01-01 22:09",
+        "published_at_iso": "2027-01-01T22:09:32+08:00",
+        "summary": "Tesla Shows Optimus Gen 3 Robots Playing Soccer Autonomously &nbsp;&nbsp; International Business Times",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlbmlTeWVTRDVTWHNHcjBlamtGUy1fMWxaTlNKYXp5TU42dDZoUTBJc0x3OEZCV2RQUWpTUGE0UnVZdTQ4cXRPYi1GbzNiOGRKUzRBajBYSFhKNnZFU3BLbzZMRjc5Zw?oc=5",
+        "region": "US"
+      }
+    ],
+    "1519": [
+      {
+        "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk - scanx.trade",
+        "source": "scanx.trade",
+        "published_at": "2027-01-02 01:53",
+        "published_at_iso": "2027-01-02T01:53:32+08:00",
+        "summary": "Huatai downgrades GE Vernova to Sell on AI power order peak risk &nbsp;&nbsp; scanx.trade",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2027-01-01 23:08",
+        "published_at_iso": "2027-01-01T23:08:43+08:00",
+        "summary": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNVZZMkJ0TlpkeFIyeDRqci1fZko2akxmSGtVY21ObmV0SS1qYW1kaUVETjR5WWdEak1fLUhzUTZmUC1uNDVoT1dNWjdQUFRmOTFVcVJwRVdLYlpIVk43TWYxT2MyWG5fQ0hGMGZ0TW1zZFkyaVlGYkZjeDc4NndlNHZzSnBxNHdITElkdUhzVmVEOFZzMHRSbDIyT0d5SlE2SHZKUnNYYXRTU1VEMkdoOUwxM3RLOEVxYmEyMU5pOGtYR20zZFZ1MHE2Szg1ZFhyOTdyYTJpYmtqeElWb01Zem05Q0tZUQ?oc=5",
+        "region": "US"
+      }
+    ],
+    "1513": [
+      {
+        "title": "Huatai downgrades GE Vernova to Sell on AI power order peak risk - scanx.trade",
+        "source": "scanx.trade",
+        "published_at": "2027-01-02 01:53",
+        "published_at_iso": "2027-01-02T01:53:32+08:00",
+        "summary": "Huatai downgrades GE Vernova to Sell on AI power order peak risk &nbsp;&nbsp; scanx.trade",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3BwLXFIN1RWS2Ftd2otMW15RDlpN1R0V0pBZVUwdWo5UXU2bTdrQXV3c2hmVVhqVEs1QXVSa013NGk0WXRMX2ZlM2s0Qjl5VUJ2Y0RrUFlRYkVhcDRpRmRtaFFJVkdVRmJueFV0b2VTb2NMZXJrQ05RNU5mWnNvNF9vYWpralRQMjJRMmRNNUtYTjA4ZnJnSVVkRXIxeTlyZVNxZ0ZpcGxvdzNCMEZSdlJuNEc3Zw?oc=5",
+        "region": "US"
+      },
+      {
+        "title": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks - Stocktwits",
+        "source": "Stocktwits",
+        "published_at": "2027-01-01 23:08",
+        "published_at_iso": "2027-01-01T23:08:43+08:00",
+        "summary": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks &nbsp;&nbsp; Stocktwits",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNVZZMkJ0TlpkeFIyeDRqci1fZko2akxmSGtVY21ObmV0SS1qYW1kaUVETjR5WWdEak1fLUhzUTZmUC1uNDVoT1dNWjdQUFRmOTFVcVJwRVdLYlpIVk43TWYxT2MyWG5fQ0hGMGZ0TW1zZFkyaVlGYkZjeDc4NndlNHZzSnBxNHdITElkdUhzVmVEOFZzMHRSbDIyT0d5SlE2SHZKUnNYYXRTU1VEMkdoOUwxM3RLOEVxYmEyMU5pOGtYR20zZFZ1MHE2Szg1ZFhyOTdyYTJpYmtqeElWb01Zem05Q0tZUQ?oc=5",
+        "region": "US"
+      }
+    ]
+  }
+}
